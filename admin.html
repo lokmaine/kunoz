@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور الملكي — لوحة إدارة المواقع</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#06231B;color:#F5EEDC;margin:0;padding:20px}
+  h1{color:#D4AF37;text-align:center}
+  .card{background:#0E3527;border:1px solid #D4AF37;border-radius:16px;padding:16px;margin:14px auto;max-width:760px}
+  input,select{width:100%;box-sizing:border-box;padding:11px;margin:6px 0;border-radius:10px;border:1px solid #D4AF37;background:#041A13;color:#F5EEDC}
+  button{background:#D4AF37;color:#041A13;border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;margin:6px 0}
+  button.ghost{background:transparent;color:#D4AF37;border:1px solid #D4AF37}
+  .site{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid #1E5240;padding:10px 0}
+  .site small{color:#B9CFC4;display:block;direction:ltr;text-align:right}
+  .del{background:#7a1f1f;color:#fff;padding:8px 12px}
+  #status{text-align:center;color:#F1D98A;min-height:1.4em}
+</style>
+</head>
+<body>
+<h1>۞ نور الملكي — لوحة الإدارة ۞</h1>
+<p style="text-align:center;color:#B9CFC4">أنت وحدك تعدّل هنا، والتغيير يصل إلى كل مستخدمي التطبيق عند فتحه.</p>
+
+<div class="card">
+  <h3>١) بيانات مستودع GitHub</h3>
+  <input id="owner" placeholder="اسم المستخدم في GitHub">
+  <input id="repo" placeholder="اسم المستودع" value="noor-royal">
+  <input id="token" type="password" placeholder="رمز GitHub (يبقى في متصفحك فقط، لا تشاركه)">
+  <button onclick="loadSites()">تحميل القائمة الحالية</button>
+  <div id="status"></div>
+</div>
+
+<div class="card">
+  <h3>٢) إضافة موقع</h3>
+  <input id="nameAr" placeholder="اسم الموقع بالعربية">
+  <input id="nameEn" placeholder="الاسم بالإنجليزية / النطاق">
+  <input id="url" placeholder="الرابط — مثال: https://example.com" dir="ltr">
+  <input id="desc" placeholder="وصف قصير">
+  <select id="category">
+    <option>القرآن الكريم</option><option>الحديث والسنة</option><option>الفتاوى</option>
+    <option>التفسير</option><option>المكتبة والكتب</option><option>الأذكار والتلاوات</option>
+    <option>الصلاة والقبلة</option><option selected>العلم والتعليم</option>
+    <option>الدعوة والتعريف بالإسلام</option>
+  </select>
+  <button onclick="addSite()">➕ إضافة إلى القائمة</button>
+</div>
+
+<div class="card">
+  <h3>٣) المواقع (<span id="count">0</span>)</h3>
+  <div id="list"></div>
+  <button onclick="saveSites()">💾 حفظ ونشر التعديلات للجميع</button>
+</div>
+
+<script>
+let sites = [];
+const $ = id => document.getElementById(id);
+for (const id of ['owner','repo','token']) {
+  $(id).value = localStorage.getItem('noor_'+id) || $(id).value;
+  $(id).addEventListener('change', () => localStorage.setItem('noor_'+id, $(id).value.trim()));
+}
+function status(t){ $('status').textContent = t; }
+function render(){
+  $('count').textContent = sites.length;
+  $('list').innerHTML = sites.map((s,i)=>
+    `<div class="site"><div><b>${s.icon||'🌐'} ${s.nameAr}</b><small>${s.url} · ${s.category}</small></div>
+     <button class="del" onclick="removeSite(${i})">حذف</button></div>`).join('');
+}
+async function loadSites(){
+  const owner=$('owner').value.trim(), repo=$('repo').value.trim();
+  if(!owner||!repo) return status('أدخل اسم المستخدم والمستودع أولاً');
+  status('جارٍ التحميل…');
+  try{
+    const r = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/sites.json?t=${Date.now()}`);
+    if(!r.ok) throw new Error(r.status);
+    sites = (await r.json()).sites || [];
+    render(); status('✅ تم تحميل '+sites.length+' موقعاً');
+  }catch(e){ status('تعذّر التحميل — تأكد من الاسم وأن المستودع عام وفيه sites.json'); }
+}
+function addSite(){
+  let url=$('url').value.trim(), name=$('nameAr').value.trim();
+  if(!name||!url) return status('أدخل الاسم والرابط');
+  if(!/^https?:\/\//.test(url)) url='https://'+url;
+  if(sites.some(s=>s.url.toLowerCase()===url.toLowerCase())) return status('هذا الموقع موجود أصلاً');
+  sites.push({nameAr:name,nameEn:$('nameEn').value.trim()||url.replace(/^https?:\/\//,''),
+    url,desc:$('desc').value.trim()||'موقع إسلامي',category:$('category').value,icon:'🌐'});
+  render(); status('أُضيف محلياً — اضغط «حفظ ونشر» ليصل للجميع');
+}
+function removeSite(i){ sites.splice(i,1); render(); status('حُذف محلياً — اضغط «حفظ ونشر» ليصل للجميع'); }
+async function saveSites(){
+  const owner=$('owner').value.trim(), repo=$('repo').value.trim(), token=$('token').value.trim();
+  if(!owner||!repo||!token) return status('أدخل بيانات GitHub والرمز أولاً');
+  status('جارٍ النشر…');
+  const api=`https://api.github.com/repos/${owner}/${repo}/contents/sites.json`;
+  const headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json'};
+  try{
+    const cur=await fetch(api+'?ref=main',{headers});
+    const sha=cur.ok?(await cur.json()).sha:undefined;
+    const content=btoa(unescape(encodeURIComponent(JSON.stringify({version:Date.now(),sites},null,2))));
+    const r=await fetch(api,{method:'PUT',headers,body:JSON.stringify(
+      {message:'Update sites list from Noor admin',content,branch:'main',...(sha?{sha}:{})})});
+    if(!r.ok) throw new Error((await r.json()).message||r.status);
+    status('✅ نُشرت التعديلات — ستصل للمستخدمين عند فتح التطبيق');
+  }catch(e){ status('تعذّر النشر: '+e.message); }
+}
+</script>
+</body>
+</html>
