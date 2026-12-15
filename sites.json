@@ -1,10 +1,10 @@
 {
-  "version": 1,
+  "version": 1797294036543,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
       "nameEn": "Quran.com",
-      "url": "https://quran.com",
+      "url": "https:\/\/quran.com",
       "desc": "قراءة القرآن الكريم والاستماع إليه مع ترجمات بلغات كثيرة",
       "category": "القرآن الكريم",
       "icon": "📖"
@@ -12,7 +12,7 @@
     {
       "nameAr": "تنزيل",
       "nameEn": "Tanzil",
-      "url": "https://tanzil.net",
+      "url": "https:\/\/tanzil.net",
       "desc": "نص القرآن الكريم الموثّق مع ترجمات مختارة",
       "category": "القرآن الكريم",
       "icon": "📖"
@@ -20,7 +20,7 @@
     {
       "nameAr": "السنة",
       "nameEn": "Sunnah.com",
-      "url": "https://sunnah.com",
+      "url": "https:\/\/sunnah.com",
       "desc": "أشهر كتب الحديث: البخاري ومسلم وغيرهما، قابلة للبحث",
       "category": "الحديث والسنة",
       "icon": "📜"
@@ -28,7 +28,7 @@
     {
       "nameAr": "موسوعة الحديث",
       "nameEn": "HadeethEnc",
-      "url": "https://hadeethenc.com",
+      "url": "https:\/\/hadeethenc.com",
       "desc": "أحاديث نبوية مشهورة مترجمة مع شرح مختصر",
       "category": "الحديث والسنة",
       "icon": "📜"
@@ -36,7 +36,7 @@
     {
       "nameAr": "السنة أونلاين",
       "nameEn": "SunnahOnline",
-      "url": "https://sunnahonline.com",
+      "url": "https:\/\/sunnahonline.com",
       "desc": "مقالات وكتب ومحاضرات عن السنة النبوية",
       "category": "الحديث والسنة",
       "icon": "📜"
@@ -44,7 +44,7 @@
     {
       "nameAr": "الإسلام سؤال وجواب",
       "nameEn": "IslamQA",
-      "url": "https://islamqa.info",
+      "url": "https:\/\/islamqa.info",
       "desc": "أرشيف كبير للفتاوى والأسئلة الشرعية بإشراف الشيخ محمد صالح المنجد",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -52,7 +52,7 @@
     {
       "nameAr": "إسلام ويب",
       "nameEn": "IslamWeb",
-      "url": "https://islamweb.net",
+      "url": "https:\/\/islamweb.net",
       "desc": "مكتبة إسلامية واسعة: فتاوى ومقالات وكتب وصوتيات",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -60,7 +60,7 @@
     {
       "nameAr": "موقع الشيخ ابن باز",
       "nameEn": "Bin Baz",
-      "url": "https://binbaz.org.sa",
+      "url": "https:\/\/binbaz.org.sa",
       "desc": "فتاوى ودروس ومؤلفات الشيخ عبد العزيز بن باز رحمه الله",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -68,7 +68,7 @@
     {
       "nameAr": "الرئاسة العامة للإفتاء",
       "nameEn": "Alifta",
-      "url": "https://alifta.com",
+      "url": "https:\/\/alifta.com",
       "desc": "فتاوى اللجنة الدائمة وهيئة كبار العلماء في السعودية",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -76,7 +76,7 @@
     {
       "nameAr": "دار الإفتاء المصرية",
       "nameEn": "Dar Al-Ifta Egypt",
-      "url": "https://dar-alifta.org",
+      "url": "https:\/\/dar-alifta.org",
       "desc": "فتاوى دار الإفتاء المصرية وأبحاثها الشرعية",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -84,7 +84,7 @@
     {
       "nameAr": "التفسير",
       "nameEn": "Altafsir",
-      "url": "https://altafsir.com",
+      "url": "https:\/\/altafsir.com",
       "desc": "تفاسير القرآن الكريم من مدارس متعددة بالعربية والإنجليزية",
       "category": "التفسير",
       "icon": "🔍"
@@ -92,7 +92,7 @@
     {
       "nameAr": "المكتشف الإسلامي",
       "nameEn": "IslamicFinder",
-      "url": "https://islamicfinder.org",
+      "url": "https:\/\/islamicfinder.org",
       "desc": "أوقات الصلاة واتجاه القبلة وأقرب مسجد إليك",
       "category": "الصلاة والقبلة",
       "icon": "🕌"
@@ -100,7 +100,7 @@
     {
       "nameAr": "الباحثون عن الهداية",
       "nameEn": "SeekersGuidance",
-      "url": "https://seekersguidance.org",
+      "url": "https:\/\/seekersguidance.org",
       "desc": "دورات شرعية مجانية منظمة مع علماء مؤهلين",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -108,7 +108,7 @@
     {
       "nameAr": "معهد يقين",
       "nameEn": "Yaqeen Institute",
-      "url": "https://yaqeeninstitute.org",
+      "url": "https:\/\/yaqeeninstitute.org",
       "desc": "أبحاث ومقاطع تجيب عن أسئلة العصر وشبهاته",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -116,7 +116,7 @@
     {
       "nameAr": "العربية من المدينة",
       "nameEn": "Madinah Arabic",
-      "url": "https://madinaharabic.com",
+      "url": "https:\/\/madinaharabic.com",
       "desc": "تعلّم اللغة العربية لغة القرآن الكريم",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -124,7 +124,7 @@
     {
       "nameAr": "بيت الإسلام",
       "nameEn": "IslamHouse",
-      "url": "https://islamhouse.com",
+      "url": "https:\/\/islamhouse.com",
       "desc": "كتب ومحاضرات ومواد دعوية بلغات كثيرة",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -132,7 +132,7 @@
     {
       "nameAr": "طريق الإسلام",
       "nameEn": "IslamWay",
-      "url": "https://islamway.net",
+      "url": "https:\/\/islamway.net",
       "desc": "تلاوات ومقالات وكتب ومحاضرات إسلامية",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -140,7 +140,7 @@
     {
       "nameAr": "عن الإسلام",
       "nameEn": "AboutIslam",
-      "url": "https://aboutislam.net",
+      "url": "https:\/\/aboutislam.net",
       "desc": "مقالات وفتاوى وأخبار للمسلمين حول العالم",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -148,7 +148,7 @@
     {
       "nameAr": "لماذا الإسلام؟",
       "nameEn": "WhyIslam",
-      "url": "https://whyislam.org",
+      "url": "https:\/\/whyislam.org",
       "desc": "التعريف بالإسلام لغير المسلمين والرد على أسئلتهم",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -156,7 +156,7 @@
     {
       "nameAr": "مدينة الإسلام",
       "nameEn": "IslamCity",
-      "url": "https://islamicity.com",
+      "url": "https:\/\/islamicity.com",
       "desc": "مقالات وموارد إسلامية متنوعة منذ سنوات طويلة",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -164,7 +164,7 @@
     {
       "nameAr": "الإسلام.أورغ",
       "nameEn": "Al-Islam.org",
-      "url": "https://al-islam.org",
+      "url": "https:\/\/al-islam.org",
       "desc": "مكتبة كتب إسلامية بالعربية والإنجليزية",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -172,7 +172,7 @@
     {
       "nameAr": "المسلمون الجدد",
       "nameEn": "NewMuslims",
-      "url": "https://newmuslims.com",
+      "url": "https:\/\/newmuslims.com",
       "desc": "دروس مجانية للمسلمين الجدد مرتبة حسب المستوى",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -180,7 +180,7 @@
     {
       "nameAr": "التراث الإسلامي",
       "nameEn": "Muslim Heritage",
-      "url": "https://muslimheritage.com",
+      "url": "https:\/\/muslimheritage.com",
       "desc": "إسهامات الحضارة الإسلامية في العلم والطب والعمارة",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -188,7 +188,7 @@
     {
       "nameAr": "مجمع الملك فهد لطباعة المصحف",
       "nameEn": "Quran Complex",
-      "url": "https://qurancomplex.gov.sa",
+      "url": "https:\/\/qurancomplex.gov.sa",
       "desc": "مصحف المدينة النبوية وعلوم القرآن من المجمع الرسمي",
       "category": "القرآن الكريم",
       "icon": "👑"
@@ -196,7 +196,7 @@
     {
       "nameAr": "إذاعة القرآن الكريم MP3",
       "nameEn": "MP3 Quran",
-      "url": "https://mp3quran.net",
+      "url": "https:\/\/mp3quran.net",
       "desc": "تلاوات وإذاعات قرآنية لقراء من العالم الإسلامي",
       "category": "الأذكار والتلاوات",
       "icon": "🎧"
@@ -204,7 +204,7 @@
     {
       "nameAr": "التلاوات القرآنية",
       "nameEn": "QuranicAudio",
-      "url": "https://quranicaudio.com",
+      "url": "https:\/\/quranicaudio.com",
       "desc": "مكتبة صوتية كبيرة لتلاوات القرآن الكريم",
       "category": "الأذكار والتلاوات",
       "icon": "🎧"
@@ -212,7 +212,7 @@
     {
       "nameAr": "حصن المسلم",
       "nameEn": "Hisn al-Muslim",
-      "url": "https://hisnmuslim.com",
+      "url": "https:\/\/hisnmuslim.com",
       "desc": "أذكار الصباح والمساء وأدعية الكتاب والسنة",
       "category": "الأذكار والتلاوات",
       "icon": "🤲"
@@ -220,7 +220,7 @@
     {
       "nameAr": "الدرر السنية",
       "nameEn": "Dorar",
-      "url": "https://dorar.net",
+      "url": "https:\/\/dorar.net",
       "desc": "موسوعات الحديث والعقيدة والفقه والسيرة والتفسير",
       "category": "الحديث والسنة",
       "icon": "💎"
@@ -228,7 +228,7 @@
     {
       "nameAr": "ملتقى أهل الحديث",
       "nameEn": "Ahl al-Hadith",
-      "url": "https://ahlalhdeeth.com",
+      "url": "https:\/\/ahlalhdeeth.com",
       "desc": "منتدى علمي متخصص في الحديث وعلومه",
       "category": "الحديث والسنة",
       "icon": "📜"
@@ -236,7 +236,7 @@
     {
       "nameAr": "موقع الشيخ ابن عثيمين",
       "nameEn": "Ibn Uthaymeen",
-      "url": "https://binothaimeen.net",
+      "url": "https:\/\/binothaimeen.net",
       "desc": "فتاوى ودروس ومؤلفات الشيخ محمد بن صالح العثيمين",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -244,7 +244,7 @@
     {
       "nameAr": "موقع الشيخ الفوزان",
       "nameEn": "Al-Fawzan",
-      "url": "https://alfawzan.af.org.sa",
+      "url": "https:\/\/alfawzan.af.org.sa",
       "desc": "فتاوى ودروس الشيخ صالح الفوزان",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -252,7 +252,7 @@
     {
       "nameAr": "دار الإفتاء الأردنية",
       "nameEn": "Aliftaa Jordan",
-      "url": "https://aliftaa.jo",
+      "url": "https:\/\/aliftaa.jo",
       "desc": "فتاوى وأبحاث دار الإفتاء في الأردن",
       "category": "الفتاوى",
       "icon": "⚖️"
@@ -260,7 +260,7 @@
     {
       "nameAr": "وزارة الأوقاف المغربية",
       "nameEn": "Habous Morocco",
-      "url": "https://habous.gov.ma",
+      "url": "https:\/\/habous.gov.ma",
       "desc": "أوقات الصلاة والشؤون الإسلامية في المغرب",
       "category": "الصلاة والقبلة",
       "icon": "🇲🇦"
@@ -268,7 +268,7 @@
     {
       "nameAr": "ملتقى أهل التفسير",
       "nameEn": "Mtafsir",
-      "url": "https://mtafsir.net",
+      "url": "https:\/\/mtafsir.net",
       "desc": "مجتمع علمي متخصص في تفسير القرآن وعلومه",
       "category": "التفسير",
       "icon": "🔍"
@@ -276,7 +276,7 @@
     {
       "nameAr": "مركز تفسير للدراسات القرآنية",
       "nameEn": "Tafsir Center",
-      "url": "https://tafsir.net",
+      "url": "https:\/\/tafsir.net",
       "desc": "أبحاث ومقالات ومشاريع في الدراسات القرآنية",
       "category": "التفسير",
       "icon": "🔍"
@@ -284,7 +284,7 @@
     {
       "nameAr": "المكتبة الشاملة",
       "nameEn": "Shamela",
-      "url": "https://shamela.ws",
+      "url": "https:\/\/shamela.ws",
       "desc": "أضخم مكتبة إسلامية رقمية للكتب التراثية",
       "category": "المكتبة والكتب",
       "icon": "📚"
@@ -292,7 +292,7 @@
     {
       "nameAr": "المكتبة الوقفية",
       "nameEn": "Waqfeya",
-      "url": "https://waqfeya.net",
+      "url": "https:\/\/waqfeya.net",
       "desc": "كتب إسلامية مصورة للقراءة والتحميل",
       "category": "المكتبة والكتب",
       "icon": "📚"
@@ -300,7 +300,7 @@
     {
       "nameAr": "المشكاة الإسلامية",
       "nameEn": "Almeshkat",
-      "url": "https://almeshkat.net",
+      "url": "https:\/\/almeshkat.net",
       "desc": "مكتبة كتب إسلامية في العقيدة والفقه والتفسير",
       "category": "المكتبة والكتب",
       "icon": "📚"
@@ -308,7 +308,7 @@
     {
       "nameAr": "الألوكة",
       "nameEn": "Alukah",
-      "url": "https://alukah.net",
+      "url": "https:\/\/alukah.net",
       "desc": "مقالات وكتب ودراسات شرعية وثقافية واسعة",
       "category": "العلم والتعليم",
       "icon": "🖋️"
@@ -316,7 +316,7 @@
     {
       "nameAr": "صيد الفوائد",
       "nameEn": "Saaid",
-      "url": "https://saaid.net",
+      "url": "https:\/\/saaid.net",
       "desc": "مقالات وكتب ومحاضرات دعوية وعلمية",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -324,7 +324,7 @@
     {
       "nameAr": "موقع المسلم",
       "nameEn": "Almoslim",
-      "url": "https://almoslim.net",
+      "url": "https:\/\/almoslim.net",
       "desc": "مقالات وفتاوى وأخبار بإشراف الشيخ ناصر العمر",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -332,7 +332,7 @@
     {
       "nameAr": "كلام الله",
       "nameEn": "Kalamullah",
-      "url": "https://kalamullah.com",
+      "url": "https:\/\/kalamullah.com",
       "desc": "محاضرات وكتب إسلامية باللغة الإنجليزية",
       "category": "العلم والتعليم",
       "icon": "🎓"
@@ -340,7 +340,7 @@
     {
       "nameAr": "أوقات الصلاة العالمية",
       "nameEn": "Aladhan",
-      "url": "https://aladhan.com",
+      "url": "https:\/\/aladhan.com",
       "desc": "مواقيت الصلاة والتقويم الهجري حول العالم",
       "category": "الصلاة والقبلة",
       "icon": "🕋"
@@ -348,7 +348,7 @@
     {
       "nameAr": "مسلم برو",
       "nameEn": "Muslim Pro",
-      "url": "https://muslimpro.com",
+      "url": "https:\/\/muslimpro.com",
       "desc": "أوقات الصلاة والقرآن والأذكار واتجاه القبلة",
       "category": "الصلاة والقبلة",
       "icon": "🕌"
@@ -356,7 +356,7 @@
     {
       "nameAr": "دين الإسلام",
       "nameEn": "IslamReligion",
-      "url": "https://islamreligion.com",
+      "url": "https:\/\/islamreligion.com",
       "desc": "التعريف بالإسلام بلغات كثيرة للمهتمين والمسلمين الجدد",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -364,7 +364,7 @@
     {
       "nameAr": "دليل الإسلام المختصر",
       "nameEn": "Islam Guide",
-      "url": "https://islam-guide.com",
+      "url": "https:\/\/islam-guide.com",
       "desc": "مدخل موجز وواضح للتعريف بالإسلام",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -372,7 +372,7 @@
     {
       "nameAr": "نصرة رسول الله",
       "nameEn": "Rasoulallah",
-      "url": "https://rasoulallah.net",
+      "url": "https:\/\/rasoulallah.net",
       "desc": "سيرة النبي محمد ﷺ والتعريف به بلغات متعددة",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌙"
@@ -380,7 +380,7 @@
     {
       "nameAr": "رابطة العالم الإسلامي",
       "nameEn": "Muslim World League",
-      "url": "https://themwl.org",
+      "url": "https:\/\/themwl.org",
       "desc": "الموقع الرسمي لرابطة العالم الإسلامي",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌍"
@@ -388,10 +388,29 @@
     {
       "nameAr": "مجمع الفقه الإسلامي الدولي",
       "nameEn": "IIFA",
-      "url": "https://iifa-aifi.org",
+      "url": "https:\/\/iifa-aifi.org",
       "desc": "قرارات وأبحاث مجمع الفقه الإسلامي الدولي",
       "category": "الفتاوى",
       "icon": "⚖️"
+    },
+    {
+      "nameAr": "درر",
+      "nameEn": "islamstory.com",
+      "url": "https:\/\/islamstory.com",
+      "desc": "موقع إسلامي",
+      "category": "الدعوة والتعريف بالإسلام",
+      "icon": "🌐"
     }
+  ],
+  "categories": [
+    "القرآن الكريم",
+    "الحديث والسنة",
+    "الفتاوى",
+    "التفسير",
+    "المكتبة والكتب",
+    "الأذكار والتلاوات",
+    "الصلاة والقبلة",
+    "العلم والتعليم",
+    "الدعوة والتعريف بالإسلام"
   ]
 }
