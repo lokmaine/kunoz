@@ -1,5 +1,5 @@
 {
-  "version": 1797322394542,
+  "version": 1797322527517,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -415,16 +415,16 @@
   ],
   "channels": [
     {
-      "name": "طلعت هيثم",
+      "name": "د. هيثم طلعت Dr. Haitham Talaat",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA"
     },
     {
-      "name": "محمد نصار Mohamad Nassar",
-      "id": "UCIIfzGBEP38_EaY8KbFFgPw"
+      "name": "بالقرءان مع محمود نصار",
+      "id": "UCKkUyJzPZ_auhTcAqHCDfqg"
     }
   ],
   "announcement": {
-    "id": "1797322394542",
+    "id": "1797322527517",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
