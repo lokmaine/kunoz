@@ -1,5 +1,5 @@
 {
-  "version": 1797328188462,
+  "version": 1797328396793,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -433,15 +433,22 @@
       "name": "قناة مكافح الشبهات",
       "id": "UCw0b2Jm2GbVryD38zvMu7eQ",
       "group": "شبهات"
+    },
+    {
+      "name": "The official channel of KSA Qur’an TV ",
+      "id": "UCos52azQNBgW63_9uDJoPDA",
+      "group": "قرآن"
     }
   ],
   "channelGroups": [
     "عام",
-    "شبهات"
+    "شبهات",
+    "قرآن"
   ],
   "channelGroupIcons": {
     "عام": "🗂️",
-    "شبهات": "img:shield"
+    "شبهات": "img:shield",
+    "قرآن": "🗂️"
   },
   "siteGroupIcons": {
     "القرآن الكريم": "📖",
@@ -458,11 +465,11 @@
     "hijri": "عام",
     "names": "عام",
     "tools": "عام",
-    "kids": "مرئيات",
+    "kids": "عام",
     "about": "عام"
   },
   "announcement": {
-    "id": "1797328188462",
+    "id": "1797328396793",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
