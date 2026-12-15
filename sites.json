@@ -1,5 +1,5 @@
 {
-  "version": 1797328396793,
+  "version": 1797329581118,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -456,7 +456,8 @@
     "الفتاوى": "🕌"
   },
   "serviceGroups": [
-    "عام"
+    "عام",
+    "قنوات"
   ],
   "serviceAssign": {
     "prayer": "عام",
@@ -466,10 +467,76 @@
     "names": "عام",
     "tools": "عام",
     "kids": "عام",
+    "tv": "قنوات",
     "about": "عام"
   },
+  "tvChannels": [
+    {
+      "name": "قناة القرآن الكريم — مكة",
+      "url": "http:\/\/m.live.net.sa:1935\/live\/quran\/gmswf.m3u8",
+      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/da\/6c\/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
+      "group": "عام"
+    },
+    {
+      "name": "قناة السنة النبوية — المدينة",
+      "url": "http:\/\/m.live.net.sa:1935\/live\/sunnah\/gmswf.m3u8",
+      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/33\/92\/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
+      "group": "عام"
+    },
+    {
+      "name": "قناة اقرأ",
+      "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv3\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/HPVsIa4.png",
+      "group": "عام"
+    },
+    {
+      "name": "اقرأ قرآن",
+      "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv2\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/HPVsIa4.png",
+      "group": "عام"
+    },
+    {
+      "name": "قناة مكة",
+      "url": "https:\/\/media2.streambrothers.com:1936\/8122\/8122\/playlist.m3u8",
+      "logo": "https:\/\/i.ibb.co\/r2k71w5N\/download.png",
+      "group": "عام"
+    },
+    {
+      "name": "تلفزيون قطر — القرآن الكريم",
+      "url": "https:\/\/qatartv.akamaized.net\/hls\/live\/20000612\/qtvquran\/master.m3u8",
+      "logo": "https:\/\/www.qmc.qa\/img\/LiveChannels\/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
+      "group": "عام"
+    },
+    {
+      "name": "قناة البحرين للقرآن الكريم",
+      "url": "https:\/\/5c7b683162943.streamlock.net\/live\/ngrp:bahrainquran_all\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/er5hOK4.png",
+      "group": "عام"
+    },
+    {
+      "name": "إذاعة الشارقة للقرآن الكريم",
+      "url": "https:\/\/live.kwikmotion.com\/smcquranlive\/quranradiolive\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/MxZlOvc.png",
+      "group": "عام"
+    },
+    {
+      "name": "قناة الهدى Huda TV",
+      "url": "https:\/\/cdn.bestream.io:19360\/elfaro1\/elfaro1.m3u8",
+      "logo": "https:\/\/i.imgur.com\/1UUjU26.png",
+      "group": "عام"
+    },
+    {
+      "name": "السادسة",
+      "url": "[https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8](https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8)",
+      "logo": "",
+      "group": "عام"
+    }
+  ],
+  "tvGroups": [
+    "عام"
+  ],
   "announcement": {
-    "id": "1797328396793",
+    "id": "1797329581118",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
