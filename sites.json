@@ -1,5 +1,5 @@
 {
-  "version": 1797372001238,
+  "version": 1797374062297,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -610,8 +610,12 @@
           "image": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/articles\/article-1797370296519.jpg",
           "size": 18,
           "color": "#1B4332",
-          "style": "normal"
+          "style": "normal",
+          "sub": "مقالات سياسية"
         }
+      ],
+      "subs": [
+        "مقالات سياسية"
       ]
     }
   ],
@@ -621,7 +625,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797372001238",
+    "id": "1797374062297",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
