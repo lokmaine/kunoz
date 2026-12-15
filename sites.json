@@ -1,5 +1,5 @@
 {
-  "version": 1797323920458,
+  "version": 1797326123686,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -416,23 +416,31 @@
   "channels": [
     {
       "name": "د. هيثم طلعت Dr. Haitham Talaat",
-      "id": "UCLj8UFOcdFrvlh24Lw7jrgA"
+      "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
+      "group": "عام"
     },
     {
       "name": "بالقرءان مع محمود نصار",
-      "id": "UCKkUyJzPZ_auhTcAqHCDfqg"
+      "id": "UCKkUyJzPZ_auhTcAqHCDfqg",
+      "group": "شبهات"
     },
     {
       "name": "قناة زين خير الله الرسمية",
-      "id": "UCQKqsmz6fY_4l5ilNpJ5iSw"
+      "id": "UCQKqsmz6fY_4l5ilNpJ5iSw",
+      "group": "شبهات"
     },
     {
       "name": "قناة مكافح الشبهات",
-      "id": "UCw0b2Jm2GbVryD38zvMu7eQ"
+      "id": "UCw0b2Jm2GbVryD38zvMu7eQ",
+      "group": "شبهات"
     }
   ],
+  "channelGroups": [
+    "عام",
+    "شبهات"
+  ],
   "announcement": {
-    "id": "1797323920458",
+    "id": "1797326123686",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
