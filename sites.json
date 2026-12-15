@@ -1,5 +1,5 @@
 {
-  "version": 1797321367753,
+  "version": 1797322394542,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -417,10 +417,14 @@
     {
       "name": "طلعت هيثم",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA"
+    },
+    {
+      "name": "محمد نصار Mohamad Nassar",
+      "id": "UCIIfzGBEP38_EaY8KbFFgPw"
     }
   ],
   "announcement": {
-    "id": "1797321367753",
+    "id": "1797322394542",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
