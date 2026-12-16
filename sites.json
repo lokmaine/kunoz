@@ -1,5 +1,5 @@
 {
-  "version": 1797416992447,
+  "version": 1797417492598,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -470,7 +470,7 @@
     "kids": "عام",
     "tv": "قنوات",
     "card": "عام",
-    "stories": "عام",
+    "stories": "الرئيسية",
     "about": "عام"
   },
   "tvChannels": [
@@ -633,13 +633,14 @@
       "similar": true
     }
   ],
+  "placements": {},
   "appUpdate": {
     "versionCode": 81,
     "versionName": "11.29",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797416992447",
+    "id": "1797417492598",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
