@@ -1,5 +1,5 @@
 {
-  "version": 1797417492598,
+  "version": 1797417619009,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -633,14 +633,16 @@
       "similar": true
     }
   ],
-  "placements": {},
+  "placements": {
+    "svcgroup:قصص الأنبياء": "الرئيسية"
+  },
   "appUpdate": {
     "versionCode": 81,
     "versionName": "11.29",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797417492598",
+    "id": "1797417619009",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
