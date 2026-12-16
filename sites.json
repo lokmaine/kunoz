@@ -1,5 +1,5 @@
 {
-  "version": 1797416927078,
+  "version": 1797416992447,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -470,7 +470,7 @@
     "kids": "عام",
     "tv": "قنوات",
     "card": "عام",
-    "stories": "قصص الأنبياء",
+    "stories": "عام",
     "about": "عام"
   },
   "tvChannels": [
@@ -639,7 +639,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797416927078",
+    "id": "1797416992447",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
