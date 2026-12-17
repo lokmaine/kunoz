@@ -1,5 +1,5 @@
 {
-  "version": 1797492373463,
+  "version": 1797494917530,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -769,18 +769,16 @@
         {
           "title": "رياض الصالحين",
           "author": "الإمام النووي",
-          "edition": "riyad-assalihin-arabic",
-          "sections": 78,
-          "type": "archive",
-          "identifier": "riyad-assalihin-arabic"
+          "edition": "riyad_assalihin",
+          "sections": 20,
+          "type": "riyadjson"
         },
         {
           "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
-          "author": "https:\/\/lamaisondelislam.com\/",
-          "edition": "20210924_20210924_1953",
-          "identifier": "20210924_20210924_1953",
-          "sections": 123,
-          "type": "archive",
+          "author": "",
+          "edition": "11122",
+          "sections": 112,
+          "type": "turath",
           "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
           "coverCustom": true
         }
@@ -792,50 +790,44 @@
         {
           "title": "فقه السنة",
           "author": "سيد سابق",
-          "edition": "AAlexandrina-019130",
-          "sections": 57,
-          "type": "archive",
-          "identifier": "AAlexandrina-019130"
-        },
-        {
-          "title": "منهاج المسلم",
-          "author": "أبو بكر جابر الجزائري",
-          "edition": "minhaj-al-moslim",
-          "sections": 57,
-          "type": "archive",
-          "identifier": "minhaj-al-moslim"
+          "edition": "9486",
+          "sections": 101,
+          "type": "turath"
         },
         {
           "title": "بلوغ المرام",
           "author": "ابن حجر العسقلاني",
-          "edition": "blo8_almram",
-          "sections": 79,
-          "type": "archive",
-          "identifier": "blo8_almram"
+          "edition": "9111",
+          "sections": 54,
+          "type": "turath"
         },
         {
           "title": "عمدة الأحكام",
           "author": "عبد الغني المقدسي",
-          "edition": "UmdatulAhkaamNadharAlFaaryaabee",
-          "sections": 30,
-          "type": "archive",
-          "identifier": "UmdatulAhkaamNadharAlFaaryaabee"
+          "edition": "6075",
+          "sections": 28,
+          "type": "turath"
         },
         {
           "title": "بداية المجتهد",
           "author": "ابن رشد",
-          "edition": "bidayat_almojtahid",
-          "sections": 99,
-          "type": "archive",
-          "identifier": "bidayat_almojtahid"
+          "edition": "21739",
+          "sections": 76,
+          "type": "turath"
         },
         {
           "title": "مختصر الفقه الإسلامي",
           "author": "محمد بن إبراهيم التويجري",
-          "edition": "20230709_20230709_0525",
-          "sections": 132,
-          "type": "archive",
-          "identifier": "20230709_20230709_0525"
+          "edition": "36185",
+          "sections": 109,
+          "type": "turath"
+        },
+        {
+          "title": "الشرح الممتع على زاد المستقنع",
+          "author": "محمد بن صالح العثيمين",
+          "edition": "10649",
+          "sections": 203,
+          "type": "turath"
         }
       ]
     }
@@ -874,68 +866,60 @@
     {
       "title": "رياض الصالحين",
       "author": "الإمام النووي",
-      "edition": "riyad-assalihin-arabic",
-      "sections": 78,
-      "type": "archive",
-      "identifier": "riyad-assalihin-arabic"
+      "edition": "riyad_assalihin",
+      "sections": 20,
+      "type": "riyadjson"
     },
     {
       "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
-      "author": "https:\/\/lamaisondelislam.com\/",
-      "edition": "20210924_20210924_1953",
-      "identifier": "20210924_20210924_1953",
-      "sections": 123,
-      "type": "archive",
+      "author": "",
+      "edition": "11122",
+      "sections": 112,
+      "type": "turath",
       "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
       "coverCustom": true
     },
     {
       "title": "فقه السنة",
       "author": "سيد سابق",
-      "edition": "AAlexandrina-019130",
-      "sections": 57,
-      "type": "archive",
-      "identifier": "AAlexandrina-019130"
-    },
-    {
-      "title": "منهاج المسلم",
-      "author": "أبو بكر جابر الجزائري",
-      "edition": "minhaj-al-moslim",
-      "sections": 57,
-      "type": "archive",
-      "identifier": "minhaj-al-moslim"
+      "edition": "9486",
+      "sections": 101,
+      "type": "turath"
     },
     {
       "title": "بلوغ المرام",
       "author": "ابن حجر العسقلاني",
-      "edition": "blo8_almram",
-      "sections": 79,
-      "type": "archive",
-      "identifier": "blo8_almram"
+      "edition": "9111",
+      "sections": 54,
+      "type": "turath"
     },
     {
       "title": "عمدة الأحكام",
       "author": "عبد الغني المقدسي",
-      "edition": "UmdatulAhkaamNadharAlFaaryaabee",
-      "sections": 30,
-      "type": "archive",
-      "identifier": "UmdatulAhkaamNadharAlFaaryaabee"
+      "edition": "6075",
+      "sections": 28,
+      "type": "turath"
     },
     {
       "title": "بداية المجتهد",
       "author": "ابن رشد",
-      "edition": "bidayat_almojtahid",
-      "sections": 99,
-      "type": "archive",
-      "identifier": "bidayat_almojtahid"
+      "edition": "21739",
+      "sections": 76,
+      "type": "turath"
     },
     {
       "title": "مختصر الفقه الإسلامي",
       "author": "محمد بن إبراهيم التويجري",
-      "edition": "20230709_20230709_0525",
-      "sections": 132,
-      "type": "archive",
-      "identifier": "20230709_20230709_0525"
+      "edition": "36185",
+      "sections": 109,
+      "type": "turath"
+    },
+    {
+      "title": "الشرح الممتع على زاد المستقنع",
+      "author": "محمد بن صالح العثيمين",
+      "edition": "10649",
+      "sections": 203,
+      "type": "turath"
     }
   ],
   "reciters": [
@@ -1003,12 +987,12 @@
   },
   "themeChoiceEnabled": true,
   "appUpdate": {
-    "versionCode": 180,
-    "versionName": "12.28",
+    "versionCode": 184,
+    "versionName": "12.32",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797492373463",
+    "id": "1797494917530",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
