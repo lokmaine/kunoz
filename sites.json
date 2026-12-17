@@ -1,5 +1,5 @@
 {
-  "version": 1797488328523,
+  "version": 1797492373463,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -773,6 +773,16 @@
           "sections": 78,
           "type": "archive",
           "identifier": "riyad-assalihin-arabic"
+        },
+        {
+          "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
+          "author": "https:\/\/lamaisondelislam.com\/",
+          "edition": "20210924_20210924_1953",
+          "identifier": "20210924_20210924_1953",
+          "sections": 123,
+          "type": "archive",
+          "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
+          "coverCustom": true
         }
       ]
     },
@@ -868,6 +878,16 @@
       "sections": 78,
       "type": "archive",
       "identifier": "riyad-assalihin-arabic"
+    },
+    {
+      "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
+      "author": "https:\/\/lamaisondelislam.com\/",
+      "edition": "20210924_20210924_1953",
+      "identifier": "20210924_20210924_1953",
+      "sections": 123,
+      "type": "archive",
+      "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
+      "coverCustom": true
     },
     {
       "title": "فقه السنة",
@@ -983,12 +1003,12 @@
   },
   "themeChoiceEnabled": true,
   "appUpdate": {
-    "versionCode": 176,
-    "versionName": "12.24",
+    "versionCode": 180,
+    "versionName": "12.28",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797488328523",
+    "id": "1797492373463",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
