@@ -1,5 +1,5 @@
 {
-  "version": 1797635297999,
+  "version": 1797635348687,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -588,6 +588,11 @@
       "name": "أحمد ديدات",
       "id": "PLoKeDAwNNsicq1E16HTHMj7L7Hm4l1vy0",
       "group": "شبهات"
+    },
+    {
+      "name": "عمر عبد الكافي",
+      "id": "UCKUOmGXE9Ytlc2EzpGqimtw",
+      "group": "دعاة"
     }
   ],
   "channelGroups": [
