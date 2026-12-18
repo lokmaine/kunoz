@@ -1,5 +1,5 @@
 {
-  "version": 1797635736216,
+  "version": 1797635778443,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -597,16 +597,6 @@
     {
       "name": "الشيخ نبيل العوضي",
       "id": "UCpPZKwayH_pWPF20Ls0hgVw",
-      "group": "دعاة"
-    },
-    {
-      "name": "خواطر الشعراوي",
-      "id": "UCFpSr9-qiqDazBO_QpAybCw",
-      "group": "دعاة"
-    },
-    {
-      "name": "خواطر الشعراوي",
-      "id": "PLjdstnTfkW8gaP4uGtoGPwDzCPGEhg8Ww",
       "group": "دعاة"
     }
   ],
