@@ -1,5 +1,5 @@
 {
-  "version": 1797629471298,
+  "version": 1797629571690,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -437,7 +437,7 @@
     {
       "name": "The official channel of KSA Qur’an TV ",
       "id": "UCos52azQNBgW63_9uDJoPDA",
-      "group": "قرآن"
+      "group": "مرئيات"
     },
     {
       "name": "الشيخ عبد العزيز بن باز",
@@ -563,13 +563,11 @@
   "channelGroups": [
     "مرئيات",
     "شبهات",
-    "قرآن",
     "علماء"
   ],
   "channelGroupIcons": {
     "مرئيات": "🗂️",
     "شبهات": "img:shield",
-    "قرآن": "🗂️",
     "علماء": "🕌"
   },
   "kidsChannels": [],
