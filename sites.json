@@ -1,5 +1,5 @@
 {
-  "version": 1797608825180,
+  "version": 1797608859410,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -442,7 +442,7 @@
     {
       "name": "الشيخ عبد العزيز بن باز",
       "id": "UCYZkmbBbVMWxB1gyioTPLIA",
-      "group": "علماء"
+      "group": "مرئيات"
     },
     {
       "name": "الشيخ محمد بن صالح العثيمين",
@@ -6390,7 +6390,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797608825180",
+    "id": "1797608859410",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
