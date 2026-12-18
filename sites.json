@@ -1,5 +1,5 @@
 {
-  "version": 1797636443116,
+  "version": 1797636793123,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -415,22 +415,22 @@
   ],
   "channels": [
     {
-      "name": "د. هيثم طلعت Dr. Haitham Talaat",
+      "name": "د. هيثم طلعت",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
       "group": "شبهات"
     },
     {
-      "name": "بالقرءان مع محمود نصار",
+      "name": "محمود نصار",
       "id": "UCKkUyJzPZ_auhTcAqHCDfqg",
       "group": "شبهات"
     },
     {
-      "name": "قناة زين خير الله الرسمية",
+      "name": "زين خير الله",
       "id": "UCQKqsmz6fY_4l5ilNpJ5iSw",
       "group": "شبهات"
     },
     {
-      "name": "قناة مكافح الشبهات",
+      "name": "أبو عمر الباحث",
       "id": "UCw0b2Jm2GbVryD38zvMu7eQ",
       "group": "شبهات"
     },
@@ -6348,7 +6348,8 @@
     }
   },
   "channelImages": {
-    "UCKkUyJzPZ_auhTcAqHCDfqg": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-600747667-1797636434973.jpg"
+    "UCKkUyJzPZ_auhTcAqHCDfqg": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-600747667-1797636434973.jpg",
+    "UCw0b2Jm2GbVryD38zvMu7eQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2039096928-1797636785505.jpg"
   },
   "namesSettings": {
     "audioUrls": {
@@ -6523,8 +6524,8 @@
   },
   "defaultFont": "amiriquran",
   "appUpdate": {
-    "versionCode": 296,
-    "versionName": "13.44",
+    "versionCode": 297,
+    "versionName": "13.45",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
