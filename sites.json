@@ -1,5 +1,5 @@
 {
-  "version": 1797608859410,
+  "version": 1797629471298,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -417,7 +417,7 @@
     {
       "name": "د. هيثم طلعت Dr. Haitham Talaat",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "بالقرءان مع محمود نصار",
@@ -553,6 +553,11 @@
       "name": "قرار إزالة",
       "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
       "group": "مرئيات"
+    },
+    {
+      "name": "الشيخ خالد بن عثمان السبت",
+      "id": "UCtQPDo5euwFMqId2rHbJIRw",
+      "group": "علماء"
     }
   ],
   "channelGroups": [
@@ -1722,7 +1727,7 @@
         },
         {
           "name": "أحمد خضر الطرابلسي",
-          "id": "none:",
+          "id": "arch:002_cccc0220609|رواية السوسي",
           "photo": ""
         },
         {
@@ -1807,7 +1812,7 @@
         },
         {
           "name": "محمد عمران",
-          "id": "none:",
+          "id": "arch:aaaaaa15a9-1-70ssss|تلاوات مجودة",
           "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg\/500px-%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg"
         },
         {
@@ -3377,7 +3382,7 @@
     },
     {
       "name": "أحمد خضر الطرابلسي",
-      "id": "none:",
+      "id": "arch:002_cccc0220609|رواية السوسي",
       "photo": ""
     },
     {
@@ -3462,7 +3467,7 @@
     },
     {
       "name": "محمد عمران",
-      "id": "none:",
+      "id": "arch:aaaaaa15a9-1-70ssss|تلاوات مجودة",
       "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg\/500px-%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg"
     },
     {
@@ -6385,12 +6390,15 @@
   "fontChoiceEnabled": false,
   "defaultFont": "markazi",
   "appUpdate": {
-    "versionCode": 276,
-    "versionName": "13.24",
+    "versionCode": 289,
+    "versionName": "13.37",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
     "id": "1797608859410",
-    "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
+    "title": "",
+    "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء",
+    "enabled": true,
+    "maxShows": 1
   }
 }
