@@ -1,5 +1,5 @@
 {
-  "version": 1797632922213,
+  "version": 1797633901992,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -558,6 +558,11 @@
       "name": "الشيخ خالد بن عثمان السبت",
       "id": "UCtQPDo5euwFMqId2rHbJIRw",
       "group": "علماء"
+    },
+    {
+      "name": "الدكتور إياد قنيبي - القناة الرسمية",
+      "id": "UCahYlNszeMy_PHffYvgAOHg",
+      "group": "شبهات"
     }
   ],
   "channelGroups": [
@@ -6283,6 +6288,12 @@
         "name": "الكعبة",
         "query": "الكعبة",
         "images": []
+      },
+      {
+        "icon": "🖼️",
+        "name": "كعبة",
+        "query": "كعبة",
+        "images": []
       }
     ]
   },
@@ -6400,10 +6411,75 @@
   "shamelaSettings": {},
   "themeChoiceEnabled": true,
   "fontChoiceEnabled": false,
-  "defaultFont": "markazi",
+  "fontSettings": {
+    "fetched": [
+      {
+        "id": "harmattan",
+        "name": "هرمطان Harmattan",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/harmattan\/Harmattan-Regular.ttf"
+      },
+      {
+        "id": "mada",
+        "name": "مدى Mada",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/mada\/Mada%5Bwght%5D.ttf"
+      },
+      {
+        "id": "changa",
+        "name": "شانغا Changa",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/changa\/Changa%5Bwght%5D.ttf"
+      },
+      {
+        "id": "rakkas",
+        "name": "رقاص Rakkas",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/rakkas\/Rakkas-Regular.ttf"
+      },
+      {
+        "id": "lemonada",
+        "name": "ليمونادة Lemonada",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/lemonada\/Lemonada%5Bwght%5D.ttf"
+      },
+      {
+        "id": "mirza",
+        "name": "ميرزا Mirza",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/mirza\/Mirza-Regular.ttf"
+      },
+      {
+        "id": "reemkufi",
+        "name": "ريم كوفي Reem Kufi",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/reemkufi\/ReemKufi%5Bwght%5D.ttf"
+      },
+      {
+        "id": "vazirmatn",
+        "name": "وزير Vazirmatn",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/vazirmatn\/Vazirmatn%5Bwght%5D.ttf"
+      },
+      {
+        "id": "notokufiarabic",
+        "name": "كوفي Noto Kufi",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/notokufiarabic\/NotoKufiArabic%5Bwght%5D.ttf"
+      },
+      {
+        "id": "amiriquran",
+        "name": "أميري قرآن Amiri Quran",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/amiriquran\/AmiriQuran-Regular.ttf"
+      },
+      {
+        "id": "kufam",
+        "name": "كوفام Kufam",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/kufam\/Kufam%5Bwght%5D.ttf"
+      },
+      {
+        "id": "readexpro",
+        "name": "ريديكس Readex Pro",
+        "url": "https:\/\/raw.githubusercontent.com\/google\/fonts\/main\/ofl\/readexpro\/ReadexPro%5BHEXP%2Cwght%5D.ttf"
+      }
+    ],
+    "hidden": []
+  },
+  "defaultFont": "amiriquran",
   "appUpdate": {
-    "versionCode": 291,
-    "versionName": "13.39",
+    "versionCode": 294,
+    "versionName": "13.42",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
