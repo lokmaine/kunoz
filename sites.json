@@ -1,5 +1,5 @@
 {
-  "version": 1797583864889,
+  "version": 1797589434526,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -417,7 +417,7 @@
     {
       "name": "د. هيثم طلعت Dr. Haitham Talaat",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
-      "group": "عام"
+      "group": "مرئيات"
     },
     {
       "name": "بالقرءان مع محمود نصار",
@@ -441,12 +441,12 @@
     }
   ],
   "channelGroups": [
-    "عام",
+    "مرئيات",
     "شبهات",
     "قرآن"
   ],
   "channelGroupIcons": {
-    "عام": "🗂️",
+    "مرئيات": "🗂️",
     "شبهات": "img:shield",
     "قرآن": "🗂️"
   },
@@ -464,7 +464,6 @@
   },
   "serviceGroups": [
     "عام",
-    "قنوات",
     "قصص الأنبياء"
   ],
   "serviceAssign": {
@@ -474,8 +473,7 @@
     "hijri": "عام",
     "names": "عام",
     "tools": "عام",
-    "kids": "عام",
-    "tv": "قنوات",
+    "tv": "مرئيات",
     "stories": "الرئيسية",
     "reciters": "قصص الأنبياء",
     "hadithsearch": "الرئيسية",
@@ -488,71 +486,71 @@
       "name": "قناة القرآن الكريم — مكة",
       "url": "http:\/\/m.live.net.sa:1935\/live\/quran\/gmswf.m3u8",
       "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/da\/6c\/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "قناة السنة النبوية — المدينة",
       "url": "http:\/\/m.live.net.sa:1935\/live\/sunnah\/gmswf.m3u8",
       "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/33\/92\/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "قناة اقرأ",
       "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv3\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/HPVsIa4.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "اقرأ قرآن",
       "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv2\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/HPVsIa4.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "قناة مكة",
       "url": "https:\/\/media2.streambrothers.com:1936\/8122\/8122\/playlist.m3u8",
       "logo": "https:\/\/i.ibb.co\/r2k71w5N\/download.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "تلفزيون قطر — القرآن الكريم",
       "url": "https:\/\/qatartv.akamaized.net\/hls\/live\/20000612\/qtvquran\/master.m3u8",
       "logo": "https:\/\/www.qmc.qa\/img\/LiveChannels\/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "قناة البحرين للقرآن الكريم",
       "url": "https:\/\/5c7b683162943.streamlock.net\/live\/ngrp:bahrainquran_all\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/er5hOK4.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "إذاعة الشارقة للقرآن الكريم",
       "url": "https:\/\/live.kwikmotion.com\/smcquranlive\/quranradiolive\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/MxZlOvc.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "قناة الهدى Huda TV",
       "url": "https:\/\/cdn.bestream.io:19360\/elfaro1\/elfaro1.m3u8",
       "logo": "https:\/\/i.imgur.com\/1UUjU26.png",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "السادسة",
       "url": "[https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8](https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8)",
       "logo": "",
-      "group": "عام"
+      "group": "قنوات فضائية"
     },
     {
       "name": "الرسالة",
       "url": "[https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8](https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8)",
       "logo": "",
-      "group": "عام"
+      "group": "قنوات فضائية"
     }
   ],
   "tvGroups": [
-    "عام"
+    "قنوات فضائية"
   ],
   "stories": [
     {
@@ -615,29 +613,1459 @@
       "name": "قرآن",
       "items": [
         {
-          "name": "مشاري راشد العفاسي",
-          "id": "aldiaa-quran-afasy",
+          "name": "محمود خليل الحصري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-husary\/r6\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/7\/70\/Hussary.jpg"
+        },
+        {
+          "name": "محمد رفعت",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-refaat\/r1\/|2,3,4,5,6,7,8,9,13,14,15,16,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,49,50,51,52,53,57,58,59,60,61,62,63,64,65,66,67,68,70,71,74,80,84,90,91,92,93,94,95,97,99,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/0\/0e\/Great_Rifat.jpg"
+        },
+        {
+          "name": "عبد الباسط عبد الصمد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulbasit-abdulsamad\/r3\/",
           "photo": ""
         },
         {
-          "name": "ماهر المعيقلي",
-          "id": "QuranCompleteMp3MaherAl-Muaiqly",
-          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/90\/Maher_Al_Mueaqly.png"
+          "name": "محمد صديق المنشاوي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-minshawi\/r4\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/ee\/Elminshwey.jpg"
+        },
+        {
+          "name": "محمود علي البنا",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-banna\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "مصطفى إسماعيل",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-ismail\/r2\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/55\/Mostafa_Ismaeel.jpg"
+        },
+        {
+          "name": "كامل يوسف البهتيمي",
+          "id": "iwq:870",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/39\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%83%D8%A7%D9%85%D9%84_%D9%8A%D9%88%D8%B3%D9%81.jpg\/500px-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%83%D8%A7%D9%85%D9%84_%D9%8A%D9%88%D8%B3%D9%81.jpg"
+        },
+        {
+          "name": "طه الفشني",
+          "id": "iwq:511",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/8\/8e\/Taha_al-Fashni01.jpg"
+        },
+        {
+          "name": "أبو العينين شعيشع",
+          "id": "iwq:503",
+          "photo": ""
+        },
+        {
+          "name": "حمدي الزامل",
+          "id": "iwq:815",
+          "photo": ""
+        },
+        {
+          "name": "محمد بدر حسين",
+          "id": "arch:083_20220316",
+          "photo": ""
+        },
+        {
+          "name": "عبد الفتاح الشعشاعي",
+          "id": "iwq:837",
+          "photo": ""
+        },
+        {
+          "name": "علي محمود",
+          "id": "iwq:867",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/f\/ff\/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg"
+        },
+        {
+          "name": "محمد سالمة",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "منصور الشامي الدمنهوري",
+          "id": "arch:yolyo2014_yahoo_13557578578007805",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/50\/%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A.jpg\/500px-%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A.jpg"
+        },
+        {
+          "name": "شعبان الصياد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shaban-sayyad\/r1\/|1,8,14,15,18,23,25,30,31,34,36,37,39,44,48,49,50,51,55,56,57,58,61,62,63,64,65,66,70,71,72,73,74,75,76,83,84,85,86,93,106,107,108,109,110,111,112,113,114",
+          "photo": ""
+        },
+        {
+          "name": "محمد الليثي",
+          "id": "iwq:874",
+          "photo": ""
+        },
+        {
+          "name": "راغب مصطفى غلوش",
+          "id": "arch:113_20220209",
+          "photo": ""
+        },
+        {
+          "name": "شحات محمد أنور",
+          "id": "iwq:811",
+          "photo": ""
+        },
+        {
+          "name": "محمود شحات أنور",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "أنور شحات أنور",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد محمود الطبلاوي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-tablawi\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الفتاح الطاروطي",
+          "id": "iwq:863",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/6\/6a\/Abdolfattah_Ali_Tarouti_in_International_Quran_Competition%27s_participants_Meeting_With_Ali_Khamenei_2009_%282%29.jpg"
+        },
+        {
+          "name": "أحمد نعينع",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-naina\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a9\/DrAhmedNeinaa.jpg\/500px-DrAhmedNeinaa.jpg"
+        },
+        {
+          "name": "محمد جبريل",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-jibreel\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/3\/32\/Qari_Muhammad_Jebril%2C_Ramadan_2019.png"
+        },
+        {
+          "name": "علي حسن البنا",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمود إسماعيل الشريف",
+          "id": "iwq:887",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم الشعشاعي",
+          "id": "iwq:621",
+          "photo": ""
+        },
+        {
+          "name": "سيد متولي عبد العال",
+          "id": "arch:a-2005_202aaaaaaa",
+          "photo": ""
+        },
+        {
+          "name": "أحمد محمد عامر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-amer\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد العزيز علي فرج",
+          "id": "iwq:862",
+          "photo": ""
+        },
+        {
+          "name": "حمدي عبد العزيز",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد هليل",
+          "id": "iwq:882",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن الدروي",
+          "id": "iwq:860",
+          "photo": ""
+        },
+        {
+          "name": "فتحي المليجي",
+          "id": "iwq:868",
+          "photo": ""
+        },
+        {
+          "name": "عبد الوارث إمام",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "ممدوح عامر",
+          "id": "arch:mp3---quran----telawat--by---mamdoo7----3amer",
+          "photo": ""
+        },
+        {
+          "name": "ياسر الشرقاوي",
+          "id": "arch:a-27ssssssssssssssssa",
+          "photo": ""
+        },
+        {
+          "name": "حسام الأجاوي",
+          "id": "iwq:1752",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله مطرود",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-matrood\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد رشاد الشريف",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-shareef\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمود صديق المنشاوي",
+          "id": "iwq:889",
+          "photo": ""
+        },
+        {
+          "name": "صديق أحمد حمدون",
+          "id": "arch:sadiq-ahmed-hamdoun",
+          "photo": ""
+        },
+        {
+          "name": "عمر ضياء الدين",
+          "id": "arch:omar-ben-diya-al-din",
+          "photo": ""
         },
         {
           "name": "عبد الرحمن السديس",
-          "id": "sheikhabdurrahmanassudais",
-          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/18\/Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg"
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-sudais\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/18\/Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg\/500px-Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg"
+        },
+        {
+          "name": "سعود الشريم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saud-shuraim\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/5d\/Saud_Shuraim_doing_the_Khutbah.png"
+        },
+        {
+          "name": "ماهر المعيقلي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/maher-muaiqly\/r3\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/90\/Maher_Al_Mueaqly.png"
+        },
+        {
+          "name": "عبد الله عواد الجهني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-juhani\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "بندر بليلة",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/bandar-baleela\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/87\/Bandar_Baleela.jpg\/500px-Bandar_Baleela.jpg"
+        },
+        {
+          "name": "ياسر الدوسري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yasser-dosari\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/8b\/Yasser_Al-Dosari_%28cropped%29.jpg\/500px-Yasser_Al-Dosari_%28cropped%29.jpg"
+        },
+        {
+          "name": "فيصل غزاوي",
+          "id": "iwq:2970",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/50\/Faisal_bin_Jameel_Ghazzawi_1%2C_Masjid_al-Haram.png\/500px-Faisal_bin_Jameel_Ghazzawi_1%2C_Masjid_al-Haram.png"
+        },
+        {
+          "name": "خالد الغامدي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-ghamdi\/r1\/|38,44,48,56,72,74,78,79,81,84,96,100",
+          "photo": ""
+        },
+        {
+          "name": "صالح آل طالب",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saleh-talib\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,26,27,28,29,30,31,32,33,35,36,37,40,41,42,43,48,49,50,51,52,53,54,62,63,64,65,66,67,68,69,71,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b7\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B5%D8%A7%D9%84%D8%AD_%D8%A2%D9%84_%D8%B7%D8%A7%D9%84%D8%A8.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B5%D8%A7%D9%84%D8%AD_%D8%A2%D9%84_%D8%B7%D8%A7%D9%84%D8%A8.jpg"
+        },
+        {
+          "name": "أسامة خياط",
+          "id": "iwq:620",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b1\/Usama_Khayyat%2C_Imam_and_Khatib.png\/500px-Usama_Khayyat%2C_Imam_and_Khatib.png"
+        },
+        {
+          "name": "علي جابر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-jaber\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله خياط",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khayyat\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد عبد الله السبيل",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "علي الحذيفي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-hudhaifi\/r3\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/d7\/Huthaify.jpg"
+        },
+        {
+          "name": "محمد أيوب",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-ayyub\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد المحسن القاسم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-qasim\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/de\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85.jpg"
+        },
+        {
+          "name": "صالح البدير",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salah-budair\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "حسين آل الشيخ",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hussain-sheikh\/r1\/|18,27,28,33,84",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله البعيجان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-buaijan\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/96\/Abdullah_Al-Baijan.jpg\/500px-Abdullah_Al-Baijan.jpg"
+        },
+        {
+          "name": "أحمد بن طالب بن حميد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-humaid\/r1\/|9,14,16,17,23,24,33",
+          "photo": ""
+        },
+        {
+          "name": "خالد المهنا",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-mohanna\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "صالح باثمان",
+          "id": "none:",
+          "photo": ""
         },
         {
           "name": "سعد الغامدي",
-          "id": "quran-saad-alghamdi-murattal",
-          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/43\/Saad_al_Ghamdi.jpg\/960px-Saad_al_Ghamdi.jpg"
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saad-ghamdi\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/43\/Saad_al_Ghamdi.jpg\/500px-Saad_al_Ghamdi.jpg"
         },
         {
-          "name": "محمد صديق المنشاوي",
-          "id": "quran_menshawi",
-          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/ee\/Elminshwey.jpg"
+          "name": "مشاري راشد العفاسي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mishary-alafasy\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أبو بكر الشاطري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abubakr-shatri\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "ناصر القطامي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-qatami\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/ca\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg"
+        },
+        {
+          "name": "فارس عباد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fares-abbad\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أحمد بن علي العجمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-ajmi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "خالد الجليل",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-jalil\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "إدريس أبكر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/idrees-abkar\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "صالح بو خاطر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salah-bukhatir\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "توفيق الصايغ",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tawfeeq-sayegh\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عادل الكلباني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/adel-kalbani\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/82\/Kalbani.jpg\/500px-Kalbani.jpg"
+        },
+        {
+          "name": "محمد اللحيدان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-luhaidan\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "نبيل الرفاعي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nabil-rifai\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "هاني الرفاعي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hani-rifai\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "سهل ياسين",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sahl-yassin\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "ياسين الجزائري",
+          "id": "iwq:910",
+          "photo": ""
+        },
+        {
+          "name": "عمر القزابري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-kazabri\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الكبير الحديدي",
+          "id": "iwq:1611",
+          "photo": ""
+        },
+        {
+          "name": "رشيد بلعالية",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/rachid-belalia\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "مصطفى غربي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustapha-gharbi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "العيون الكوشي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/laayoun-kouchi\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/5e\/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D9%83%D9%88%D8%B4%D9%8A.jpeg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D9%83%D9%88%D8%B4%D9%8A.jpeg"
+        },
+        {
+          "name": "محمد الإيراوي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-iraoui\/r1\/|5,6,41",
+          "photo": ""
+        },
+        {
+          "name": "حسن صالح",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hassan-saleh\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "إسلام صبحي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/islam-sobhi\/r1\/|37,39,40,45,65",
+          "photo": ""
+        },
+        {
+          "name": "هزاع البلوشي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hazza-balushi\/r1\/|2,3,4,5,7,9,10,11,16,23,24,26,27,28,33,48,58,59,60,62,64,65,66",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/50\/%D9%87%D8%B2%D8%A7%D8%B9_%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A.jpg"
+        },
+        {
+          "name": "وديع اليمني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/wadee-yamani\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "منصور السالمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mansour-salimi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن مسعد",
+          "id": "arch:20230507_20230507_1716",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن العوسي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-oosi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "رعد محمد الكردي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "بيشوا قادر الكردي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/peshawa-kurdi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "شيرزاد عبد الرحمن طاهر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shirzad-taher\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرشيد صوفي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrasheed-sufi\/r3\/",
+          "photo": ""
+        },
+        {
+          "name": "محمود علي حسن",
+          "id": "arch:mahmood---aly---hasan-----mp3---quran---telawat--khashe3a",
+          "photo": ""
+        },
+        {
+          "name": "نورين محمد صديق",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/noreen-siddiq\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "الزين محمد أحمد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/zain-ahmad\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/9e\/%D8%A7%D9%84%D8%B2%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF.png\/500px-%D8%A7%D9%84%D8%B2%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF.png"
+        },
+        {
+          "name": "عمر الدريويز",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-duraiwiz\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "علي عبد الله جابر",
+          "id": "qa:abdullaah_alee_jaabir\/",
+          "photo": ""
+        },
+        {
+          "name": "خليفة الطنيجي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalifa-tunaiji\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم الأخضر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-akhdar\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد صالح عالم شاه",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-shah\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عماد زهير حافظ",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/imad-hafez\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله بصفر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-basfar\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "يحيى حوى",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yahya-hawwa\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/1f\/%D9%8A%D8%AD%D9%8A%D9%89_%D8%AD%D9%88%D9%89.jpg\/500px-%D9%8A%D8%AD%D9%8A%D9%89_%D8%AD%D9%88%D9%89.jpg"
+        },
+        {
+          "name": "خالد عبد الكافي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-abdulkafi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "ماجد الزامل",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/majed-zamil\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد العزيز الزهراني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-zahrani\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد عبد الكريم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-abdulkareem\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "صابر عبد الحكم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saber-abdulhakam\/r10\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد أبو سنينة",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-abusnaina\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "الدوكالي محمد العالم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/dokali-alim\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "طارق عبد الغني دعوب",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tareq-daawob\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم الجرمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-jormy\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "مفتاح السلطني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muftah-saltani\/r5\/",
+          "photo": ""
+        },
+        {
+          "name": "علي حجاج السويسي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-souissi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد محيسني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-muhaisni\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم العسيري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-asiri\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد البراك",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-barrak\/r1\/|2,3,4,5,6,7,8,9,10,11,13,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,38,39,40,41,42,43,46,47,48,49,58,59,60,61,62,63,64,65,66",
+          "photo": ""
+        },
+        {
+          "name": "فهد الكندري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fahad-kandari\/r1\/|3,4,5,7,8,9,10,11,13,15,16,20,21,24,25,26,27,28,29,32,33,34,35,37,38,39,40,41,43,44,45,46,47,48,49,50,65",
+          "photo": ""
+        },
+        {
+          "name": "أحمد الحواشي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-hawashi\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/c\/cd\/Alhawashi.jpg"
+        },
+        {
+          "name": "عبد الله الخياط",
+          "id": "iwq:497",
+          "photo": ""
+        },
+        {
+          "name": "خالد القحطاني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-qahtani\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الولي الأركاني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulwali-arkani\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد المجيد الأركاني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmajeed-arkani\/r1\/|2,3,4,5,6,7,8,9,10,11,13,16,17,20,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,41,42,43,44,45,46,47,48,49,51,52,53,54,55,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77",
+          "photo": ""
+        },
+        {
+          "name": "معيض الحارثي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/moeedh-harthi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد الهادي توري",
+          "id": "arch:alfirdwsiy1433_gmail_039cccccccccccccccccccccccc",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم الدوسري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-dosari\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد الحسن بوصو",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد خليل القارئ",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-khalil\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد العزيز الأحمد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-ahmad\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a0\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF.jpg"
+        },
+        {
+          "name": "عبد الله المطرود",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-matrood\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/4\/41\/Abdullah_Al_Matroud.jpg"
+        },
+        {
+          "name": "جمال شاكر عبد الله",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/jamal-abdullah\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "حسن الدغريري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hassan-daghriri\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "حمد الدغريري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hamad-daghriri\/r1\/|3,4,5,6,7,8,9,10,11,14,15,16,17,18,20,22,24,25,26,28,30,32,33,34,35,37",
+          "photo": ""
+        },
+        {
+          "name": "أحمد سعود",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-saud\/r1\/|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84",
+          "photo": ""
+        },
+        {
+          "name": "محمد طه الجنيد",
+          "id": "iwq:2262",
+          "photo": ""
+        },
+        {
+          "name": "حماد الدوسري",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "حاتم فريد الواعر",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hatem-waer\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الخلف",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khalaf\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "زياد باتل",
+          "id": "arch:ziad-batel",
+          "photo": ""
+        },
+        {
+          "name": "زكريا حمامة",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/zakaria-hamama\/r1\/|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,33,34,35,37,38,39,40,41,42,43,45,46,47,48,49,50,51,52,53,54,55,57,58,59,60,61,62,63,64,65,66,68,69,70,71,72,73,74,75,77,78,79,80,81,82,83,84,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن الماجد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-majed\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "نايف الفيصل",
+          "id": "iwq:2424",
+          "photo": ""
+        },
+        {
+          "name": "صالح الصاهود",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saleh-sahood\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "سلمان العتيبي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salman-otaibi\/r1\/|4,5,6,7,8,9,12,13,15,16,17,18,20,21,22,24,26,27,28,29,30,31,33,34,35,37,41,42,43,44,45,47,49,51,53,54,57,60,65",
+          "photo": ""
+        },
+        {
+          "name": "بدر التركي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/badr-turki\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/7d\/Photo_of_badr_al-turki_in_2023.jpg\/500px-Photo_of_badr_al-turki_in_2023.jpg"
+        },
+        {
+          "name": "وليد الدليمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/waleed-dulaimi\/r1\/|2,3,4,5,6,7,9,10,13,14,15,16,18,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,38,40,42,43,44,46,47,55,56,57,58,59,60,61,62,64,65,66,67,68,69,71,72,73,74,76,77",
+          "photo": ""
+        },
+        {
+          "name": "وليد النائحي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/waleed-naehi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أحمد الطرابلسي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-tarabulsi\/r2\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله كامل",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-kamel\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "مصطفى اللاهوني",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-lahouni\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد رجب",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عادل ريان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/adel-rayyan\/r1\/",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/40\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A7%D8%AF%D9%84_%D8%B1%D9%8A%D8%A7%D9%86_2013-11-02_16-56.jpg\/500px-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A7%D8%AF%D9%84_%D8%B1%D9%8A%D8%A7%D9%86_2013-11-02_16-56.jpg"
+        },
+        {
+          "name": "خالد الشريمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-shuraimi\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42",
+          "photo": ""
+        },
+        {
+          "name": "عبد المحسن العبيكان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-obaikan\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد المحسن الحارثي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-harthi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "يحيى الزهراني",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الكندري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-kandari\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "قتيبة الزويد",
+          "id": "arch:rabieaaa2043_gmail_0262457247524572457247",
+          "photo": ""
+        },
+        {
+          "name": "عيسى عمر سناكو",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/issa-sanankoua\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "يوسف كالو",
+          "id": "iwq:1570",
+          "photo": ""
+        },
+        {
+          "name": "يوسف العيدروس",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-aidarous\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "يوسف بن نوح أحمد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-ahmad\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "معمر زين العابدين",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "كاري صبحي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "طارق محمد",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "رعد الكردي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "هيثم الدخين",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/haitham-dukhain\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الموسى",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-mousa\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد صديق البخاري",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد الفقيه",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-faqih\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أحمد ديبان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-deeban\/r7\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن الشحات",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-shahat\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أحمد خضر الطرابلسي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم العتيبي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله غيلان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-ghailan\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "ناصر الماجد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-majed\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله البريمي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-buraimi\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,26,27,28,29,30,33,34,35,37,38,39,40,41,42,43,44,45,46,47,48,51,52,53,54,56",
+          "photo": ""
+        },
+        {
+          "name": "جاسم الأميري",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "حسن الورافي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "فؤاد الخامري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fouad-khamiri\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "سامي الحسن",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sami-hassan\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,21,22,23,25,28,29,30,31,33,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,51,52,53,54,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,83,84,85,89,90,96,98,99,100,101,103,106,107,108,113,114",
+          "photo": ""
+        },
+        {
+          "name": "عبد السلام الهنيدي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "علي البراق",
+          "id": "arch:Ali-Alburaq",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/11\/Ali_Barrak.jpg"
+        },
+        {
+          "name": "محمد الهادي حناشي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد سعيد النحاس",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمود حسين منصور",
+          "id": "iwq:890",
+          "photo": ""
+        },
+        {
+          "name": "سيد سعيد",
+          "id": "iwq:818",
+          "photo": ""
+        },
+        {
+          "name": "عنتر مسلم",
+          "id": "arch:019-al-shaikh-antar-musalam-mariam",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/d0\/Antar_Mosallam.jpg"
+        },
+        {
+          "name": "شعبان عبد العزيز الصياد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shaban-sayyad\/r1\/|1,8,14,15,18,23,25,30,31,34,36,37,39,44,48,49,50,51,55,56,57,58,61,62,63,64,65,66,70,71,72,73,74,75,76,83,84,85,86,93,106,107,108,109,110,111,112,113,114",
+          "photo": ""
+        },
+        {
+          "name": "محمد عمران",
+          "id": "none:",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg\/500px-%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg"
+        },
+        {
+          "name": "نصر الدين طوبار",
+          "id": "iwq:898",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/79\/Nasr_El-Din_Tobar.jpg\/500px-Nasr_El-Din_Tobar.jpg"
+        },
+        {
+          "name": "سعيد حافظ",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "إبراهيم المنصوري",
+          "id": "iwq:797",
+          "photo": ""
+        },
+        {
+          "name": "عبد الفتاح الفشني",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "حسن عوض",
+          "id": "arch:hassan-awad-al-dashnawi",
+          "photo": ""
+        },
+        {
+          "name": "محمود عبد الحكم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-abdulhakam\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد عبد العزيز حصان",
+          "id": "iwq:878",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/91\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86.jpg"
+        },
+        {
+          "name": "عبد الباسط هاشم",
+          "id": "iwq:2221",
+          "photo": ""
+        },
+        {
+          "name": "أحمد الرزيقي",
+          "id": "iwq:509",
+          "photo": ""
+        },
+        {
+          "name": "حلمي الجمل",
+          "id": "iwq:814",
+          "photo": ""
+        },
+        {
+          "name": "صالح الجمل",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمود أبو الوفا الصعيدي",
+          "id": "iwq:1181",
+          "photo": ""
+        },
+        {
+          "name": "جمال الفشني",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "ممدوح إبراهيم جودة",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "ياسر عبد الباسط",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "طارق عبد الباسط",
+          "id": "arch:48--kb-tareq--abd--albaset--abd--alsamad--mp3--full--mushaf--quran--114--sora-",
+          "photo": ""
+        },
+        {
+          "name": "محمد عبد الوهاب الطنطاوي",
+          "id": "iwq:756",
+          "photo": ""
+        },
+        {
+          "name": "حجاج الهنداوي",
+          "id": "iwq:812",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الطنبولي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "إسماعيل الطنطاوي",
+          "id": "arch:ismail-al-sayed-al-tantawi",
+          "photo": ""
+        },
+        {
+          "name": "علي الشمري",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "خالد الوهيبي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-wahaibi\/r1\/|2,21,22,23,26,27,28,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله السالم",
+          "id": "iwq:1006",
+          "photo": ""
+        },
+        {
+          "name": "عبد العزيز سحيم",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdelaziz-sheim\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,52,53,54,57,58,59,60,61,62,63,64,65,68,69,70,71,73,74,76,77,78,79,80,81,82,83,84,85,86,88,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,113,114",
+          "photo": ""
+        },
+        {
+          "name": "محمد عثمان خان",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-khan\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد هشام حسن",
+          "id": "arch:002_20221129_20221129_1916",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن الجريذي",
+          "id": "iwq:2432",
+          "photo": ""
+        },
+        {
+          "name": "أحمد النفيس",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-nufais\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن المري",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد العزيز العسيري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-asiri\/r1\/|29,33,34,38,42,43,44,46,47,48,58,59,60,61,62,64,65,68,74,79,82,84,85,90,91,92,94,95,96,97,98,100,102,103,104,105,106,108,109,111,113,114",
+          "photo": ""
+        },
+        {
+          "name": "محمد البخيت",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-bukhait\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "أحمد الحذيفي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-hudhaifi\/r1\/|33,37,40,46",
+          "photo": ""
+        },
+        {
+          "name": "يوسف الشويعي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-shoaey\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "ناصر العصفور",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-asfour\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عمار المال علي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "علي السعيد",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "حمد سنان",
+          "id": "qa:hamad_sinan\/",
+          "photo": ""
+        },
+        {
+          "name": "يوسف أبكر",
+          "id": "iwq:2958",
+          "photo": ""
+        },
+        {
+          "name": "أبو بكر الظبي",
+          "id": "iwq:3154",
+          "photo": ""
+        },
+        {
+          "name": "رشيد إفراد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/rachid-ifrad\/r1\/|2,3,4,5,6,7,8,9,10,11,15,16,17,19,21,24,32,34,44,45,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,72,73,76,77,78,80,81,83,84,85,90,91,92,95,96,97,98,99,100,101,102,103,105,106,107,108,110,111,113,114",
+          "photo": ""
+        },
+        {
+          "name": "خالد كريم محمدي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-mohammadi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "فاتح سفرجيك",
+          "id": "iwq:2395",
+          "photo": ""
+        },
+        {
+          "name": "مزمل حسب الله",
+          "id": "arch:muzammil-hasaballah",
+          "photo": ""
+        },
+        {
+          "name": "أحمد بن محمد العجلان",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله القرافي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-qarafi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله السليمان",
+          "id": "arch:abdullah-al-suleiman",
+          "photo": ""
+        },
+        {
+          "name": "محمد الشريم",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عادل العيسى",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "سامي الدوسري",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sami-dosari\/r1\/|1,3,4,5,6,7,10,11,15,16,17,18,19,20,21,22,23,24,25,26,27,28,36,37,38,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77",
+          "photo": ""
+        },
+        {
+          "name": "فيصل الحليبي",
+          "id": "iwq:752",
+          "photo": ""
+        },
+        {
+          "name": "بندر العتيبي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرحمن الشعلان",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله العبيدان",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد صالح",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "ماجد العنزي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/majed-anazi\/r1\/|2",
+          "photo": ""
+        },
+        {
+          "name": "يحيى العثمان",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "كريم منصوري",
+          "id": "iwq:2446",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%DA%A9%D8%B1%DB%8C%D9%85_%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C_%283%29.jpg\/500px-%DA%A9%D8%B1%DB%8C%D9%85_%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C_%283%29.jpg"
+        },
+        {
+          "name": "شحاتة محمد علي",
+          "id": "arch:128kb-she7ata--mo7ammad--aly--mp3--full--mushaf--quran--114--sora--",
+          "photo": ""
+        },
+        {
+          "name": "محمد الفقي",
+          "id": "arch:alfirdwsiy2018_gmail_067jjjjjjjjjjjjjjjjjjjjjjjjjjjjj",
+          "photo": ""
+        },
+        {
+          "name": "أحمد البليطي",
+          "id": "arch:ahmed-elsayed-elbality",
+          "photo": ""
+        },
+        {
+          "name": "محمد سليمان",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "علي عبد الرحمن الحذيفي",
+          "id": "iwq:1253",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الماجد",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "فهد الغراب",
+          "id": "iwq:532",
+          "photo": ""
+        },
+        {
+          "name": "علي صالح محمد علي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد رشاد",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "عبد الحكيم عبد اللطيف",
+          "id": "iwq:1177",
+          "photo": ""
+        },
+        {
+          "name": "أحمد عيسى المعصراوي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-masarawi\/r1\/",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/e\/e0\/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%B3%D9%89_%D8%A7%D9%84%D9%85%D8%B9%D8%B5%D8%B1%D8%A7%D9%88%D9%8A.jpg"
+        },
+        {
+          "name": "أيمن رشدي سويد",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ayman-rushdi-swaid\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "محمد كريم راجح",
+          "id": "iwq:3035",
+          "photo": ""
+        },
+        {
+          "name": "بكري الطرابيشي",
+          "id": "none:",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/4\/4e\/Tarabishi.jpg"
+        },
+        {
+          "name": "محيي الدين الكردي",
+          "id": "arch:AbiElHassanElkourdi",
+          "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/4\/4b\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D9%85%D8%AD%D9%8A%D9%8A_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D8%B1%D8%AF%D9%8A.jpg"
+        },
+        {
+          "name": "أبو الحسن الكردي",
+          "id": "arch:alfirdwsiy2018_gmail_002_20iiiiiiiiiiiiiiiiiiiiiiii",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرزاق الحلبي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "هشام الهراز",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hicham-lharraz\/r1\/|33",
+          "photo": ""
+        },
+        {
+          "name": "محمد الحافظ",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-hafiz\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+          "photo": ""
+        },
+        {
+          "name": "عبد الله الشنقيطي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد المختار الشنقيطي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد محمود ولد البشير",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "محمد المصطفى ولد بيات",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "سيدي يحيى ولد إبراهيم",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "يونس اسويلص",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/younes-souilass\/r1\/|3,4,5,6,7,8,9,44,49,55,58,59,60,61,62,63,64,65,66,68,69,70,72,74,75,83,84,85,87,88,92,94,96,98,99,100,101,102,103,104,105,106,107,108,109,110,111,113,114",
+          "photo": ""
+        },
+        {
+          "name": "مصطفى رعد العزاوي",
+          "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-azzawi\/r1\/",
+          "photo": ""
+        },
+        {
+          "name": "خليل إسماعيل",
+          "id": "iwq:1951",
+          "photo": ""
+        },
+        {
+          "name": "وليد الفلوجي",
+          "id": "iwq:1883",
+          "photo": ""
+        },
+        {
+          "name": "عبد الرزاق الدليمي",
+          "id": "iwq:1180",
+          "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c8\/Abdulrazaq_al-Dulaimi.jpg\/500px-Abdulrazaq_al-Dulaimi.jpg"
+        },
+        {
+          "name": "عامر الكاظمي",
+          "id": "arch:Way2sona_20151221_1450",
+          "photo": ""
+        },
+        {
+          "name": "رافع العامري",
+          "id": "iwq:3260",
+          "photo": ""
+        },
+        {
+          "name": "ستار طه",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "خالد العزاوي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "أحمد الدباغ",
+          "id": "arch:01_20200825_20200825_1435",
+          "photo": ""
+        },
+        {
+          "name": "جاسم محمد",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "حيدر الموصلي",
+          "id": "none:",
+          "photo": ""
+        },
+        {
+          "name": "ميثم التمار",
+          "id": "iwq:3044",
+          "photo": ""
         }
       ]
     },
@@ -646,94 +2074,8 @@
       "items": []
     }
   ],
-  "audioLibrarySections": [
-    {
-      "name": "سنة",
-      "items": [
-        {
-          "name": "رياض الصالحين — كتاب صوتي (الجزء الأول)",
-          "id": "ba_032010_hotmail_Mp3",
-          "photo": ""
-        },
-        {
-          "name": "رياض الصالحين — كتاب صوتي (الجزء الثاني)",
-          "id": "ba_032010_hotmail_Mp3_201812",
-          "photo": ""
-        },
-        {
-          "name": "شرح الأربعين النووية — إبراهيم الرحيلي",
-          "id": "islami-155_202409",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "name": "فقه",
-      "items": [
-        {
-          "name": "شرح منهاج المسلم",
-          "id": "minhaj_almuslim",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "name": "سيرة",
-      "items": []
-    }
-  ],
-  "kidsAudioLibrarySections": [
-    {
-      "name": "قصص الأنبياء",
-      "items": [
-        {
-          "name": "قصص الأنبياء للأطفال — محمد عبد الملك",
-          "id": "rabi23462363265eaaa2020_yahoo_65",
-          "photo": ""
-        },
-        {
-          "name": "قصص الأنبياء — نبيل العوضي",
-          "id": "prophets_stories_Nabel-ElAwadde",
-          "photo": ""
-        },
-        {
-          "name": "قصص القرآن الكريم — نواف السالم",
-          "id": "Nawaf_Salem-5_uP_bY_mUSLEm",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "name": "سيرة",
-      "items": [
-        {
-          "name": "السيرة النبوية — نبيل العوضي",
-          "id": "seera_nabawiya_al3awadi",
-          "photo": ""
-        },
-        {
-          "name": "قصص الصحابة",
-          "id": "Qisas_Sahaba",
-          "photo": ""
-        }
-      ]
-    },
-    {
-      "name": "أخلاق",
-      "items": [
-        {
-          "name": "صور من حياة الصحابة",
-          "id": "Sowar_min_Hayat_Sahaba",
-          "photo": ""
-        },
-        {
-          "name": "أخلاق المسلم — محمد ناصر الدين الألباني",
-          "id": "Akhla9_Al_Moslem_Torath_Cheikh_Al_Albani_up-by-muslem",
-          "photo": ""
-        }
-      ]
-    }
-  ],
+  "audioLibrarySections": [],
+  "kidsAudioLibrarySections": [],
   "librarySections": [
     {
       "name": "السنة",
@@ -926,29 +2268,1459 @@
   ],
   "reciters": [
     {
-      "name": "مشاري راشد العفاسي",
-      "id": "aldiaa-quran-afasy",
+      "name": "محمود خليل الحصري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-husary\/r6\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/7\/70\/Hussary.jpg"
+    },
+    {
+      "name": "محمد رفعت",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-refaat\/r1\/|2,3,4,5,6,7,8,9,13,14,15,16,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,49,50,51,52,53,57,58,59,60,61,62,63,64,65,66,67,68,70,71,74,80,84,90,91,92,93,94,95,97,99,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/0\/0e\/Great_Rifat.jpg"
+    },
+    {
+      "name": "عبد الباسط عبد الصمد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulbasit-abdulsamad\/r3\/",
       "photo": ""
     },
     {
-      "name": "ماهر المعيقلي",
-      "id": "QuranCompleteMp3MaherAl-Muaiqly",
-      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/90\/Maher_Al_Mueaqly.png"
+      "name": "محمد صديق المنشاوي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-minshawi\/r4\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/ee\/Elminshwey.jpg"
+    },
+    {
+      "name": "محمود علي البنا",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-banna\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "مصطفى إسماعيل",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-ismail\/r2\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/55\/Mostafa_Ismaeel.jpg"
+    },
+    {
+      "name": "كامل يوسف البهتيمي",
+      "id": "iwq:870",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/3\/39\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%83%D8%A7%D9%85%D9%84_%D9%8A%D9%88%D8%B3%D9%81.jpg\/500px-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%83%D8%A7%D9%85%D9%84_%D9%8A%D9%88%D8%B3%D9%81.jpg"
+    },
+    {
+      "name": "طه الفشني",
+      "id": "iwq:511",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/8\/8e\/Taha_al-Fashni01.jpg"
+    },
+    {
+      "name": "أبو العينين شعيشع",
+      "id": "iwq:503",
+      "photo": ""
+    },
+    {
+      "name": "حمدي الزامل",
+      "id": "iwq:815",
+      "photo": ""
+    },
+    {
+      "name": "محمد بدر حسين",
+      "id": "arch:083_20220316",
+      "photo": ""
+    },
+    {
+      "name": "عبد الفتاح الشعشاعي",
+      "id": "iwq:837",
+      "photo": ""
+    },
+    {
+      "name": "علي محمود",
+      "id": "iwq:867",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/f\/ff\/%D8%B9%D9%84%D9%8A_%D9%85%D8%AD%D9%85%D9%88%D8%AF.jpg"
+    },
+    {
+      "name": "محمد سالمة",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "منصور الشامي الدمنهوري",
+      "id": "arch:yolyo2014_yahoo_13557578578007805",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/50\/%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A.jpg\/500px-%D9%85%D9%86%D8%B5%D9%88%D8%B1_%D8%B3%D8%B9%D8%AF_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A.jpg"
+    },
+    {
+      "name": "شعبان الصياد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shaban-sayyad\/r1\/|1,8,14,15,18,23,25,30,31,34,36,37,39,44,48,49,50,51,55,56,57,58,61,62,63,64,65,66,70,71,72,73,74,75,76,83,84,85,86,93,106,107,108,109,110,111,112,113,114",
+      "photo": ""
+    },
+    {
+      "name": "محمد الليثي",
+      "id": "iwq:874",
+      "photo": ""
+    },
+    {
+      "name": "راغب مصطفى غلوش",
+      "id": "arch:113_20220209",
+      "photo": ""
+    },
+    {
+      "name": "شحات محمد أنور",
+      "id": "iwq:811",
+      "photo": ""
+    },
+    {
+      "name": "محمود شحات أنور",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "أنور شحات أنور",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد محمود الطبلاوي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-tablawi\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الفتاح الطاروطي",
+      "id": "iwq:863",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/6\/6a\/Abdolfattah_Ali_Tarouti_in_International_Quran_Competition%27s_participants_Meeting_With_Ali_Khamenei_2009_%282%29.jpg"
+    },
+    {
+      "name": "أحمد نعينع",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-naina\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a9\/DrAhmedNeinaa.jpg\/500px-DrAhmedNeinaa.jpg"
+    },
+    {
+      "name": "محمد جبريل",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-jibreel\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/3\/32\/Qari_Muhammad_Jebril%2C_Ramadan_2019.png"
+    },
+    {
+      "name": "علي حسن البنا",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمود إسماعيل الشريف",
+      "id": "iwq:887",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم الشعشاعي",
+      "id": "iwq:621",
+      "photo": ""
+    },
+    {
+      "name": "سيد متولي عبد العال",
+      "id": "arch:a-2005_202aaaaaaa",
+      "photo": ""
+    },
+    {
+      "name": "أحمد محمد عامر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-amer\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد العزيز علي فرج",
+      "id": "iwq:862",
+      "photo": ""
+    },
+    {
+      "name": "حمدي عبد العزيز",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد هليل",
+      "id": "iwq:882",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن الدروي",
+      "id": "iwq:860",
+      "photo": ""
+    },
+    {
+      "name": "فتحي المليجي",
+      "id": "iwq:868",
+      "photo": ""
+    },
+    {
+      "name": "عبد الوارث إمام",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "ممدوح عامر",
+      "id": "arch:mp3---quran----telawat--by---mamdoo7----3amer",
+      "photo": ""
+    },
+    {
+      "name": "ياسر الشرقاوي",
+      "id": "arch:a-27ssssssssssssssssa",
+      "photo": ""
+    },
+    {
+      "name": "حسام الأجاوي",
+      "id": "iwq:1752",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله مطرود",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-matrood\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد رشاد الشريف",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-shareef\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمود صديق المنشاوي",
+      "id": "iwq:889",
+      "photo": ""
+    },
+    {
+      "name": "صديق أحمد حمدون",
+      "id": "arch:sadiq-ahmed-hamdoun",
+      "photo": ""
+    },
+    {
+      "name": "عمر ضياء الدين",
+      "id": "arch:omar-ben-diya-al-din",
+      "photo": ""
     },
     {
       "name": "عبد الرحمن السديس",
-      "id": "sheikhabdurrahmanassudais",
-      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/18\/Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg"
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-sudais\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/18\/Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg\/500px-Abdul-Rahman_Al-Sudais_%28Cropped%2C_2011%29.jpg"
+    },
+    {
+      "name": "سعود الشريم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saud-shuraim\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/5d\/Saud_Shuraim_doing_the_Khutbah.png"
+    },
+    {
+      "name": "ماهر المعيقلي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/maher-muaiqly\/r3\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/90\/Maher_Al_Mueaqly.png"
+    },
+    {
+      "name": "عبد الله عواد الجهني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-juhani\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "بندر بليلة",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/bandar-baleela\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/87\/Bandar_Baleela.jpg\/500px-Bandar_Baleela.jpg"
+    },
+    {
+      "name": "ياسر الدوسري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yasser-dosari\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/8b\/Yasser_Al-Dosari_%28cropped%29.jpg\/500px-Yasser_Al-Dosari_%28cropped%29.jpg"
+    },
+    {
+      "name": "فيصل غزاوي",
+      "id": "iwq:2970",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/50\/Faisal_bin_Jameel_Ghazzawi_1%2C_Masjid_al-Haram.png\/500px-Faisal_bin_Jameel_Ghazzawi_1%2C_Masjid_al-Haram.png"
+    },
+    {
+      "name": "خالد الغامدي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-ghamdi\/r1\/|38,44,48,56,72,74,78,79,81,84,96,100",
+      "photo": ""
+    },
+    {
+      "name": "صالح آل طالب",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saleh-talib\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,26,27,28,29,30,31,32,33,35,36,37,40,41,42,43,48,49,50,51,52,53,54,62,63,64,65,66,67,68,69,71,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b7\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B5%D8%A7%D9%84%D8%AD_%D8%A2%D9%84_%D8%B7%D8%A7%D9%84%D8%A8.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B5%D8%A7%D9%84%D8%AD_%D8%A2%D9%84_%D8%B7%D8%A7%D9%84%D8%A8.jpg"
+    },
+    {
+      "name": "أسامة خياط",
+      "id": "iwq:620",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/b\/b1\/Usama_Khayyat%2C_Imam_and_Khatib.png\/500px-Usama_Khayyat%2C_Imam_and_Khatib.png"
+    },
+    {
+      "name": "علي جابر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-jaber\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله خياط",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khayyat\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد عبد الله السبيل",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "علي الحذيفي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-hudhaifi\/r3\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/d7\/Huthaify.jpg"
+    },
+    {
+      "name": "محمد أيوب",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-ayyub\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد المحسن القاسم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-qasim\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/de\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85.jpg"
+    },
+    {
+      "name": "صالح البدير",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salah-budair\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "حسين آل الشيخ",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hussain-sheikh\/r1\/|18,27,28,33,84",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله البعيجان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-buaijan\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/96\/Abdullah_Al-Baijan.jpg\/500px-Abdullah_Al-Baijan.jpg"
+    },
+    {
+      "name": "أحمد بن طالب بن حميد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-humaid\/r1\/|9,14,16,17,23,24,33",
+      "photo": ""
+    },
+    {
+      "name": "خالد المهنا",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-mohanna\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "صالح باثمان",
+      "id": "none:",
+      "photo": ""
     },
     {
       "name": "سعد الغامدي",
-      "id": "quran-saad-alghamdi-murattal",
-      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/43\/Saad_al_Ghamdi.jpg\/960px-Saad_al_Ghamdi.jpg"
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saad-ghamdi\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/43\/Saad_al_Ghamdi.jpg\/500px-Saad_al_Ghamdi.jpg"
     },
     {
-      "name": "محمد صديق المنشاوي",
-      "id": "quran_menshawi",
-      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/ee\/Elminshwey.jpg"
+      "name": "مشاري راشد العفاسي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mishary-alafasy\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أبو بكر الشاطري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abubakr-shatri\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "ناصر القطامي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-qatami\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/ca\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A.jpg"
+    },
+    {
+      "name": "فارس عباد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fares-abbad\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أحمد بن علي العجمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-ajmi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "خالد الجليل",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-jalil\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "إدريس أبكر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/idrees-abkar\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "صالح بو خاطر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salah-bukhatir\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "توفيق الصايغ",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tawfeeq-sayegh\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عادل الكلباني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/adel-kalbani\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/8\/82\/Kalbani.jpg\/500px-Kalbani.jpg"
+    },
+    {
+      "name": "محمد اللحيدان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-luhaidan\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "نبيل الرفاعي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nabil-rifai\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "هاني الرفاعي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hani-rifai\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "سهل ياسين",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sahl-yassin\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "ياسين الجزائري",
+      "id": "iwq:910",
+      "photo": ""
+    },
+    {
+      "name": "عمر القزابري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-kazabri\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الكبير الحديدي",
+      "id": "iwq:1611",
+      "photo": ""
+    },
+    {
+      "name": "رشيد بلعالية",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/rachid-belalia\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "مصطفى غربي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustapha-gharbi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "العيون الكوشي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/laayoun-kouchi\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/5\/5e\/%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D9%83%D9%88%D8%B4%D9%8A.jpeg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%84%D9%84%D9%82%D8%A7%D8%B1%D8%A6_%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%A7%D9%84%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D9%83%D9%88%D8%B4%D9%8A.jpeg"
+    },
+    {
+      "name": "محمد الإيراوي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-iraoui\/r1\/|5,6,41",
+      "photo": ""
+    },
+    {
+      "name": "حسن صالح",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hassan-saleh\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "إسلام صبحي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/islam-sobhi\/r1\/|37,39,40,45,65",
+      "photo": ""
+    },
+    {
+      "name": "هزاع البلوشي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hazza-balushi\/r1\/|2,3,4,5,7,9,10,11,16,23,24,26,27,28,33,48,58,59,60,62,64,65,66",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/5\/50\/%D9%87%D8%B2%D8%A7%D8%B9_%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%B4%D9%8A.jpg"
+    },
+    {
+      "name": "وديع اليمني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/wadee-yamani\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "منصور السالمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mansour-salimi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن مسعد",
+      "id": "arch:20230507_20230507_1716",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن العوسي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-oosi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "رعد محمد الكردي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "بيشوا قادر الكردي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/peshawa-kurdi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "شيرزاد عبد الرحمن طاهر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shirzad-taher\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرشيد صوفي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrasheed-sufi\/r3\/",
+      "photo": ""
+    },
+    {
+      "name": "محمود علي حسن",
+      "id": "arch:mahmood---aly---hasan-----mp3---quran---telawat--khashe3a",
+      "photo": ""
+    },
+    {
+      "name": "نورين محمد صديق",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/noreen-siddiq\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "الزين محمد أحمد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/zain-ahmad\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/9\/9e\/%D8%A7%D9%84%D8%B2%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF.png\/500px-%D8%A7%D9%84%D8%B2%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A3%D8%AD%D9%85%D8%AF.png"
+    },
+    {
+      "name": "عمر الدريويز",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-duraiwiz\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "علي عبد الله جابر",
+      "id": "qa:abdullaah_alee_jaabir\/",
+      "photo": ""
+    },
+    {
+      "name": "خليفة الطنيجي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalifa-tunaiji\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم الأخضر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-akhdar\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد صالح عالم شاه",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-shah\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عماد زهير حافظ",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/imad-hafez\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله بصفر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-basfar\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "يحيى حوى",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yahya-hawwa\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/1\/1f\/%D9%8A%D8%AD%D9%8A%D9%89_%D8%AD%D9%88%D9%89.jpg\/500px-%D9%8A%D8%AD%D9%8A%D9%89_%D8%AD%D9%88%D9%89.jpg"
+    },
+    {
+      "name": "خالد عبد الكافي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-abdulkafi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "ماجد الزامل",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/majed-zamil\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد العزيز الزهراني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-zahrani\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد عبد الكريم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-abdulkareem\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "صابر عبد الحكم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saber-abdulhakam\/r10\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد أبو سنينة",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-abusnaina\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "الدوكالي محمد العالم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/dokali-alim\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "طارق عبد الغني دعوب",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tareq-daawob\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم الجرمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-jormy\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "مفتاح السلطني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muftah-saltani\/r5\/",
+      "photo": ""
+    },
+    {
+      "name": "علي حجاج السويسي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-souissi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد محيسني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-muhaisni\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم العسيري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-asiri\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد البراك",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-barrak\/r1\/|2,3,4,5,6,7,8,9,10,11,13,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,38,39,40,41,42,43,46,47,48,49,58,59,60,61,62,63,64,65,66",
+      "photo": ""
+    },
+    {
+      "name": "فهد الكندري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fahad-kandari\/r1\/|3,4,5,7,8,9,10,11,13,15,16,20,21,24,25,26,27,28,29,32,33,34,35,37,38,39,40,41,43,44,45,46,47,48,49,50,65",
+      "photo": ""
+    },
+    {
+      "name": "أحمد الحواشي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-hawashi\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/c\/cd\/Alhawashi.jpg"
+    },
+    {
+      "name": "عبد الله الخياط",
+      "id": "iwq:497",
+      "photo": ""
+    },
+    {
+      "name": "خالد القحطاني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-qahtani\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الولي الأركاني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulwali-arkani\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد المجيد الأركاني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmajeed-arkani\/r1\/|2,3,4,5,6,7,8,9,10,11,13,16,17,20,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,41,42,43,44,45,46,47,48,49,51,52,53,54,55,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77",
+      "photo": ""
+    },
+    {
+      "name": "معيض الحارثي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/moeedh-harthi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد الهادي توري",
+      "id": "arch:alfirdwsiy1433_gmail_039cccccccccccccccccccccccc",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم الدوسري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ibrahim-dosari\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد الحسن بوصو",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد خليل القارئ",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-khalil\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد العزيز الأحمد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-ahmad\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/a\/a0\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF.jpg\/500px-%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF.jpg"
+    },
+    {
+      "name": "عبد الله المطرود",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-matrood\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/4\/41\/Abdullah_Al_Matroud.jpg"
+    },
+    {
+      "name": "جمال شاكر عبد الله",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/jamal-abdullah\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "حسن الدغريري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hassan-daghriri\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "حمد الدغريري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hamad-daghriri\/r1\/|3,4,5,6,7,8,9,10,11,14,15,16,17,18,20,22,24,25,26,28,30,32,33,34,35,37",
+      "photo": ""
+    },
+    {
+      "name": "أحمد سعود",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-saud\/r1\/|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84",
+      "photo": ""
+    },
+    {
+      "name": "محمد طه الجنيد",
+      "id": "iwq:2262",
+      "photo": ""
+    },
+    {
+      "name": "حماد الدوسري",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "حاتم فريد الواعر",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hatem-waer\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الخلف",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khalaf\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "زياد باتل",
+      "id": "arch:ziad-batel",
+      "photo": ""
+    },
+    {
+      "name": "زكريا حمامة",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/zakaria-hamama\/r1\/|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,33,34,35,37,38,39,40,41,42,43,45,46,47,48,49,50,51,52,53,54,55,57,58,59,60,61,62,63,64,65,66,68,69,70,71,72,73,74,75,77,78,79,80,81,82,83,84,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن الماجد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-majed\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "نايف الفيصل",
+      "id": "iwq:2424",
+      "photo": ""
+    },
+    {
+      "name": "صالح الصاهود",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/saleh-sahood\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "سلمان العتيبي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/salman-otaibi\/r1\/|4,5,6,7,8,9,12,13,15,16,17,18,20,21,22,24,26,27,28,29,30,31,33,34,35,37,41,42,43,44,45,47,49,51,53,54,57,60,65",
+      "photo": ""
+    },
+    {
+      "name": "بدر التركي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/badr-turki\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/7d\/Photo_of_badr_al-turki_in_2023.jpg\/500px-Photo_of_badr_al-turki_in_2023.jpg"
+    },
+    {
+      "name": "وليد الدليمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/waleed-dulaimi\/r1\/|2,3,4,5,6,7,9,10,13,14,15,16,18,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,38,40,42,43,44,46,47,55,56,57,58,59,60,61,62,64,65,66,67,68,69,71,72,73,74,76,77",
+      "photo": ""
+    },
+    {
+      "name": "وليد النائحي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/waleed-naehi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أحمد الطرابلسي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-tarabulsi\/r2\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله كامل",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-kamel\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "مصطفى اللاهوني",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-lahouni\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد رجب",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عادل ريان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/adel-rayyan\/r1\/",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/40\/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A7%D8%AF%D9%84_%D8%B1%D9%8A%D8%A7%D9%86_2013-11-02_16-56.jpg\/500px-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE_%D8%B9%D8%A7%D8%AF%D9%84_%D8%B1%D9%8A%D8%A7%D9%86_2013-11-02_16-56.jpg"
+    },
+    {
+      "name": "خالد الشريمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-shuraimi\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42",
+      "photo": ""
+    },
+    {
+      "name": "عبد المحسن العبيكان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-obaikan\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد المحسن الحارثي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulmohsen-harthi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "يحيى الزهراني",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الكندري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-kandari\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "قتيبة الزويد",
+      "id": "arch:rabieaaa2043_gmail_0262457247524572457247",
+      "photo": ""
+    },
+    {
+      "name": "عيسى عمر سناكو",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/issa-sanankoua\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "يوسف كالو",
+      "id": "iwq:1570",
+      "photo": ""
+    },
+    {
+      "name": "يوسف العيدروس",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-aidarous\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "يوسف بن نوح أحمد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-ahmad\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "معمر زين العابدين",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "كاري صبحي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "طارق محمد",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "رعد الكردي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "هيثم الدخين",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/haitham-dukhain\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الموسى",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-mousa\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد صديق البخاري",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد الفقيه",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-faqih\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أحمد ديبان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-deeban\/r7\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن الشحات",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulrahman-shahat\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أحمد خضر الطرابلسي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم العتيبي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله غيلان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-ghailan\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "ناصر الماجد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-majed\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله البريمي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-buraimi\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,26,27,28,29,30,33,34,35,37,38,39,40,41,42,43,44,45,46,47,48,51,52,53,54,56",
+      "photo": ""
+    },
+    {
+      "name": "جاسم الأميري",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "حسن الورافي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "فؤاد الخامري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fouad-khamiri\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "سامي الحسن",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sami-hassan\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,21,22,23,25,28,29,30,31,33,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,51,52,53,54,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,83,84,85,89,90,96,98,99,100,101,103,106,107,108,113,114",
+      "photo": ""
+    },
+    {
+      "name": "عبد السلام الهنيدي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "علي البراق",
+      "id": "arch:Ali-Alburaq",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/1\/11\/Ali_Barrak.jpg"
+    },
+    {
+      "name": "محمد الهادي حناشي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد سعيد النحاس",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمود حسين منصور",
+      "id": "iwq:890",
+      "photo": ""
+    },
+    {
+      "name": "سيد سعيد",
+      "id": "iwq:818",
+      "photo": ""
+    },
+    {
+      "name": "عنتر مسلم",
+      "id": "arch:019-al-shaikh-antar-musalam-mariam",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/d0\/Antar_Mosallam.jpg"
+    },
+    {
+      "name": "شعبان عبد العزيز الصياد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/shaban-sayyad\/r1\/|1,8,14,15,18,23,25,30,31,34,36,37,39,44,48,49,50,51,55,56,57,58,61,62,63,64,65,66,70,71,72,73,74,75,76,83,84,85,86,93,106,107,108,109,110,111,112,113,114",
+      "photo": ""
+    },
+    {
+      "name": "محمد عمران",
+      "id": "none:",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg\/500px-%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86_%D9%88_%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D9%85%D8%B1%D8%A7%D9%86.jpg"
+    },
+    {
+      "name": "نصر الدين طوبار",
+      "id": "iwq:898",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/7\/79\/Nasr_El-Din_Tobar.jpg\/500px-Nasr_El-Din_Tobar.jpg"
+    },
+    {
+      "name": "سعيد حافظ",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "إبراهيم المنصوري",
+      "id": "iwq:797",
+      "photo": ""
+    },
+    {
+      "name": "عبد الفتاح الفشني",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "حسن عوض",
+      "id": "arch:hassan-awad-al-dashnawi",
+      "photo": ""
+    },
+    {
+      "name": "محمود عبد الحكم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mahmoud-abdulhakam\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد عبد العزيز حصان",
+      "id": "iwq:878",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/9\/91\/%D9%85%D8%AD%D9%85%D8%AF_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%AD%D8%B5%D8%A7%D9%86.jpg"
+    },
+    {
+      "name": "عبد الباسط هاشم",
+      "id": "iwq:2221",
+      "photo": ""
+    },
+    {
+      "name": "أحمد الرزيقي",
+      "id": "iwq:509",
+      "photo": ""
+    },
+    {
+      "name": "حلمي الجمل",
+      "id": "iwq:814",
+      "photo": ""
+    },
+    {
+      "name": "صالح الجمل",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمود أبو الوفا الصعيدي",
+      "id": "iwq:1181",
+      "photo": ""
+    },
+    {
+      "name": "جمال الفشني",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "ممدوح إبراهيم جودة",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "ياسر عبد الباسط",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "طارق عبد الباسط",
+      "id": "arch:48--kb-tareq--abd--albaset--abd--alsamad--mp3--full--mushaf--quran--114--sora-",
+      "photo": ""
+    },
+    {
+      "name": "محمد عبد الوهاب الطنطاوي",
+      "id": "iwq:756",
+      "photo": ""
+    },
+    {
+      "name": "حجاج الهنداوي",
+      "id": "iwq:812",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الطنبولي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "إسماعيل الطنطاوي",
+      "id": "arch:ismail-al-sayed-al-tantawi",
+      "photo": ""
+    },
+    {
+      "name": "علي الشمري",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "خالد الوهيبي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-wahaibi\/r1\/|2,21,22,23,26,27,28,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله السالم",
+      "id": "iwq:1006",
+      "photo": ""
+    },
+    {
+      "name": "عبد العزيز سحيم",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdelaziz-sheim\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,52,53,54,57,58,59,60,61,62,63,64,65,68,69,70,71,73,74,76,77,78,79,80,81,82,83,84,85,86,88,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,113,114",
+      "photo": ""
+    },
+    {
+      "name": "محمد عثمان خان",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-khan\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد هشام حسن",
+      "id": "arch:002_20221129_20221129_1916",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن الجريذي",
+      "id": "iwq:2432",
+      "photo": ""
+    },
+    {
+      "name": "أحمد النفيس",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-nufais\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن المري",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد العزيز العسيري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdulaziz-asiri\/r1\/|29,33,34,38,42,43,44,46,47,48,58,59,60,61,62,64,65,68,74,79,82,84,85,90,91,92,94,95,96,97,98,100,102,103,104,105,106,108,109,111,113,114",
+      "photo": ""
+    },
+    {
+      "name": "محمد البخيت",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-bukhait\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "أحمد الحذيفي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-hudhaifi\/r1\/|33,37,40,46",
+      "photo": ""
+    },
+    {
+      "name": "يوسف الشويعي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/yousef-shoaey\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "ناصر العصفور",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/nasser-asfour\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عمار المال علي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "علي السعيد",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "حمد سنان",
+      "id": "qa:hamad_sinan\/",
+      "photo": ""
+    },
+    {
+      "name": "يوسف أبكر",
+      "id": "iwq:2958",
+      "photo": ""
+    },
+    {
+      "name": "أبو بكر الظبي",
+      "id": "iwq:3154",
+      "photo": ""
+    },
+    {
+      "name": "رشيد إفراد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/rachid-ifrad\/r1\/|2,3,4,5,6,7,8,9,10,11,15,16,17,19,21,24,32,34,44,45,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,72,73,76,77,78,80,81,83,84,85,90,91,92,95,96,97,98,99,100,101,102,103,105,106,107,108,110,111,113,114",
+      "photo": ""
+    },
+    {
+      "name": "خالد كريم محمدي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/khalid-mohammadi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "فاتح سفرجيك",
+      "id": "iwq:2395",
+      "photo": ""
+    },
+    {
+      "name": "مزمل حسب الله",
+      "id": "arch:muzammil-hasaballah",
+      "photo": ""
+    },
+    {
+      "name": "أحمد بن محمد العجلان",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله القرافي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-qarafi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله السليمان",
+      "id": "arch:abdullah-al-suleiman",
+      "photo": ""
+    },
+    {
+      "name": "محمد الشريم",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عادل العيسى",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "سامي الدوسري",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/sami-dosari\/r1\/|1,3,4,5,6,7,10,11,15,16,17,18,19,20,21,22,23,24,25,26,27,28,36,37,38,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77",
+      "photo": ""
+    },
+    {
+      "name": "فيصل الحليبي",
+      "id": "iwq:752",
+      "photo": ""
+    },
+    {
+      "name": "بندر العتيبي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرحمن الشعلان",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله العبيدان",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد صالح",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "ماجد العنزي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/majed-anazi\/r1\/|2",
+      "photo": ""
+    },
+    {
+      "name": "يحيى العثمان",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "كريم منصوري",
+      "id": "iwq:2446",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/4\/4d\/%DA%A9%D8%B1%DB%8C%D9%85_%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C_%283%29.jpg\/500px-%DA%A9%D8%B1%DB%8C%D9%85_%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C_%283%29.jpg"
+    },
+    {
+      "name": "شحاتة محمد علي",
+      "id": "arch:128kb-she7ata--mo7ammad--aly--mp3--full--mushaf--quran--114--sora--",
+      "photo": ""
+    },
+    {
+      "name": "محمد الفقي",
+      "id": "arch:alfirdwsiy2018_gmail_067jjjjjjjjjjjjjjjjjjjjjjjjjjjjj",
+      "photo": ""
+    },
+    {
+      "name": "أحمد البليطي",
+      "id": "arch:ahmed-elsayed-elbality",
+      "photo": ""
+    },
+    {
+      "name": "محمد سليمان",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "علي عبد الرحمن الحذيفي",
+      "id": "iwq:1253",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الماجد",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "فهد الغراب",
+      "id": "iwq:532",
+      "photo": ""
+    },
+    {
+      "name": "علي صالح محمد علي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد رشاد",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "عبد الحكيم عبد اللطيف",
+      "id": "iwq:1177",
+      "photo": ""
+    },
+    {
+      "name": "أحمد عيسى المعصراوي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-masarawi\/r1\/",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/e\/e0\/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B9%D9%8A%D8%B3%D9%89_%D8%A7%D9%84%D9%85%D8%B9%D8%B5%D8%B1%D8%A7%D9%88%D9%8A.jpg"
+    },
+    {
+      "name": "أيمن رشدي سويد",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ayman-rushdi-swaid\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "محمد كريم راجح",
+      "id": "iwq:3035",
+      "photo": ""
+    },
+    {
+      "name": "بكري الطرابيشي",
+      "id": "none:",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/4\/4e\/Tarabishi.jpg"
+    },
+    {
+      "name": "محيي الدين الكردي",
+      "id": "arch:AbiElHassanElkourdi",
+      "photo": "https:\/\/upload.wikimedia.org\/wikipedia\/ar\/4\/4b\/%D8%B5%D9%88%D8%B1%D8%A9_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D9%85%D8%AD%D9%8A%D9%8A_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D9%83%D8%B1%D8%AF%D9%8A.jpg"
+    },
+    {
+      "name": "أبو الحسن الكردي",
+      "id": "arch:alfirdwsiy2018_gmail_002_20iiiiiiiiiiiiiiiiiiiiiiii",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرزاق الحلبي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "هشام الهراز",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/hicham-lharraz\/r1\/|33",
+      "photo": ""
+    },
+    {
+      "name": "محمد الحافظ",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-hafiz\/r1\/|2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26,27,28,29,30,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114",
+      "photo": ""
+    },
+    {
+      "name": "عبد الله الشنقيطي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد المختار الشنقيطي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد محمود ولد البشير",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "محمد المصطفى ولد بيات",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "سيدي يحيى ولد إبراهيم",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "يونس اسويلص",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/younes-souilass\/r1\/|3,4,5,6,7,8,9,44,49,55,58,59,60,61,62,63,64,65,66,68,69,70,72,74,75,83,84,85,87,88,92,94,96,98,99,100,101,102,103,104,105,106,107,108,109,110,111,113,114",
+      "photo": ""
+    },
+    {
+      "name": "مصطفى رعد العزاوي",
+      "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mustafa-azzawi\/r1\/",
+      "photo": ""
+    },
+    {
+      "name": "خليل إسماعيل",
+      "id": "iwq:1951",
+      "photo": ""
+    },
+    {
+      "name": "وليد الفلوجي",
+      "id": "iwq:1883",
+      "photo": ""
+    },
+    {
+      "name": "عبد الرزاق الدليمي",
+      "id": "iwq:1180",
+      "photo": "https:\/\/thumb.wikimedia.org\/wikipedia\/commons\/thumb\/c\/c8\/Abdulrazaq_al-Dulaimi.jpg\/500px-Abdulrazaq_al-Dulaimi.jpg"
+    },
+    {
+      "name": "عامر الكاظمي",
+      "id": "arch:Way2sona_20151221_1450",
+      "photo": ""
+    },
+    {
+      "name": "رافع العامري",
+      "id": "iwq:3260",
+      "photo": ""
+    },
+    {
+      "name": "ستار طه",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "خالد العزاوي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "أحمد الدباغ",
+      "id": "arch:01_20200825_20200825_1435",
+      "photo": ""
+    },
+    {
+      "name": "جاسم محمد",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "حيدر الموصلي",
+      "id": "none:",
+      "photo": ""
+    },
+    {
+      "name": "ميثم التمار",
+      "id": "iwq:3044",
+      "photo": ""
     }
   ],
   "customSections": [
@@ -1077,16 +3849,119 @@
       "1067": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-1067-1797583858344.jpg"
     }
   },
+  "namesSettings": {
+    "audioUrls": {
+      "0": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-0-1797589024401.mp3",
+      "1": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-1-1797589029589.mp3",
+      "2": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-2-1797589033313.mp3",
+      "3": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-3-1797589036720.mp3",
+      "4": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-4-1797589040167.mp3",
+      "5": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-5-1797589044161.mp3",
+      "6": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-6-1797589047849.mp3",
+      "7": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-7-1797589051845.mp3",
+      "8": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-8-1797589055833.mp3",
+      "9": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-9-1797589060235.mp3",
+      "10": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-10-1797589064129.mp3",
+      "11": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-11-1797589068036.mp3",
+      "12": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-12-1797589071401.mp3",
+      "13": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-13-1797589075292.mp3",
+      "14": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-14-1797589079388.mp3",
+      "15": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-15-1797589082990.mp3",
+      "16": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-16-1797589087270.mp3",
+      "17": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-17-1797589091669.mp3",
+      "18": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-18-1797589095975.mp3",
+      "19": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-19-1797589100259.mp3",
+      "20": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-20-1797589104267.mp3",
+      "21": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-21-1797589108673.mp3",
+      "22": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-22-1797589113210.mp3",
+      "23": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-23-1797589117478.mp3",
+      "24": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-24-1797589121266.mp3",
+      "25": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-25-1797589124966.mp3",
+      "26": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-26-1797589128555.mp3",
+      "27": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-27-1797589132218.mp3",
+      "28": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-28-1797589135841.mp3",
+      "29": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-29-1797589139598.mp3",
+      "30": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-30-1797589143339.mp3",
+      "31": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-31-1797589146982.mp3",
+      "32": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-32-1797589150553.mp3",
+      "33": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-33-1797589154549.mp3",
+      "34": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-34-1797589158303.mp3",
+      "35": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-35-1797589161885.mp3",
+      "36": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-36-1797589165604.mp3",
+      "37": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-37-1797589169529.mp3",
+      "38": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-38-1797589174004.mp3",
+      "39": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-39-1797589178205.mp3",
+      "40": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-40-1797589182009.mp3",
+      "41": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-41-1797589185881.mp3",
+      "42": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-42-1797589189672.mp3",
+      "43": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-43-1797589193064.mp3",
+      "44": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-44-1797589196840.mp3",
+      "45": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-45-1797589200351.mp3",
+      "46": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-46-1797589204419.mp3",
+      "47": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-47-1797589207912.mp3",
+      "48": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-48-1797589211886.mp3",
+      "49": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-49-1797589216419.mp3",
+      "50": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-50-1797589220182.mp3",
+      "51": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-51-1797589223770.mp3",
+      "52": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-52-1797589227784.mp3",
+      "53": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-53-1797589231957.mp3",
+      "54": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-54-1797589236260.mp3",
+      "55": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-55-1797589240665.mp3",
+      "56": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-56-1797589244885.mp3",
+      "57": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-57-1797589249367.mp3",
+      "58": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-58-1797589253469.mp3",
+      "59": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-59-1797589257761.mp3",
+      "60": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-60-1797589261785.mp3",
+      "61": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-61-1797589265952.mp3",
+      "62": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-62-1797589270979.mp3",
+      "63": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-63-1797589276304.mp3",
+      "64": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-64-1797589281111.mp3",
+      "65": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-65-1797589285823.mp3",
+      "66": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-66-1797589290739.mp3",
+      "67": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-67-1797589294547.mp3",
+      "68": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-68-1797589298582.mp3",
+      "69": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-69-1797589302820.mp3",
+      "70": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-70-1797589306569.mp3",
+      "71": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-71-1797589310356.mp3",
+      "72": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-72-1797589314307.mp3",
+      "73": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-73-1797589318191.mp3",
+      "74": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-74-1797589322281.mp3",
+      "75": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-75-1797589325865.mp3",
+      "76": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-76-1797589329763.mp3",
+      "77": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-77-1797589333439.mp3",
+      "78": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-78-1797589337125.mp3",
+      "79": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-79-1797589340710.mp3",
+      "80": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-80-1797589344908.mp3",
+      "81": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-81-1797589349499.mp3",
+      "82": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-82-1797589353920.mp3",
+      "83": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-83-1797589359245.mp3",
+      "84": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-84-1797589363162.mp3",
+      "85": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-85-1797589366946.mp3",
+      "86": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-86-1797589371529.mp3",
+      "87": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-87-1797589375323.mp3",
+      "88": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-88-1797589379624.mp3",
+      "89": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-89-1797589383716.mp3",
+      "90": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-90-1797589387830.mp3",
+      "91": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-91-1797589392212.mp3",
+      "92": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-92-1797589396844.mp3",
+      "93": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-93-1797589401943.mp3",
+      "94": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-94-1797589406451.mp3",
+      "95": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-95-1797589410745.mp3",
+      "96": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-96-1797589415873.mp3",
+      "97": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-97-1797589420686.mp3",
+      "98": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-98-1797589425292.mp3"
+    }
+  },
   "themeChoiceEnabled": true,
   "fontChoiceEnabled": false,
   "defaultFont": "markazi",
   "appUpdate": {
-    "versionCode": 246,
-    "versionName": "12.94",
+    "versionCode": 259,
+    "versionName": "13.07",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797583864889",
+    "id": "1797589434526",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
