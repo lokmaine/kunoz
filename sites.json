@@ -1,5 +1,5 @@
 {
-  "version": 1797494917530,
+  "version": 1797582697430,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -476,9 +476,11 @@
     "tools": "عام",
     "kids": "عام",
     "tv": "قنوات",
-    "card": "عام",
     "stories": "الرئيسية",
     "reciters": "قصص الأنبياء",
+    "hadithsearch": "الرئيسية",
+    "quransearch": "الرئيسية",
+    "dawah": "الرئيسية",
     "about": "عام"
   },
   "tvChannels": [
@@ -772,15 +774,6 @@
           "edition": "riyad_assalihin",
           "sections": 20,
           "type": "riyadjson"
-        },
-        {
-          "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
-          "author": "",
-          "edition": "11122",
-          "sections": 112,
-          "type": "turath",
-          "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
-          "coverCustom": true
         }
       ]
     },
@@ -828,6 +821,15 @@
           "edition": "10649",
           "sections": 203,
           "type": "turath"
+        },
+        {
+          "title": "تمام المنة",
+          "author": "محمد ناصر الدين الألباني",
+          "edition": "11122",
+          "sections": 112,
+          "type": "turath",
+          "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
+          "coverCustom": true
         }
       ]
     }
@@ -871,15 +873,6 @@
       "type": "riyadjson"
     },
     {
-      "title": "تمام المنة في التعليق على فقه السنة - أبو عبد الرحمن محمد ناصر الدين \/ فقه السنة - السيد سابق",
-      "author": "",
-      "edition": "11122",
-      "sections": 112,
-      "type": "turath",
-      "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
-      "coverCustom": true
-    },
-    {
       "title": "فقه السنة",
       "author": "سيد سابق",
       "edition": "9486",
@@ -920,6 +913,15 @@
       "edition": "10649",
       "sections": 203,
       "type": "turath"
+    },
+    {
+      "title": "تمام المنة",
+      "author": "محمد ناصر الدين الألباني",
+      "edition": "11122",
+      "sections": 112,
+      "type": "turath",
+      "cover": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/library\/cover-1797492352553.jpg",
+      "coverCustom": true
     }
   ],
   "reciters": [
@@ -985,14 +987,99 @@
   "placements": {
     "svcgroup:قصص الأنبياء": "الرئيسية"
   },
+  "hadithSearchDisabled": [],
+  "latestVideos": {
+    "enabled": true,
+    "count": 10
+  },
+  "dawahCards": {
+    "enabled": true,
+    "galleries": [
+      {
+        "icon": "🕌",
+        "name": "مساجد",
+        "query": "mosque islamic architecture",
+        "images": []
+      },
+      {
+        "icon": "🌿",
+        "name": "طبيعة",
+        "query": "nature landscape",
+        "images": []
+      },
+      {
+        "icon": "🌊",
+        "name": "بحر",
+        "query": "sea ocean sunset",
+        "images": []
+      },
+      {
+        "icon": "⛰️",
+        "name": "جبال",
+        "query": "mountains landscape",
+        "images": []
+      },
+      {
+        "icon": "☁️",
+        "name": "سماء وغيوم",
+        "query": "sky clouds",
+        "images": []
+      },
+      {
+        "icon": "🏜️",
+        "name": "صحراء",
+        "query": "desert dunes",
+        "images": []
+      },
+      {
+        "icon": "🌸",
+        "name": "أزهار",
+        "query": "flowers garden",
+        "images": []
+      },
+      {
+        "icon": "🏙️",
+        "name": "مدن إسلامية",
+        "query": "old islamic city",
+        "images": []
+      },
+      {
+        "icon": "۞",
+        "name": "زخارف",
+        "query": "islamic ornament pattern",
+        "images": []
+      },
+      {
+        "icon": "🌙",
+        "name": "رمضان",
+        "query": "ramadan lantern",
+        "images": []
+      },
+      {
+        "icon": "🕋",
+        "name": "حج وعمرة",
+        "query": "kaaba mecca",
+        "images": []
+      },
+      {
+        "icon": "✒️",
+        "name": "خط عربي",
+        "query": "arabic calligraphy",
+        "images": []
+      }
+    ]
+  },
+  "personPhotos": {},
   "themeChoiceEnabled": true,
+  "fontChoiceEnabled": false,
+  "defaultFont": "markazi",
   "appUpdate": {
-    "versionCode": 184,
-    "versionName": "12.32",
+    "versionCode": 246,
+    "versionName": "12.94",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797494917530",
+    "id": "1797582697430",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
