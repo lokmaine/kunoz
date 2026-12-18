@@ -1,5 +1,5 @@
 {
-  "version": 1797636240572,
+  "version": 1797636443116,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -6347,7 +6347,9 @@
       "1067": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-1067-1797583858344.jpg"
     }
   },
-  "channelImages": {},
+  "channelImages": {
+    "UCKkUyJzPZ_auhTcAqHCDfqg": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-600747667-1797636434973.jpg"
+  },
   "namesSettings": {
     "audioUrls": {
       "0": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-0-1797589024401.mp3",
