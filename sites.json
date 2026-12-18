@@ -1,5 +1,5 @@
 {
-  "version": 1797633901992,
+  "version": 1797634073386,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -562,6 +562,11 @@
     {
       "name": "الدكتور إياد قنيبي - القناة الرسمية",
       "id": "UCahYlNszeMy_PHffYvgAOHg",
+      "group": "شبهات"
+    },
+    {
+      "name": "بـــــراهــين",
+      "id": "UCUB8bmX8tILLSjMlBASycug",
       "group": "شبهات"
     }
   ],
