@@ -1,5 +1,5 @@
 {
-  "version": 1797634218325,
+  "version": 1797634313693,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -577,6 +577,11 @@
     {
       "name": "الدكتور منقذ السقار",
       "id": "UCF9Hx3hIbZoTT0Sf7Cw1XZQ",
+      "group": "شبهات"
+    },
+    {
+      "name": "Ahmed Deedat || أحمد ديدات",
+      "id": "UCOVmF_FyONGFlewOQ8GqBMA",
       "group": "شبهات"
     }
   ],
