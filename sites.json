@@ -1,5 +1,5 @@
 {
-  "version": 1797629571690,
+  "version": 1797632128033,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -572,10 +572,12 @@
   },
   "kidsChannels": [],
   "kidsGroups": [
-    "عام"
+    "عام",
+    "معلم القرآن"
   ],
   "kidsGroupIcons": {
-    "عام": "🗂️"
+    "عام": "🗂️",
+    "معلم القرآن": "🗂️"
   },
   "siteGroupIcons": {
     "القرآن الكريم": "📖",
@@ -6388,8 +6390,8 @@
   "fontChoiceEnabled": false,
   "defaultFont": "markazi",
   "appUpdate": {
-    "versionCode": 289,
-    "versionName": "13.37",
+    "versionCode": 290,
+    "versionName": "13.38",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
