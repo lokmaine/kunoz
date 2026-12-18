@@ -1,5 +1,5 @@
 {
-  "version": 1797582864537,
+  "version": 1797583864889,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -1071,7 +1071,10 @@
   },
   "personPhotos": {
     "munshid": {
-      "728": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-728-1797582856067.jpg"
+      "728": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-728-1797582856067.jpg",
+      "1037": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-1037-1797583709429.jpg",
+      "4": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-4-1797583813919.jpg",
+      "1067": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-1067-1797583858344.jpg"
     }
   },
   "themeChoiceEnabled": true,
@@ -1083,7 +1086,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797582864537",
+    "id": "1797583864889",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
