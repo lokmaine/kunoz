@@ -1,5 +1,5 @@
 {
-  "version": 1797582697430,
+  "version": 1797582864537,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -1069,7 +1069,11 @@
       }
     ]
   },
-  "personPhotos": {},
+  "personPhotos": {
+    "munshid": {
+      "728": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-728-1797582856067.jpg"
+    }
+  },
   "themeChoiceEnabled": true,
   "fontChoiceEnabled": false,
   "defaultFont": "markazi",
@@ -1079,7 +1083,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797582697430",
+    "id": "1797582864537",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
