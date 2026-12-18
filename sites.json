@@ -1,5 +1,5 @@
 {
-  "version": 1797608716989,
+  "version": 1797608825180,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -547,6 +547,11 @@
     {
       "name": "لمسات بيانية - أ.د. فاضل السامرائي",
       "id": "UCET_yD8OFwj8m4DptN1bMsQ",
+      "group": "مرئيات"
+    },
+    {
+      "name": "قرار إزالة",
+      "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
       "group": "مرئيات"
     }
   ],
@@ -6385,7 +6390,7 @@
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
-    "id": "1797608716989",
+    "id": "1797608825180",
     "text": "صدقة جارية لوالدي. رجاءا أسألكم الدعاء"
   }
 }
