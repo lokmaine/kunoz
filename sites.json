@@ -1,5 +1,5 @@
 {
-  "version": 1797635593977,
+  "version": 1797635736216,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -602,6 +602,11 @@
     {
       "name": "خواطر الشعراوي",
       "id": "UCFpSr9-qiqDazBO_QpAybCw",
+      "group": "دعاة"
+    },
+    {
+      "name": "خواطر الشعراوي",
+      "id": "PLjdstnTfkW8gaP4uGtoGPwDzCPGEhg8Ww",
       "group": "دعاة"
     }
   ],
