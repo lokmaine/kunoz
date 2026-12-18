@@ -1,5 +1,5 @@
 {
-  "version": 1797632128033,
+  "version": 1797632922213,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -6271,6 +6271,18 @@
         "name": "خط عربي",
         "query": "arabic calligraphy",
         "images": []
+      },
+      {
+        "icon": "🖼️",
+        "name": "الكعبة",
+        "query": "الكعبة",
+        "images": []
+      },
+      {
+        "icon": "🖼️",
+        "name": "الكعبة",
+        "query": "الكعبة",
+        "images": []
       }
     ]
   },
@@ -6390,8 +6402,8 @@
   "fontChoiceEnabled": false,
   "defaultFont": "markazi",
   "appUpdate": {
-    "versionCode": 290,
-    "versionName": "13.38",
+    "versionCode": 291,
+    "versionName": "13.39",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
