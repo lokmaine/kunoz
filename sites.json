@@ -1,5 +1,5 @@
 {
-  "version": 1797634313693,
+  "version": 1797634418414,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -582,6 +582,11 @@
     {
       "name": "Ahmed Deedat || أحمد ديدات",
       "id": "UCOVmF_FyONGFlewOQ8GqBMA",
+      "group": "شبهات"
+    },
+    {
+      "name": "محاضرات الدكتور فاضل سليمان",
+      "id": "UCOqeY2l6xGePZjkUoOIx31w",
       "group": "شبهات"
     }
   ],
