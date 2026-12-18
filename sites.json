@@ -1,5 +1,5 @@
 {
-  "version": 1797636793123,
+  "version": 1797637078375,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -560,22 +560,22 @@
       "group": "علماء"
     },
     {
-      "name": "الدكتور إياد قنيبي - القناة الرسمية",
+      "name": "د.إياد قنيبي",
       "id": "UCahYlNszeMy_PHffYvgAOHg",
       "group": "شبهات"
     },
     {
-      "name": "قناة البينة لمقارنة الأديان والرد على الشبهات",
+      "name": "قناة البينة",
       "id": "UCh4tVr9X09Cq2o1u3JimzJQ",
       "group": "شبهات"
     },
     {
-      "name": "الدكتور منقذ السقار",
+      "name": "د.منقذ السقار",
       "id": "UCF9Hx3hIbZoTT0Sf7Cw1XZQ",
       "group": "شبهات"
     },
     {
-      "name": "محاضرات الدكتور فاضل سليمان",
+      "name": "د.فاضل سليمان",
       "id": "UCOqeY2l6xGePZjkUoOIx31w",
       "group": "شبهات"
     },
@@ -6349,7 +6349,8 @@
   },
   "channelImages": {
     "UCKkUyJzPZ_auhTcAqHCDfqg": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-600747667-1797636434973.jpg",
-    "UCw0b2Jm2GbVryD38zvMu7eQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2039096928-1797636785505.jpg"
+    "UCw0b2Jm2GbVryD38zvMu7eQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2039096928-1797636785505.jpg",
+    "UCh4tVr9X09Cq2o1u3JimzJQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-1094992761-1797637030784.jpg"
   },
   "namesSettings": {
     "audioUrls": {
