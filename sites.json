@@ -1,5 +1,5 @@
 {
-  "version": 1797634625456,
+  "version": 1797635082876,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -587,6 +587,11 @@
     {
       "name": "الشيخ أحمد ديدات",
       "id": "UCRLDrCnkEPBJ3ObO_7NhwXA",
+      "group": "شبهات"
+    },
+    {
+      "name": "أحمد ديدات",
+      "id": "PLoKeDAwNNsicq1E16HTHMj7L7Hm4l1vy0",
       "group": "شبهات"
     }
   ],
@@ -6503,8 +6508,8 @@
   },
   "defaultFont": "amiriquran",
   "appUpdate": {
-    "versionCode": 294,
-    "versionName": "13.42",
+    "versionCode": 295,
+    "versionName": "13.43",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
