@@ -1,5 +1,5 @@
 {
-  "version": 1797635928163,
+  "version": 1797636240572,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -598,6 +598,11 @@
       "name": "خواطر الشعراوي",
       "id": "PLjdstnTfkW8gaP4uGtoGPwDzCPGEhg8Ww",
       "group": "دعاة"
+    },
+    {
+      "name": "ذاكر نايك",
+      "id": "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir",
+      "group": "شبهات"
     }
   ],
   "channelGroups": [
@@ -6342,6 +6347,7 @@
       "1067": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-1067-1797583858344.jpg"
     }
   },
+  "channelImages": {},
   "namesSettings": {
     "audioUrls": {
       "0": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/names\/name-0-1797589024401.mp3",
@@ -6515,8 +6521,8 @@
   },
   "defaultFont": "amiriquran",
   "appUpdate": {
-    "versionCode": 295,
-    "versionName": "13.43",
+    "versionCode": 296,
+    "versionName": "13.44",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
