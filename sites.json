@@ -1,5 +1,5 @@
 {
-  "version": 1797635348687,
+  "version": 1797635454897,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -592,6 +592,11 @@
     {
       "name": "عمر عبد الكافي",
       "id": "UCKUOmGXE9Ytlc2EzpGqimtw",
+      "group": "دعاة"
+    },
+    {
+      "name": "الشيخ نبيل العوضي",
+      "id": "UCpPZKwayH_pWPF20Ls0hgVw",
       "group": "دعاة"
     }
   ],
