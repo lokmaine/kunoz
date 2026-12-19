@@ -1,5 +1,5 @@
 {
-  "version": 1797687683314,
+  "version": 1797690560030,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -665,14 +665,122 @@
     },
     {
       "name": "السادسة",
-      "url": "[https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8](https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8)",
+      "url": "https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8",
       "logo": "",
       "group": "قنوات فضائية"
     },
     {
       "name": "الرسالة",
-      "url": "[https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8](https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8)",
+      "url": "https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8",
       "logo": "",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Al Quran Al Kareem TV",
+      "url": "https:\/\/m3u8-byte.alwaysdata.net\/live\/7.m3u8",
+      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/da\/6c\/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Alquran",
+      "url": "https:\/\/ktvlive.online\/stream\/hls\/ch1.m3u8",
+      "logo": "https:\/\/i.imgur.com\/lqVwrAF.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Holy Quran Radio",
+      "url": "https:\/\/live.kwikmotion.com\/sbrksaquranradiolive\/srpksaquranradio\/playlist.m3u8",
+      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/14\/da\/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Holy Quran Radio Nablus",
+      "url": "http:\/\/streaming.zaytonatube.com:8080\/holyquran\/holyquran\/video.m3u8",
+      "logo": "https:\/\/quran-radio.com\/assets\/images\/site\/quran-radio-logo-h-rtl.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Emanuel TV",
+      "url": "https:\/\/live2.teve.pro\/live\/emanueltv\/index.m3u8",
+      "logo": "https:\/\/i.imgur.com\/I9ChVMD.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Iqraa Africa & Europe",
+      "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv1\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/nUlZvSe.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Muslim Network TV",
+      "url": "https:\/\/afghantv.app\/hls2\/muslimnetwork\/index.m3u8",
+      "logo": "",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Peace TV Bangla",
+      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvBangla\/index.m3u8",
+      "logo": "https:\/\/i.imgur.com\/1ztVXUi.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Peace TV English",
+      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvEnglish\/index.m3u8",
+      "logo": "https:\/\/i.imgur.com\/rjgCM2B.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Peace TV Urdu",
+      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvUrdu\/index.m3u8",
+      "logo": "https:\/\/github.com\/fawazahmed0\/tiger\/raw\/master\/peace\/urdu.jpg",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "TV Getsemani",
+      "url": "https:\/\/serversv.com:8080\/hls\/tvgetsemani.m3u8",
+      "logo": "https:\/\/i.imgur.com\/C9SJCcE.jpg",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "TV Muslim Thailand",
+      "url": "https:\/\/vdo.plathong.net\/tvmuslim\/tvmuslim\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/aCFpuzW.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "The Islamic Network",
+      "url": "https:\/\/video1.getstreamhosting.com:1936\/8322\/8322\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/EtQolw6.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Al Masirah",
+      "url": "https:\/\/live.cdnbridge.tv\/Almasirah\/Almasirah_all\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/V055t5e.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Al Masirah Mubacher (642p)",
+      "url": "https:\/\/live2.cdnbridge.tv\/AlmasirahMubasher\/Mubasher_All\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/0xHb3XM.jpg",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Al Mayadeen TV",
+      "url": "https:\/\/mdnlv.cdn.octivid.com\/almdn\/smil:mpegts.stream.smil\/playlist.m3u8",
+      "logo": "https:\/\/i.imgur.com\/GtQOKeW.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Nidae AlIslam Radio",
+      "url": "https:\/\/live.kwikmotion.com\/sbrksanedaradiolive\/srpksanedaradio\/playlist.m3u8",
+      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/0f\/c5\/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "Qudsuna TV (1080i)",
+      "url": "https:\/\/qudsunatv-live.cdnnew.com\/qudsunatv\/qudsuna.m3u8",
+      "logo": "https:\/\/i.imgur.com\/rzRs0ed.png",
       "group": "قنوات فضائية"
     }
   ],
@@ -6297,6 +6405,1891 @@
       }
     ]
   },
+  "quranRadios": {
+    "stations": [
+      {
+        "id": "mp3q:175",
+        "name": "***قصص الأنبياء***",
+        "url": "https:\/\/backup.qurango.net\/radio\/alanbiya",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السيرة والقصص",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:132",
+        "name": "آيات السكينة",
+        "url": "https:\/\/backup.qurango.net\/radio\/sakeenah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الرقية الشرعية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:4",
+        "name": "أحمد الحواشي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_alhawashi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد الحواشي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:100",
+        "name": "أحمد الطرابلسي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmed_altrabulsi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد خضر الطرابلسي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:3",
+        "name": "أحمد العجمي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_alajmy",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد بن علي العجمي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:99",
+        "name": "أحمد خضر الطرابلسي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_khader_altarabulsi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "أحمد خضر الطرابلسي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:119",
+        "name": "أحمد خليل شاهين",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_shaheen",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد خليل شاهين",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:127",
+        "name": "أحمد ديبان",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_deban",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد ديبان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:5",
+        "name": "أحمد صابر",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_saber",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد صابر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:178",
+        "name": "أحمد طالب بن حميد",
+        "url": "https:\/\/backup.qurango.net\/radio\/a_binhameed",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد طالب بن حميد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:102",
+        "name": "أحمد عامر",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmed_amer",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد عامر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:6",
+        "name": "أحمد نعينع",
+        "url": "https:\/\/backup.qurango.net\/radio\/ahmad_nauina",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أحمد نعينع",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:128",
+        "name": "أذاعة محمد أبوسنينة",
+        "url": "https:\/\/backup.qurango.net\/radio\/sneineh",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد أبوسنينة",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:135",
+        "name": "أذكار الصباح",
+        "url": "https:\/\/backup.qurango.net\/radio\/athkar_sabah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الأدعية والأذكار",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:136",
+        "name": "أذكار المساء",
+        "url": "https:\/\/backup.qurango.net\/radio\/athkar_masa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الأدعية والأذكار",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:7",
+        "name": "أكرم العلاقمي",
+        "url": "https:\/\/backup.qurango.net\/radio\/akram_alalaqmi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "أكرم العلاقمي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:1",
+        "name": "إبراهيم الأخضر",
+        "url": "https:\/\/backup.qurango.net\/radio\/ibrahim_alakdar",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "إبراهيم الأخضر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:8",
+        "name": "إدريس أبكر",
+        "url": "https:\/\/backup.qurango.net\/radio\/idrees_abkr",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "إدريس أبكر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:184",
+        "name": "إذاعة القرآن الكريم - السعودية",
+        "url": "https:\/\/stream.radiojar.com\/0tpy1h0kxtzuv",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "إذاعة القرآن الكريم - السعودية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:91",
+        "name": "ابراهيم الدوسري",
+        "url": "https:\/\/backup.qurango.net\/radio\/ibrahim_aldosari",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "إبراهيم الدوسري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:104",
+        "name": "الدوكالي محمد العالم",
+        "url": "https:\/\/backup.qurango.net\/radio\/addokali_mohammad_alalim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "الدوكالي محمد العالم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:113",
+        "name": "الرقية الشرعية",
+        "url": "https:\/\/backup.qurango.net\/radio\/roqiah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الرقية الشرعية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:9",
+        "name": "الزين محمد أحمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/alzain_mohammad_ahmad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "الزين محمد أحمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:185",
+        "name": "الشمائل المحمدية",
+        "url": "https:\/\/backup.qurango.net\/radio\/shmaeel",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السنة النبوية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:108",
+        "name": "العامة - متنوعة لمختلف القراء",
+        "url": "https:\/\/backup.qurango.net\/radio\/mix",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "تلاوات متميزة",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:11",
+        "name": "العيون الكوشي",
+        "url": "https:\/\/backup.qurango.net\/radio\/aloyoon_alkoshi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "العيون الكوشي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:106",
+        "name": "الفاتح محمد الزبير",
+        "url": "https:\/\/backup.qurango.net\/radio\/alfateh_alzubair",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "الفاتح محمد الزبير",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:112",
+        "name": "الفتاوى العامة",
+        "url": "https:\/\/backup.qurango.net\/radio\/fatwa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الفتاوى",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:10",
+        "name": "القارئ ياسين",
+        "url": "https:\/\/backup.qurango.net\/radio\/alqaria_yassen",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "القارئ ياسين",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:140",
+        "name": "المختصر في السيرة النبوية",
+        "url": "https:\/\/backup.qurango.net\/radio\/almukhtasar_fi_alsiyra",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السيرة والقصص",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:143",
+        "name": "المختصر في تفسير القرآن الكريم باللغة الأردية",
+        "url": "https:\/\/backup.qurango.net\/radio\/mokhtasr-urdo",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:189",
+        "name": "المختصر في تفسير القرآن الكريم باللغة الفلبينية",
+        "url": "https:\/\/backup.qurango.net\/radio\/mokhtasr-filipino",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:187",
+        "name": "المختصر في تفسير القرآن الكريم باللغة القيرقيزية",
+        "url": "https:\/\/backup.qurango.net\/radio\/mokhtasr-grgstan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:188",
+        "name": "المختصر في تفسير القرآن الكريم باللغة الهوساوية",
+        "url": "https:\/\/backup.qurango.net\/radio\/mokhtasr-husa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:134",
+        "name": "المختصر في تفسير القرآن الكريم",
+        "url": "https:\/\/backup.qurango.net\/radio\/mukhtasartafsir",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "التفسير وعلوم القرآن",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:180",
+        "name": "بدر التركي",
+        "url": "https:\/\/backup.qurango.net\/radio\/bader",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "بدر التركي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:124",
+        "name": "بندر بليلة",
+        "url": "https:\/\/backup.qurango.net\/radio\/bandar_balilah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "بندر بليلة",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:171",
+        "name": "تدبر معاني القرآن باللغة الفارسية - أهل القرآن-",
+        "url": "https:\/\/backup.qurango.net\/radio\/farsi-tadabor",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:122",
+        "name": "تراتيل قصيرة متميزة-",
+        "url": "https:\/\/backup.qurango.net\/radio\/tarateel",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "تلاوات متميزة",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:147",
+        "name": "ترجمة معاني القرآن باللغة الأسبانية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_spanish_afs",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:148",
+        "name": "ترجمة معاني القرآن باللغة الألبانية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_albanian",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:149",
+        "name": "ترجمة معاني القرآن باللغة الألمانية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_german",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:150",
+        "name": "ترجمة معاني القرآن باللغة الأمازيغية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_tamazight",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:151",
+        "name": "ترجمة معاني القرآن باللغة الأوردية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_urdu_sds_shur",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:146",
+        "name": "ترجمة معاني القرآن باللغة الأوردية - عبدالباسط عبدالصمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_urdu_basit",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:152",
+        "name": "ترجمة معاني القرآن باللغة الأوردية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_urdu_minsh",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:182",
+        "name": "ترجمة معاني القرآن باللغة الإجليزية ( المختصر )",
+        "url": "http:\/\/backup.qurango.net\/radio\/mokhtasr-english",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:153",
+        "name": "ترجمة معاني القرآن باللغة الإنجليزية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_english_basit",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:154",
+        "name": "ترجمة معاني القرآن باللغة الإنجليزية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_english_bsfr",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:155",
+        "name": "ترجمة معاني القرآن باللغة الإنجليزية -ترجمة والك-",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_english_walk_basit",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:156",
+        "name": "ترجمة معاني القرآن باللغة البرتغالية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_portuguese",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:157",
+        "name": "ترجمة معاني القرآن باللغة البوسنية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_bosnia",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:158",
+        "name": "ترجمة معاني القرآن باللغة التركية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_turkish",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:159",
+        "name": "ترجمة معاني القرآن باللغة الروسية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_Russia",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:160",
+        "name": "ترجمة معاني القرآن باللغة الصينية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_chinese",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:161",
+        "name": "ترجمة معاني القرآن باللغة الفارسية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_farsi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:170",
+        "name": "ترجمة معاني القرآن باللغة الفارسية - أهل القرآن-",
+        "url": "https:\/\/backup.qurango.net\/radio\/farsi-trans",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:162",
+        "name": "ترجمة معاني القرآن باللغة الفرنسية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_french",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:172",
+        "name": "ترجمة معاني القرآن باللغة الفرنسية",
+        "url": "https:\/\/backup.qurango.net\/radio\/mokhtasr-french",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:163",
+        "name": "ترجمة معاني القرآن باللغة الكردية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_kurdish",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:165",
+        "name": "ترجمة معاني القرآن باللغة المجرية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_hungarian",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:169",
+        "name": "ترجمة معاني القرآن باللغة الهوسا",
+        "url": "https:\/\/backup.qurango.net\/radio\/Translation_Quran_Hausa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:166",
+        "name": "ترجمة معاني القرآن باللغة اليونانية",
+        "url": "https:\/\/backup.qurango.net\/radio\/translation_quran_greek",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "ترجمة معاني القرآن الكريم",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:115",
+        "name": "تفسير القران الكريم--",
+        "url": "https:\/\/backup.qurango.net\/radio\/tafseer",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "التفسير وعلوم القرآن",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:142",
+        "name": "تفسير القران الكريم-الخلاصة من تفسير الطبري",
+        "url": "https:\/\/backup.qurango.net\/radio\/tabri",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "التفسير وعلوم القرآن",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:179",
+        "name": "تفسير غريب القرآن",
+        "url": "https:\/\/backup.qurango.net\/radio\/gareeb-quran",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "التفسير وعلوم القرآن",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:110",
+        "name": "تكبيرات العيد",
+        "url": "https:\/\/backup.qurango.net\/radio\/eid",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الأدعية والأذكار",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:109",
+        "name": "تلاوات خاشعة-",
+        "url": "https:\/\/backup.qurango.net\/radio\/salma",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "تلاوات متميزة",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:12",
+        "name": "توفيق الصايغ",
+        "url": "https:\/\/backup.qurango.net\/radio\/tawfeeq_assayegh",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "توفيق الصايغ",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:13",
+        "name": "جمال شاكر عبدالله",
+        "url": "https:\/\/backup.qurango.net\/radio\/jamal_shaker_abdullah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "جمال شاكر عبدالله",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:93",
+        "name": "جمعان العصيمي",
+        "url": "https:\/\/backup.qurango.net\/radio\/jamaan_alosaimi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "جمعان العصيمي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:89",
+        "name": "حاتم فريد الواعر",
+        "url": "https:\/\/backup.qurango.net\/radio\/hatem_fareed_alwaer",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "حاتم فريد الواعر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:116",
+        "name": "خالد الجليل",
+        "url": "https:\/\/backup.qurango.net\/radio\/khalid_aljileel",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "خالد الجليل",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:14",
+        "name": "خالد القحطاني",
+        "url": "https:\/\/backup.qurango.net\/radio\/khaled_alqahtani",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "خالد القحطاني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:86",
+        "name": "خالد المهنا",
+        "url": "https:\/\/backup.qurango.net\/radio\/khalid_almohana",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "خالد المهنا",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:15",
+        "name": "خالد عبدالكافي",
+        "url": "https:\/\/backup.qurango.net\/radio\/khalid_abdulkafi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "خالد عبدالكافي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:16",
+        "name": "خليفة الطنيجي",
+        "url": "https:\/\/backup.qurango.net\/radio\/khalifa_altunaiji",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "خليفة الطنيجي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:176",
+        "name": "رياض الصالحين",
+        "url": "https:\/\/backup.qurango.net\/radio\/riyad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السنة النبوية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:20",
+        "name": "زكي داغستاني",
+        "url": "https:\/\/backup.qurango.net\/radio\/zaki_daghistani",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "زكي داغستاني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:17",
+        "name": "سعد الغامدي",
+        "url": "https:\/\/backup.qurango.net\/radio\/saad_alghamdi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "سعد الغامدي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:18",
+        "name": "سعود الشريم",
+        "url": "https:\/\/backup.qurango.net\/radio\/saud_alshuraim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "سعود الشريم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:19",
+        "name": "سهل ياسين",
+        "url": "https:\/\/backup.qurango.net\/radio\/sahl_yassin",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "سهل ياسين",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:114",
+        "name": "سورة البقرة - لعدد من القراء---",
+        "url": "https:\/\/backup.qurango.net\/radio\/albaqarah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "تلاوات متميزة",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:167",
+        "name": "سورة الملك",
+        "url": "https:\/\/backup.qurango.net\/radio\/Surah_Al-Mulk",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "تلاوات متميزة",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:21",
+        "name": "سيد رمضان",
+        "url": "https:\/\/backup.qurango.net\/radio\/sayeed_ramadan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "سيد رمضان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:2",
+        "name": "شيخ أبو بكر الشاطري",
+        "url": "https:\/\/backup.qurango.net\/radio\/shaik_abu_bakr_al_shatri",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "شيخ أبو بكر الشاطري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:22",
+        "name": "شيرزاد عبدالرحمن طاهر",
+        "url": "https:\/\/backup.qurango.net\/radio\/shirazad_taher",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "شيرزاد عبدالرحمن طاهر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:23",
+        "name": "صابر عبدالحكم",
+        "url": "https:\/\/backup.qurango.net\/radio\/saber_abdulhakm",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "صابر عبدالحكم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:145",
+        "name": "صالح الهبدان",
+        "url": "https:\/\/backup.qurango.net\/radio\/saleh_alhabdan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "صالح الهبدان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:174",
+        "name": "صحيح البخاري",
+        "url": "https:\/\/backup.qurango.net\/radio\/saheh-bokharee",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السنة النبوية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:173",
+        "name": "صحيح مسلم",
+        "url": "https:\/\/backup.qurango.net\/radio\/saheh-muslim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السنة النبوية",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:24",
+        "name": "صلاح البدير",
+        "url": "https:\/\/backup.qurango.net\/radio\/salah_albudair",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "صلاح البدير",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:25",
+        "name": "صلاح الهاشم",
+        "url": "https:\/\/backup.qurango.net\/radio\/salah_alhashim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "صلاح الهاشم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:26",
+        "name": "صلاح بو خاطر",
+        "url": "https:\/\/backup.qurango.net\/radio\/slaah_bukhatir",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "صلاح بو خاطر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:133",
+        "name": "صور من حياة الصحابة والتابعين رضوان الله عليهم---",
+        "url": "https:\/\/backup.qurango.net\/radio\/sahabah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السيرة والقصص",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:107",
+        "name": "طارق عبدالغني دعوب",
+        "url": "https:\/\/backup.qurango.net\/radio\/tareq_abdulgani_daawob",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "طارق عبدالغني دعوب",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:87",
+        "name": "عادل الكلباني",
+        "url": "https:\/\/backup.qurango.net\/radio\/adel_alkhalbany",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عادل الكلباني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:27",
+        "name": "عادل ريان",
+        "url": "https:\/\/backup.qurango.net\/radio\/adel_ryyan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عادل ريان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:28",
+        "name": "عبدالبارئ الثبيتي",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdelbari_altoubayti",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالبارئ الثبيتي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:29",
+        "name": "عبدالبارئ محمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulbari_mohammad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالبارئ محمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:30",
+        "name": "عبدالباسط عبدالصمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulbasit_abdulsamad_mojawwad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالباسط عبدالصمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:31",
+        "name": "عبدالباسط عبدالصمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulbasit_abdulsamad_warsh",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "عبدالباسط عبدالصمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:32",
+        "name": "عبدالباسط عبدالصمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulbasit_abdulsamad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالباسط عبدالصمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:33",
+        "name": "عبدالرحمن السديس",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulrahman_alsudaes",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالرحمن السديس",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:130",
+        "name": "عبدالرحمن الشحات",
+        "url": "https:\/\/backup.qurango.net\/radio\/a_alshahhat",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالرحمن الشحات",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:111",
+        "name": "عبدالرحمن الماجد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulrahman_almajed",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالرحمن الماجد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:39",
+        "name": "عبدالرشيد صوفي",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulrasheed_soufi_khalaf",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "عبدالرشيد صوفي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:40",
+        "name": "عبدالرشيد صوفي",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulrasheed_soufi_assosi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "عبدالرشيد صوفي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:34",
+        "name": "عبدالعزيز الأحمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdul_aziz_alahmad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالعزيز الأحمد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:131",
+        "name": "عبدالعزيز سحيم",
+        "url": "https:\/\/backup.qurango.net\/radio\/a_sheim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالعزيز سحيم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:177",
+        "name": "عبدالله البعيجان",
+        "url": "https:\/\/backup.qurango.net\/radio\/buajan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله البعيجان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:121",
+        "name": "عبدالله الخلف",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_alkhalaf",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله الخلف",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:101",
+        "name": "عبدالله الكندري",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_alkandari",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله الكندري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:35",
+        "name": "عبدالله المطرود",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_almattrod",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله المطرود",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:120",
+        "name": "عبدالله الموسى",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_almousa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله الموسى",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:36",
+        "name": "عبدالله بصفر",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_basfer",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله بصفر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:37",
+        "name": "عبدالله خياط",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_khayyat",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله خياط",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:38",
+        "name": "عبدالله عواد الجهني",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdullah_aljohany",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالله عواد الجهني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:41",
+        "name": "عبدالمحسن الحارثي",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulmohsin_alharthy",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالمحسن الحارثي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:43",
+        "name": "عبدالمحسن العبيكان",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulmohsin_alobaikan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالمحسن العبيكان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:42",
+        "name": "عبدالمحسن القاسم",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulmohsen_alqasim",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالمحسن القاسم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:44",
+        "name": "عبدالهادي أحمد كناكري",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulhadi_kanakeri",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالهادي أحمد كناكري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:45",
+        "name": "عبدالودود حنيف",
+        "url": "https:\/\/backup.qurango.net\/radio\/abdulwadood_haneef",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عبدالودود حنيف",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:144",
+        "name": "عشر ذي الحجة",
+        "url": "https:\/\/backup.qurango.net\/radio\/ten_dhul_hijjah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "مواسم الخير",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:47",
+        "name": "علي الحذيفي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ali_alhuthaifi_qalon",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "علي الحذيفي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:46",
+        "name": "علي بن عبدالرحمن الحذيفي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ali_alhuthaifi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "علي الحذيفي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:48",
+        "name": "علي جابر",
+        "url": "https:\/\/backup.qurango.net\/radio\/ali_jaber",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "علي جابر",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:49",
+        "name": "علي حجاج السويسي",
+        "url": "https:\/\/backup.qurango.net\/radio\/ali_hajjaj_alsouasi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "علي حجاج السويسي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:50",
+        "name": "عماد زهير حافظ",
+        "url": "https:\/\/backup.qurango.net\/radio\/emad_hafez",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "عماد زهير حافظ",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:51",
+        "name": "عمر القزابري",
+        "url": "https:\/\/backup.qurango.net\/radio\/omar_alqazabri",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "عمر القزابري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:52",
+        "name": "فارس عباد",
+        "url": "https:\/\/backup.qurango.net\/radio\/fares_abbad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "فارس عباد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:168",
+        "name": "فضل شهر رمضان",
+        "url": "https:\/\/backup.qurango.net\/radio\/ramadan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "مواسم الخير",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:139",
+        "name": "في ظلال السيرة النبوية - 400 حلقة عن سيرة نبينا محمد صلى الله عليه وسلم",
+        "url": "https:\/\/backup.qurango.net\/radio\/fi_zilal_alsiyra",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "السيرة والقصص",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:141",
+        "name": "كتاب الاختيارات الفقهية في مسائل العبادات والمعاملات",
+        "url": "https:\/\/backup.qurango.net\/radio\/alaikhtiarat_alfiqhayh_bin_baz",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الفتاوى",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:123",
+        "name": "ماجد الزامل",
+        "url": "https:\/\/backup.qurango.net\/radio\/majed_alzamel",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ماجد الزامل",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:63",
+        "name": "ماهر المعيقلي",
+        "url": "https:\/\/backup.qurango.net\/radio\/maher",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ماهر المعيقلي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:84",
+        "name": "ماهر شخاشيرو",
+        "url": "https:\/\/backup.qurango.net\/radio\/maher_shakhashero",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ماهر شخاشيرو",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:66",
+        "name": "محمد أيوب",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_ayyub",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد أيوب",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:126",
+        "name": "محمد أيوب - قراءة مميزة-",
+        "url": "https:\/\/backup.qurango.net\/radio\/ayyoub2",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد أيوب",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:129",
+        "name": "محمد الأمين قنيوة",
+        "url": "https:\/\/backup.qurango.net\/radio\/qeniwa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد الأمين قنيوة",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:64",
+        "name": "محمد الطبلاوي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_altablaway",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد الطبلاوي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:183",
+        "name": "محمد الفقيه",
+        "url": "https:\/\/backup.qurango.net\/radio\/M_Alfaqih",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "الأدعية والأذكار",
+        "reciter": "محمد الفقيه",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:65",
+        "name": "محمد اللحيدان",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_allohaidan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد اللحيدان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:68",
+        "name": "محمد جبريل",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_jibreel",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد جبريل",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:98",
+        "name": "محمد رشاد الشريف",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_rashad_alshareef",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد رشاد الشريف",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:67",
+        "name": "محمد صالح عالم شاه",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_saleh_alim_shah",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد صالح عالم شاه",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:69",
+        "name": "محمد صديق المنشاوي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_siddiq_alminshawi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد صديق المنشاوي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:70",
+        "name": "محمد صديق المنشاوي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_siddiq_alminshawi_mojawwad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد صديق المنشاوي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:72",
+        "name": "محمد عبدالحكيم سعيد العبدالله",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_alabdullah_albizi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "محمد عبدالحكيم سعيد العبدالله",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:73",
+        "name": "محمد عبدالحكيم سعيد العبدالله",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_alabdullah_aldorai",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "محمد عبدالحكيم سعيد العبدالله",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:71",
+        "name": "محمد عبدالكريم",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_abdullkarem",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد عبدالكريم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:105",
+        "name": "محمد عبدالكريم",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammad_abdullkarem_alasbahani",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "محمد عبدالكريم",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:103",
+        "name": "محمد عثمان خان",
+        "url": "https:\/\/backup.qurango.net\/radio\/mohammed_osman_khan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمد عثمان خان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:90",
+        "name": "محمود الرفاعي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmood_al_rifai",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمود الرفاعي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:85",
+        "name": "محمود الشيمي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmood_alsheimy",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "محمود الشيمي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:74",
+        "name": "محمود خليل الحصري",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmoud_khalil_alhussary",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمود خليل الحصري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:75",
+        "name": "محمود خليل الحصري",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmoud_khalil_alhussary_mojawwad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمود خليل الحصري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:76",
+        "name": "محمود خليل الحصري",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmoud_khalil_alhussary_warsh",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "محمود خليل الحصري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:77",
+        "name": "محمود علي البنا",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmoud_ali__albanna",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمود علي البنا",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:78",
+        "name": "محمود علي البنا",
+        "url": "https:\/\/backup.qurango.net\/radio\/mahmoud_ali__albanna_mojawwad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "محمود علي البنا",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:79",
+        "name": "مشاري العفاسي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mishary_alafasi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مشاري العفاسي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:80",
+        "name": "مصطفى إسماعيل",
+        "url": "https:\/\/backup.qurango.net\/radio\/mustafa_ismail",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مصطفى إسماعيل",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:81",
+        "name": "مصطفى اللاهوني",
+        "url": "https:\/\/backup.qurango.net\/radio\/mustafa_allahoni",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مصطفى اللاهوني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:82",
+        "name": "مصطفى رعد العزاوي",
+        "url": "https:\/\/backup.qurango.net\/radio\/mustafa_raad_alazawy",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مصطفى رعد العزاوي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:97",
+        "name": "معيض الحارثي",
+        "url": "https:\/\/backup.qurango.net\/radio\/moeedh_alharthi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "معيض الحارثي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:83",
+        "name": "مفتاح السلطني",
+        "url": "https:\/\/backup.qurango.net\/radio\/muftah_alsaltany_aldori_an_abi_amr",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مفتاح السلطني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:92",
+        "name": "مفتاح السلطني",
+        "url": "https:\/\/backup.qurango.net\/radio\/muftah_alsaltany_aldorai",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "مفتاح السلطني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:94",
+        "name": "مفتاح السلطني",
+        "url": "https:\/\/backup.qurango.net\/radio\/muftah_alsaltany",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "مفتاح السلطني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:96",
+        "name": "مفتاح السلطني",
+        "url": "https:\/\/backup.qurango.net\/radio\/muftah_alsaltany_ibn_thakwan_an_ibn_amr",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "مفتاح السلطني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:137",
+        "name": "موسم ستة من شوال",
+        "url": "https:\/\/backup.qurango.net\/radio\/SixDaysOfShawwal",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "مواسم الخير",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:138",
+        "name": "موسم يوم عاشوراء",
+        "url": "https:\/\/backup.qurango.net\/radio\/TheDayofAshoora",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "مواسم الخير",
+        "reciter": "null",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:88",
+        "name": "موسى بلال",
+        "url": "https:\/\/backup.qurango.net\/radio\/mousa_bilal",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "موسى بلال",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:125",
+        "name": "ناصر العصفور",
+        "url": "https:\/\/backup.qurango.net\/radio\/nasser_alosfor",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ناصر العصفور",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:53",
+        "name": "ناصر القطامي",
+        "url": "https:\/\/backup.qurango.net\/radio\/nasser_alqatami",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ناصر القطامي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:117",
+        "name": "ناصر الماجد",
+        "url": "https:\/\/backup.qurango.net\/radio\/nasser_almajed",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ناصر الماجد",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:54",
+        "name": "نبيل الرفاعي",
+        "url": "https:\/\/backup.qurango.net\/radio\/nabil_al_rifay",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "نبيل الرفاعي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:55",
+        "name": "نعمة الحسان",
+        "url": "https:\/\/backup.qurango.net\/radio\/neamah_alhassan",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "نعمة الحسان",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:186",
+        "name": "نورين محمد صديق",
+        "url": "https:\/\/backup.qurango.net\/radio\/nourin_siddig",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "نورين محمد صديق",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:56",
+        "name": "هاني الرفاعي",
+        "url": "https:\/\/backup.qurango.net\/radio\/hani_arrifai",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "هاني الرفاعي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:181",
+        "name": "هزاع البلوشي",
+        "url": "https:\/\/backup.qurango.net\/radio\/hazza",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "هزاع البلوشي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:118",
+        "name": "هيثم الجدعاني",
+        "url": "https:\/\/backup.qurango.net\/radio\/hitham_aljadani",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "هيثم الجدعاني",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:57",
+        "name": "وليد النائحي",
+        "url": "https:\/\/backup.qurango.net\/radio\/waleed_alnaehi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "وليد النائحي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:58",
+        "name": "ياسر الدوسري",
+        "url": "https:\/\/backup.qurango.net\/radio\/yasser_aldosari",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ياسر الدوسري",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:59",
+        "name": "ياسر القرشي",
+        "url": "https:\/\/backup.qurango.net\/radio\/yasser_alqurashi",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "ياسر القرشي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:60",
+        "name": "ياسر المزروعي",
+        "url": "https:\/\/backup.qurango.net\/radio\/yasser_almazroyee",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراءات العشر",
+        "reciter": "ياسر المزروعي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:61",
+        "name": "يحيى حوا",
+        "url": "https:\/\/backup.qurango.net\/radio\/yahya_hawwa",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "يحيى حوا",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:62",
+        "name": "يوسف الشويعي",
+        "url": "https:\/\/backup.qurango.net\/radio\/yousef_alshoaey",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "يوسف الشويعي",
+        "photo": ""
+      },
+      {
+        "id": "mp3q:95",
+        "name": "يوسف بن نوح أحمد",
+        "url": "https:\/\/backup.qurango.net\/radio\/yousef_bin_noah_ahmad",
+        "hidden": false,
+        "source": "mp3quran",
+        "category": "القراء",
+        "reciter": "يوسف بن نوح أحمد",
+        "photo": ""
+      }
+    ],
+    "deleted": []
+  },
   "personPhotos": {
     "munshid": {
       "728": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/photos\/munshid-728-1797582856067.jpg",
@@ -6487,8 +8480,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 312,
-    "versionName": "13.60",
+    "versionCode": 317,
+    "versionName": "13.65",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk",
     "enabled": false,
     "forced": false
