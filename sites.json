@@ -1,5 +1,5 @@
 {
-  "version": 1797664644955,
+  "version": 1797665221381,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -885,17 +885,17 @@
         {
           "name": "رعد الكردي",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664688995.jpg"
         },
         {
           "name": "محمد محيسني",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-muhaisni\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664781319.jpg"
         },
         {
           "name": "عبد الله بصفر",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-basfar\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664833043.jpg"
         },
         {
           "name": "هزاع البلوشي",
@@ -905,7 +905,7 @@
         {
           "name": "إسلام صبحي",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/islam-sobhi\/r1\/|37,39,40,45,65",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664882821.jpg"
         },
         {
           "name": "العيون الكوشي",
@@ -915,22 +915,22 @@
         {
           "name": "عمر القزابري",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-kazabri\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664980977.jpg"
         },
         {
           "name": "ياسين الجزائري",
           "id": "iwq:910",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665015378.jpg"
         },
         {
           "name": "إدريس أبكر",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/idrees-abkar\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665052678.jpg"
         },
         {
           "name": "توفيق الصايغ",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tawfeeq-sayegh\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665084808.jpg"
         },
         {
           "name": "عادل الكلباني",
@@ -940,7 +940,7 @@
         {
           "name": "أحمد بن علي العجمي",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-ajmi\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665120923.jpg"
         },
         {
           "name": "ناصر القطامي",
@@ -950,17 +950,17 @@
         {
           "name": "أبو بكر الشاطري",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abubakr-shatri\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665155264.jpg"
         },
         {
           "name": "محمد أيوب",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-ayyub\/r2\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665185294.jpg"
         },
         {
           "name": "مشاري راشد العفاسي",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mishary-alafasy\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665216938.jpg"
         },
         {
           "name": "فارس عباد",
@@ -2540,17 +2540,17 @@
     {
       "name": "رعد الكردي",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/raad-kurdi\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664688995.jpg"
     },
     {
       "name": "محمد محيسني",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-muhaisni\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664781319.jpg"
     },
     {
       "name": "عبد الله بصفر",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-basfar\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664833043.jpg"
     },
     {
       "name": "هزاع البلوشي",
@@ -2560,7 +2560,7 @@
     {
       "name": "إسلام صبحي",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/islam-sobhi\/r1\/|37,39,40,45,65",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664882821.jpg"
     },
     {
       "name": "العيون الكوشي",
@@ -2570,22 +2570,22 @@
     {
       "name": "عمر القزابري",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/omar-kazabri\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797664980977.jpg"
     },
     {
       "name": "ياسين الجزائري",
       "id": "iwq:910",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665015378.jpg"
     },
     {
       "name": "إدريس أبكر",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/idrees-abkar\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665052678.jpg"
     },
     {
       "name": "توفيق الصايغ",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/tawfeeq-sayegh\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665084808.jpg"
     },
     {
       "name": "عادل الكلباني",
@@ -2595,7 +2595,7 @@
     {
       "name": "أحمد بن علي العجمي",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ahmad-ajmi\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665120923.jpg"
     },
     {
       "name": "ناصر القطامي",
@@ -2605,17 +2605,17 @@
     {
       "name": "أبو بكر الشاطري",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abubakr-shatri\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665155264.jpg"
     },
     {
       "name": "محمد أيوب",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/muhammad-ayyub\/r2\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665185294.jpg"
     },
     {
       "name": "مشاري راشد العفاسي",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/mishary-alafasy\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665216938.jpg"
     },
     {
       "name": "فارس عباد",
