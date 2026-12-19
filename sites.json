@@ -1,5 +1,5 @@
 {
-  "version": 1797681267112,
+  "version": 1797682549510,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -527,6 +527,11 @@
     {
       "name": "د. زغلول النجار",
       "id": "UC_l82_MUM7T8UEAOyDwzV0Q",
+      "group": "دعاة"
+    },
+    {
+      "name": "الشيخ يوسف القرضاوي",
+      "id": "UCWOTHudf0lQh9luydYFZN0w",
       "group": "دعاة"
     }
   ],
@@ -6455,8 +6460,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 307,
-    "versionName": "13.55",
+    "versionCode": 309,
+    "versionName": "13.57",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
