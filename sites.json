@@ -1,5 +1,5 @@
 {
-  "version": 1797724469195,
+  "version": 1797724565230,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -572,6 +572,11 @@
     {
       "name": "فاهم بودكاست",
       "id": "UCuIayeub56xP83u7u-_d-SQ",
+      "group": "دعاة"
+    },
+    {
+      "name": "مسك الختـام",
+      "id": "UCWuYtTivDaaoSRLyty3WaJw",
       "group": "دعاة"
     }
   ],
