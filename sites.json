@@ -1,5 +1,5 @@
 {
-  "version": 1797695745713,
+  "version": 1797695946897,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -594,6 +594,11 @@
       "name": "روائع إسلامية",
       "id": "UCC1s8FAzMkRbzbWGgUMJc1g",
       "group": "قصص"
+    },
+    {
+      "name": "أنا الهدهد",
+      "id": "UCKKWPsl2Q2jceAailW3qVMQ",
+      "group": "عام"
     }
   ],
   "kidsGroups": [
