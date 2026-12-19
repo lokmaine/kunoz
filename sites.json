@@ -1,5 +1,5 @@
 {
-  "version": 1797696230299,
+  "version": 1797723959339,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -563,6 +563,11 @@
       "name": "عمرو نور الدين",
       "id": "UCRDR9tvXz1Ig6NfGBIr57vw",
       "group": "شبهات"
+    },
+    {
+      "name": "د. أحمد العربي",
+      "id": "UCF3kYy_SVFZVj5-YbFriKpQ",
+      "group": "دعاة"
     }
   ],
   "scholarsGroupDeleted": true,
