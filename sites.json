@@ -1,5 +1,5 @@
 {
-  "version": 1797682670040,
+  "version": 1797682791489,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -537,6 +537,11 @@
     {
       "name": "الشيخ كشك",
       "id": "UCrZ3UtzbXNYVl4r2a0xJGxQ",
+      "group": "دعاة"
+    },
+    {
+      "name": "د.سلمان بن فهد العوده",
+      "id": "UCh27ui808a-K5uqxPY_5bQQ",
       "group": "دعاة"
     }
   ],
