@@ -1,5 +1,5 @@
 {
-  "version": 1797637181526,
+  "version": 1797638959817,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -603,6 +603,16 @@
       "name": "ذاكر نايك",
       "id": "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir",
       "group": "شبهات"
+    },
+    {
+      "name": "خالد الراشد",
+      "id": "PLxDlKLWH_PoPTw9qxU8_g4DTJGUEPOuLa",
+      "group": "دعاة"
+    },
+    {
+      "name": "خالد الراشد 2",
+      "id": "PLxDlKLWH_PoM2Qj1BurBBV6xzHNglMy9m",
+      "group": "دعاة"
     }
   ],
   "channelGroups": [
@@ -6351,7 +6361,8 @@
     "UCKkUyJzPZ_auhTcAqHCDfqg": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-600747667-1797636434973.jpg",
     "UCw0b2Jm2GbVryD38zvMu7eQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2039096928-1797636785505.jpg",
     "UCh4tVr9X09Cq2o1u3JimzJQ": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-1094992761-1797637030784.jpg",
-    "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2111619989-1797637174215.jpg"
+    "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2111619989-1797637174215.jpg",
+    "PLxDlKLWH_PoM2Qj1BurBBV6xzHNglMy9m": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/channels\/channel-2004711583-1797638954269.jpg"
   },
   "namesSettings": {
     "audioUrls": {
@@ -6526,8 +6537,8 @@
   },
   "defaultFont": "amiriquran",
   "appUpdate": {
-    "versionCode": 297,
-    "versionName": "13.45",
+    "versionCode": 301,
+    "versionName": "13.49",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
