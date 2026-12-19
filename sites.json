@@ -1,5 +1,5 @@
 {
-  "version": 1797695295562,
+  "version": 1797695583027,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -584,6 +584,11 @@
       "name": "Adnan Quran",
       "id": "UC_x9Ji3SYOGGcx9Ezky002A",
       "group": "قرآن"
+    },
+    {
+      "name": "هادي والهدهد",
+      "id": "UCVu5FacwjtXO1M9haBiFFGw",
+      "group": "عام"
     }
   ],
   "kidsGroups": [
