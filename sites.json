@@ -1,5 +1,5 @@
 {
-  "version": 1797690885441,
+  "version": 1797691216135,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -552,6 +552,11 @@
     {
       "name": "محمد حسين يعقوب",
       "id": "UCdwmI3CAhNtmtr2Q8n44tlA",
+      "group": "دعاة"
+    },
+    {
+      "name": "الشيخ عثمان الخميس",
+      "id": "UCWjCSGhmSGu0VLf2mPFS0Kg",
       "group": "دعاة"
     }
   ],
