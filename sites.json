@@ -1,5 +1,5 @@
 {
-  "version": 1797666943084,
+  "version": 1797680485631,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -435,109 +435,24 @@
       "group": "شبهات"
     },
     {
-      "name": "الشيخ عبد العزيز بن باز",
-      "id": "UCYZkmbBbVMWxB1gyioTPLIA",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ محمد بن صالح العثيمين",
-      "id": "UCFjzJYgxHjk44AFoEwwgPjg",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ محمد ناصر الدين الألباني",
-      "id": "UCDosoRrerhb3ymFAYFkZFvQ",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ صالح الفوزان",
-      "id": "UCi7vzSJrU3beV_6Sdgpowng",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عبد المحسن العباد",
-      "id": "UC6UwNU4kNwbozS9JzDWZtpw",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ محمد المختار الشنقيطي",
-      "id": "UC-iVxB_fhfGIBduALRHgJVA",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ صالح آل الشيخ",
-      "id": "UCLHZET13eDxW-z1tSKTAdVg",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ سليمان الرحيلي",
-      "id": "UCE_hp7qD8eRrxTmDSB8i58A",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عبد الرزاق البدر",
-      "id": "UCWSfNmixfPlKg9OCoqghwwg",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عبد العزيز الراجحي",
-      "id": "UCSKLm9vdTXI0n9SOQWW08dw",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ خالد المصلح",
-      "id": "UC4zY41mpQTXoNPXYgIx2ZnQ",
-      "group": "علماء"
-    },
-    {
       "name": "الشيخ مصطفى العدوي",
       "id": "UCkL2vNPCvXU1niLe7KhKFXg",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عبد الله السعد",
-      "id": "UCHfgtjpGxCLabIfRG-Zvpyw",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ ماهر ياسين الفحل",
-      "id": "UCpyO8S1YTmTEXh_uvkomiiw",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عبد الكريم الخضير",
-      "id": "UC-wxTuufjbzJ6O9iN57iy6Q",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ محمد الخضيري",
-      "id": "UCjAfuO9l63DsTwDTZVOmDAQ",
-      "group": "علماء"
+      "group": "دعاة"
     },
     {
       "name": "الشيخ صالح المغامسي",
       "id": "UCfpli4VHoS12syPkPxHl7XA",
-      "group": "علماء"
+      "group": "دعاة"
     },
     {
       "name": "الشيخ سعيد الكملي",
       "id": "UCASAOTD6fMPEg8jmO4nPblQ",
-      "group": "علماء"
+      "group": "دعاة"
     },
     {
       "name": "الشيخ سعد الشثري",
       "id": "UCxSmY7MCVENdNUmsedKOtcQ",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ عامر بهجت",
-      "id": "UCQ9-tX72P7t4qwHqDSmWVCQ",
-      "group": "علماء"
-    },
-    {
-      "name": "الشيخ خالد المشيقح",
-      "id": "UCmPRQK9o0fq-9JfHb46lcqw",
-      "group": "علماء"
+      "group": "دعاة"
     },
     {
       "name": "لمسات بيانية - أ.د. فاضل السامرائي",
@@ -548,11 +463,6 @@
       "name": "قرار إزالة",
       "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
       "group": "شبهات"
-    },
-    {
-      "name": "الشيخ خالد بن عثمان السبت",
-      "id": "UCtQPDo5euwFMqId2rHbJIRw",
-      "group": "علماء"
     },
     {
       "name": "د.إياد قنيبي",
@@ -613,14 +523,14 @@
   "channelGroups": [
     "مرئيات",
     "شبهات",
-    "علماء",
-    "دعاة"
+    "دعاة",
+    "علماء"
   ],
   "channelGroupIcons": {
     "مرئيات": "🗂️",
     "شبهات": "img:shield",
-    "علماء": "🕌",
-    "دعاة": "🗂️"
+    "دعاة": "🗂️",
+    "علماء": "🕌"
   },
   "kidsChannels": [],
   "kidsGroups": [
