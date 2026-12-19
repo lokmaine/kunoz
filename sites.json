@@ -1,5 +1,5 @@
 {
-  "version": 1797695946897,
+  "version": 1797696230299,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -599,6 +599,11 @@
       "name": "أنا الهدهد",
       "id": "UCKKWPsl2Q2jceAailW3qVMQ",
       "group": "عام"
+    },
+    {
+      "name": "تعلم مع آدم",
+      "id": "UCyT-fjNDg8h5wzqWJYP4bTA",
+      "group": "قصص"
     }
   ],
   "kidsGroups": [
