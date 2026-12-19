@@ -1,5 +1,5 @@
 {
-  "version": 1797692663969,
+  "version": 1797695295562,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -558,6 +558,11 @@
       "name": "الشيخ عثمان الخميس",
       "id": "UCWjCSGhmSGu0VLf2mPFS0Kg",
       "group": "دعاة"
+    },
+    {
+      "name": "عمرو نور الدين",
+      "id": "UCRDR9tvXz1Ig6NfGBIr57vw",
+      "group": "شبهات"
     }
   ],
   "scholarsGroupDeleted": true,
