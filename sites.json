@@ -1,5 +1,5 @@
 {
-  "version": 1797691216135,
+  "version": 1797692631445,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -687,33 +687,33 @@
       "group": "قنوات فضائية"
     },
     {
-      "name": "Holy Quran Radio Nablus",
-      "url": "http:\/\/streaming.zaytonatube.com:8080\/holyquran\/holyquran\/video.m3u8",
-      "logo": "https:\/\/quran-radio.com\/assets\/images\/site\/quran-radio-logo-h-rtl.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Iqraa Africa & Europe",
-      "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv1\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/nUlZvSe.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Peace TV English",
-      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvEnglish\/index.m3u8",
-      "logo": "https:\/\/i.imgur.com\/rjgCM2B.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "TV Muslim Thailand",
-      "url": "https:\/\/vdo.plathong.net\/tvmuslim\/tvmuslim\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/aCFpuzW.png",
-      "group": "قنوات فضائية"
-    },
-    {
       "name": "Qudsuna TV (1080i)",
       "url": "https:\/\/qudsunatv-live.cdnnew.com\/qudsunatv\/qudsuna.m3u8",
       "logo": "https:\/\/i.imgur.com\/rzRs0ed.png",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "قناة السنة النبوية — المدينة — يوتوب",
+      "url": "https:\/\/www.youtube-nocookie.com\/embed\/live_stream?channel=UCROKYPep-UuODNwyipe6JMw&autoplay=1&rel=0&playsinline=1",
+      "logo": "https:\/\/yt3.ggpht.com\/ytc\/AIdro_mQEOSPf6okcuPezKOKSfhc6kKQxF1q57i2SsTOazhCg2s=s176-c-k-c0x00ffffff-no-rj",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "قناة زاد الفضائية — يوتوب",
+      "url": "https:\/\/www.youtube-nocookie.com\/embed\/live_stream?channel=UCOll3M-P7oKs5cSrQ9ytt6g&autoplay=1&rel=0&playsinline=1",
+      "logo": "https:\/\/yt3.ggpht.com\/QoHBsGRva5bNQioiv2pg05GemP7jQfGYmb_VmsFuJ4VOPY79DLGkGQWmpET2abJGTk_r4iLsfcU=s176-c-k-c0x00ffffff-no-rj",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "قناة الشارقة للقرآن الكريم — يوتوب",
+      "url": "https:\/\/www.youtube-nocookie.com\/embed\/live_stream?channel=UCn8lMRYDANs_1yAL3iuw7_g&autoplay=1&rel=0&playsinline=1",
+      "logo": "https:\/\/yt3.ggpht.com\/y-ke_0zgc6uVYgiMINjcRq-Zv1_nWW42JLUTGJE5-jYvsQjOpvZdXlRVupVSXgyczf3G2z3_3g=s176-c-k-c0x00ffffff-no-rj",
+      "group": "قنوات فضائية"
+    },
+    {
+      "name": "إذاعة القرآن الكريم من القاهرة — يوتوب",
+      "url": "https:\/\/www.youtube-nocookie.com\/embed\/live_stream?channel=UCzv6uVYjfvE8X-_F3cicWog&autoplay=1&rel=0&playsinline=1",
+      "logo": "https:\/\/yt3.ggpht.com\/ytc\/AIdro_nV6Zq0k8hfXpEkZYpKLdIap6FuVRsh94w4vTBRdEFzlWo=s176-c-k-c0x00ffffff-no-rj",
       "group": "قنوات فضائية"
     }
   ],
@@ -8413,8 +8413,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 317,
-    "versionName": "13.65",
+    "versionCode": 318,
+    "versionName": "13.66",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk",
     "enabled": false,
     "forced": false
