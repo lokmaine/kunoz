@@ -1,5 +1,5 @@
 {
-  "version": 1797685219370,
+  "version": 1797687471715,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -569,14 +569,22 @@
     "شبهات": "img:shield",
     "دعاة": "🗂️"
   },
-  "kidsChannels": [],
+  "kidsChannels": [
+    {
+      "name": "Adnan Quran",
+      "id": "UC_x9Ji3SYOGGcx9Ezky002A",
+      "group": "قرآن"
+    }
+  ],
   "kidsGroups": [
     "عام",
-    "معلم القرآن"
+    "معلم القرآن",
+    "قرآن"
   ],
   "kidsGroupIcons": {
     "عام": "🗂️",
-    "معلم القرآن": "🗂️"
+    "معلم القرآن": "🗂️",
+    "قرآن": "🗂️"
   },
   "siteGroupIcons": {
     "القرآن الكريم": "📖",
@@ -6481,9 +6489,11 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 309,
-    "versionName": "13.57",
-    "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
+    "versionCode": 312,
+    "versionName": "13.60",
+    "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk",
+    "enabled": false,
+    "forced": false
   },
   "announcement": {
     "id": "1797608859410",
