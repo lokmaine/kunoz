@@ -1,5 +1,5 @@
 {
-  "version": 1797638982823,
+  "version": 1797639077887,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -435,14 +435,9 @@
       "group": "شبهات"
     },
     {
-      "name": "The official channel of KSA Qur’an TV ",
-      "id": "UCos52azQNBgW63_9uDJoPDA",
-      "group": "مرئيات"
-    },
-    {
       "name": "الشيخ عبد العزيز بن باز",
       "id": "UCYZkmbBbVMWxB1gyioTPLIA",
-      "group": "مرئيات"
+      "group": "علماء"
     },
     {
       "name": "الشيخ محمد بن صالح العثيمين",
@@ -547,12 +542,12 @@
     {
       "name": "لمسات بيانية - أ.د. فاضل السامرائي",
       "id": "UCET_yD8OFwj8m4DptN1bMsQ",
-      "group": "مرئيات"
+      "group": "دعاة"
     },
     {
       "name": "قرار إزالة",
       "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "الشيخ خالد بن عثمان السبت",
