@@ -1,5 +1,5 @@
 {
-  "version": 1797681002811,
+  "version": 1797681131925,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -517,6 +517,11 @@
     {
       "name": "خالد الراشد 2",
       "id": "PLxDlKLWH_PoM2Qj1BurBBV6xzHNglMy9m",
+      "group": "دعاة"
+    },
+    {
+      "name": "الشيخ محمد الحسن الددو",
+      "id": "UCifZUETjBgcsFaS-ewfb3YQ",
       "group": "دعاة"
     }
   ],
