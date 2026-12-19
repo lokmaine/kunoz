@@ -1,5 +1,5 @@
 {
-  "version": 1797723959339,
+  "version": 1797724469195,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -567,6 +567,11 @@
     {
       "name": "د. أحمد العربي",
       "id": "UCF3kYy_SVFZVj5-YbFriKpQ",
+      "group": "دعاة"
+    },
+    {
+      "name": "فاهم بودكاست",
+      "id": "UCuIayeub56xP83u7u-_d-SQ",
       "group": "دعاة"
     }
   ],
