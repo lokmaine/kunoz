@@ -1,5 +1,5 @@
 {
-  "version": 1797683088091,
+  "version": 1797685219370,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -547,6 +547,11 @@
     {
       "name": "وجدي غنيم",
       "id": "UCyMtCoB5_qq4cq6bnkTfU8w",
+      "group": "دعاة"
+    },
+    {
+      "name": "محمد حسين يعقوب",
+      "id": "UCdwmI3CAhNtmtr2Q8n44tlA",
       "group": "دعاة"
     }
   ],
