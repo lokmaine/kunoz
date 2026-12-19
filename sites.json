@@ -1,5 +1,5 @@
 {
-  "version": 1797682549510,
+  "version": 1797682670040,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -532,6 +532,11 @@
     {
       "name": "الشيخ يوسف القرضاوي",
       "id": "UCWOTHudf0lQh9luydYFZN0w",
+      "group": "دعاة"
+    },
+    {
+      "name": "الشيخ كشك",
+      "id": "UCrZ3UtzbXNYVl4r2a0xJGxQ",
       "group": "دعاة"
     }
   ],
