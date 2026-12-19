@@ -1,5 +1,5 @@
 {
-  "version": 1797680673129,
+  "version": 1797681002811,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -520,17 +520,19 @@
       "group": "دعاة"
     }
   ],
+  "scholarsGroupDeleted": true,
+  "deletedSeededGroups": [
+    "yt:علماء"
+  ],
   "channelGroups": [
     "مرئيات",
     "شبهات",
-    "دعاة",
-    "علماء"
+    "دعاة"
   ],
   "channelGroupIcons": {
     "مرئيات": "🗂️",
     "شبهات": "img:shield",
-    "دعاة": "🗂️",
-    "علماء": "🕌"
+    "دعاة": "🗂️"
   },
   "kidsChannels": [],
   "kidsGroups": [
@@ -6443,8 +6445,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 306,
-    "versionName": "13.54",
+    "versionCode": 307,
+    "versionName": "13.55",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
