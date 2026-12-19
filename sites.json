@@ -1,5 +1,5 @@
 {
-  "version": 1797639077887,
+  "version": 1797639795131,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -6530,10 +6530,10 @@
     ],
     "hidden": []
   },
-  "defaultFont": "amiriquran",
+  "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 301,
-    "versionName": "13.49",
+    "versionCode": 303,
+    "versionName": "13.51",
     "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk"
   },
   "announcement": {
