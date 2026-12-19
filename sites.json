@@ -1,5 +1,5 @@
 {
-  "version": 1797665221381,
+  "version": 1797665385480,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -965,7 +965,7 @@
         {
           "name": "فارس عباد",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fares-abbad\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665255342.jpg"
         },
         {
           "name": "سعد الغامدي",
@@ -975,7 +975,7 @@
         {
           "name": "عبد الله خياط",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khayyat\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665306762.jpg"
         },
         {
           "name": "علي الحذيفي",
@@ -985,7 +985,7 @@
         {
           "name": "علي جابر",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-jaber\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665339974.jpg"
         },
         {
           "name": "أسامة خياط",
@@ -1000,7 +1000,7 @@
         {
           "name": "عبد الله عواد الجهني",
           "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-juhani\/r1\/",
-          "photo": ""
+          "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665375330.jpg"
         },
         {
           "name": "ماهر المعيقلي",
@@ -2620,7 +2620,7 @@
     {
       "name": "فارس عباد",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/fares-abbad\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665255342.jpg"
     },
     {
       "name": "سعد الغامدي",
@@ -2630,7 +2630,7 @@
     {
       "name": "عبد الله خياط",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-khayyat\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665306762.jpg"
     },
     {
       "name": "علي الحذيفي",
@@ -2640,7 +2640,7 @@
     {
       "name": "علي جابر",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/ali-jaber\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665339974.jpg"
     },
     {
       "name": "أسامة خياط",
@@ -2655,7 +2655,7 @@
     {
       "name": "عبد الله عواد الجهني",
       "id": "mp3q:https:\/\/cdn.mp3quran.net\/audio\/abdullah-juhani\/r1\/",
-      "photo": ""
+      "photo": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/download\/audio\/audio-1797665375330.jpg"
     },
     {
       "name": "ماهر المعيقلي",
