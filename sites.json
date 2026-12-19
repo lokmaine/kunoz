@@ -1,5 +1,5 @@
 {
-  "version": 1797690560030,
+  "version": 1797690885441,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -664,18 +664,6 @@
       "group": "قنوات فضائية"
     },
     {
-      "name": "السادسة",
-      "url": "https:\/\/uvotv-aniview.global.ssl.fastly.net\/hls\/live\/2119051\/assadissa\/playlist.m3u8",
-      "logo": "",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "الرسالة",
-      "url": "https:\/\/rotana.hibridcdn.net\/rotana\/risala_net-7Y83PP5adWixDF93\/playlist.m3u8",
-      "logo": "",
-      "group": "قنوات فضائية"
-    },
-    {
       "name": "Al Quran Al Kareem TV",
       "url": "https:\/\/m3u8-byte.alwaysdata.net\/live\/7.m3u8",
       "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/da\/6c\/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
@@ -700,27 +688,9 @@
       "group": "قنوات فضائية"
     },
     {
-      "name": "Emanuel TV",
-      "url": "https:\/\/live2.teve.pro\/live\/emanueltv\/index.m3u8",
-      "logo": "https:\/\/i.imgur.com\/I9ChVMD.png",
-      "group": "قنوات فضائية"
-    },
-    {
       "name": "Iqraa Africa & Europe",
       "url": "https:\/\/playlist.fasttvcdn.com\/pl\/dlkqw1ftuvuuzkcb4pxdcg\/Iqraafasttv1\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/nUlZvSe.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Muslim Network TV",
-      "url": "https:\/\/afghantv.app\/hls2\/muslimnetwork\/index.m3u8",
-      "logo": "",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Peace TV Bangla",
-      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvBangla\/index.m3u8",
-      "logo": "https:\/\/i.imgur.com\/1ztVXUi.png",
       "group": "قنوات فضائية"
     },
     {
@@ -730,51 +700,9 @@
       "group": "قنوات فضائية"
     },
     {
-      "name": "Peace TV Urdu",
-      "url": "https:\/\/dzkyvlfyge.erbvr.com\/PeaceTvUrdu\/index.m3u8",
-      "logo": "https:\/\/github.com\/fawazahmed0\/tiger\/raw\/master\/peace\/urdu.jpg",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "TV Getsemani",
-      "url": "https:\/\/serversv.com:8080\/hls\/tvgetsemani.m3u8",
-      "logo": "https:\/\/i.imgur.com\/C9SJCcE.jpg",
-      "group": "قنوات فضائية"
-    },
-    {
       "name": "TV Muslim Thailand",
       "url": "https:\/\/vdo.plathong.net\/tvmuslim\/tvmuslim\/playlist.m3u8",
       "logo": "https:\/\/i.imgur.com\/aCFpuzW.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "The Islamic Network",
-      "url": "https:\/\/video1.getstreamhosting.com:1936\/8322\/8322\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/EtQolw6.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Al Masirah",
-      "url": "https:\/\/live.cdnbridge.tv\/Almasirah\/Almasirah_all\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/V055t5e.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Al Masirah Mubacher (642p)",
-      "url": "https:\/\/live2.cdnbridge.tv\/AlmasirahMubasher\/Mubasher_All\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/0xHb3XM.jpg",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Al Mayadeen TV",
-      "url": "https:\/\/mdnlv.cdn.octivid.com\/almdn\/smil:mpegts.stream.smil\/playlist.m3u8",
-      "logo": "https:\/\/i.imgur.com\/GtQOKeW.png",
-      "group": "قنوات فضائية"
-    },
-    {
-      "name": "Nidae AlIslam Radio",
-      "url": "https:\/\/live.kwikmotion.com\/sbrksanedaradiolive\/srpksanedaradio\/playlist.m3u8",
-      "logo": "https:\/\/aloula.faulio.com\/storage\/mediagallery\/0f\/c5\/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
       "group": "قنوات فضائية"
     },
     {
