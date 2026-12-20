@@ -1,5 +1,5 @@
 {
-  "version": 1797725323086,
+  "version": 1797726065588,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -633,6 +633,11 @@
     {
       "name": "تعلم مع آدم",
       "id": "UCyT-fjNDg8h5wzqWJYP4bTA",
+      "group": "قصص"
+    },
+    {
+      "name": "One Way Production",
+      "id": "UCVz2Ux6EqkYerN2l8O076Nw",
       "group": "قصص"
     }
   ],
