@@ -1,5 +1,5 @@
 {
-  "version": 1797773216504,
+  "version": 1797773800633,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30063,8 +30063,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 347,
-    "versionName": "13.95",
+    "versionCode": 348,
+    "versionName": "13.96",
     "url": "https:\/\/github.com\/lokmaine\/kunoz\/releases\/latest\/download\/kunoz.apk",
     "enabled": true,
     "forced": false
