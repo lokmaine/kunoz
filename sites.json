@@ -1,5 +1,5 @@
 {
-  "version": 1797787737587,
+  "version": 1797787772405,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30076,7 +30076,7 @@
     "enabled": true
   },
   "seerahGame": {
-    "enabled": false
+    "enabled": true
   },
   "announcement": {
     "id": "1797608859410",
