@@ -1,5 +1,5 @@
 {
-  "version": 1797796227851,
+  "version": 1797796232169,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30085,7 +30085,7 @@
     "enabled": true
   },
   "civilization": {
-    "enabled": false
+    "enabled": true
   },
   "announcement": {
     "id": "1797608859410",
