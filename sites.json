@@ -1,46 +1,6 @@
 {
-  "version": 1797756508127,
+  "version": 1797756551604,
   "sites": [
-    {
-      "nameAr": "الإسلام سؤال وجواب",
-      "nameEn": "IslamQA",
-      "url": "https:\/\/islamqa.info",
-      "desc": "أرشيف كبير للفتاوى والأسئلة الشرعية بإشراف الشيخ محمد صالح المنجد",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "إسلام ويب",
-      "nameEn": "IslamWeb",
-      "url": "https:\/\/islamweb.net",
-      "desc": "مكتبة إسلامية واسعة: فتاوى ومقالات وكتب وصوتيات",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "موقع الشيخ ابن باز",
-      "nameEn": "Bin Baz",
-      "url": "https:\/\/binbaz.org.sa",
-      "desc": "فتاوى ودروس ومؤلفات الشيخ عبد العزيز بن باز رحمه الله",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "الرئاسة العامة للإفتاء",
-      "nameEn": "Alifta",
-      "url": "https:\/\/alifta.com",
-      "desc": "فتاوى اللجنة الدائمة وهيئة كبار العلماء في السعودية",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "دار الإفتاء المصرية",
-      "nameEn": "Dar Al-Ifta Egypt",
-      "url": "https:\/\/dar-alifta.org",
-      "desc": "فتاوى دار الإفتاء المصرية وأبحاثها الشرعية",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
     {
       "nameAr": "التفسير",
       "nameEn": "Altafsir",
@@ -170,30 +130,6 @@
       "icon": "🤲"
     },
     {
-      "nameAr": "موقع الشيخ ابن عثيمين",
-      "nameEn": "Ibn Uthaymeen",
-      "url": "https:\/\/binothaimeen.net",
-      "desc": "فتاوى ودروس ومؤلفات الشيخ محمد بن صالح العثيمين",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "موقع الشيخ الفوزان",
-      "nameEn": "Al-Fawzan",
-      "url": "https:\/\/alfawzan.af.org.sa",
-      "desc": "فتاوى ودروس الشيخ صالح الفوزان",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
-      "nameAr": "دار الإفتاء الأردنية",
-      "nameEn": "Aliftaa Jordan",
-      "url": "https:\/\/aliftaa.jo",
-      "desc": "فتاوى وأبحاث دار الإفتاء في الأردن",
-      "category": "الفتاوى",
-      "icon": "⚖️"
-    },
-    {
       "nameAr": "وزارة الأوقاف المغربية",
       "nameEn": "Habous Morocco",
       "url": "https:\/\/habous.gov.ma",
@@ -320,14 +256,6 @@
       "desc": "الموقع الرسمي لرابطة العالم الإسلامي",
       "category": "الدعوة والتعريف بالإسلام",
       "icon": "🌍"
-    },
-    {
-      "nameAr": "مجمع الفقه الإسلامي الدولي",
-      "nameEn": "IIFA",
-      "url": "https:\/\/iifa-aifi.org",
-      "desc": "قرارات وأبحاث مجمع الفقه الإسلامي الدولي",
-      "category": "الفتاوى",
-      "icon": "⚖️"
     },
     {
       "nameAr": "بوابة الإسلام",
