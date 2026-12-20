@@ -1,5 +1,5 @@
 {
-  "version": 1797724812397,
+  "version": 1797725018203,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -582,6 +582,11 @@
     {
       "name": "محمد إلهامي",
       "id": "UCP-PfkMcOKriSxFMH7pTxfA",
+      "group": "دعاة"
+    },
+    {
+      "name": "الدكتور فريد الأنصاري",
+      "id": "UCDL_kqY8KD8gdqmgRV1q9oA",
       "group": "دعاة"
     }
   ],
