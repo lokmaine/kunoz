@@ -1,5 +1,5 @@
 {
-  "version": 1797788446658,
+  "version": 1797790430902,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30080,6 +30080,9 @@
   },
   "prophetsJourney": {
     "enabled": true
+  },
+  "quranAcademy": {
+    "enabled": false
   },
   "announcement": {
     "id": "1797608859410",
