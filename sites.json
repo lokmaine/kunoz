@@ -1,5 +1,5 @@
 {
-  "version": 1797725018203,
+  "version": 1797725323086,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -587,6 +587,11 @@
     {
       "name": "الدكتور فريد الأنصاري",
       "id": "UCDL_kqY8KD8gdqmgRV1q9oA",
+      "group": "دعاة"
+    },
+    {
+      "name": "الوحيين ",
+      "id": "UCOhA3seiYNjFGYECGOyuE4w",
       "group": "دعاة"
     }
   ],
