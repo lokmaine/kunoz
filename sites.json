@@ -1,282 +1,2514 @@
 {
-  "version": 1797756551604,
+  "version": 1797762865981,
   "sites": [
     {
-      "nameAr": "التفسير",
-      "nameEn": "Altafsir",
-      "url": "https:\/\/altafsir.com",
-      "desc": "تفاسير القرآن الكريم من مدارس متعددة بالعربية والإنجليزية",
-      "category": "التفسير",
-      "icon": "🔍"
+      "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
+      "nameEn": "",
+      "url": "http:\/\/quran.muslim-web.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "المكتشف الإسلامي",
-      "nameEn": "IslamicFinder",
-      "url": "https:\/\/islamicfinder.org",
-      "desc": "أوقات الصلاة واتجاه القبلة وأقرب مسجد إليك",
-      "category": "الصلاة والقبلة",
-      "icon": "🕌"
+      "nameAr": "موقع المقرىء",
+      "nameEn": "",
+      "url": "https:\/\/muqri.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "الباحثون عن الهداية",
-      "nameEn": "SeekersGuidance",
-      "url": "https:\/\/seekersguidance.org",
-      "desc": "دورات شرعية مجانية منظمة مع علماء مؤهلين",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "القرآن الكريم من موقع مداد",
+      "nameEn": "",
+      "url": "http:\/\/midad.com\/recitations",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "معهد يقين",
-      "nameEn": "Yaqeen Institute",
-      "url": "https:\/\/yaqeeninstitute.org",
-      "desc": "أبحاث ومقاطع تجيب عن أسئلة العصر وشبهاته",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "إذاعة القرآن الرياض",
+      "nameEn": "",
+      "url": "https:\/\/www.youtube.com\/watch?v=abKzxjlvDxs",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "العربية من المدينة",
-      "nameEn": "Madinah Arabic",
-      "url": "https:\/\/madinaharabic.com",
-      "desc": "تعلّم اللغة العربية لغة القرآن الكريم",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "إذاعة القرآن نابلس",
+      "nameEn": "",
+      "url": "http:\/\/www.quran-radio.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "بيت الإسلام",
-      "nameEn": "IslamHouse",
-      "url": "https:\/\/islamhouse.com",
-      "desc": "كتب ومحاضرات ومواد دعوية بلغات كثيرة",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "صوتيات الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "http:\/\/audio.islamweb.net\/audio\/index.php",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "طريق الإسلام",
-      "nameEn": "IslamWay",
-      "url": "https:\/\/islamway.net",
-      "desc": "تلاوات ومقالات وكتب ومحاضرات إسلامية",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "تلاوات قرآنية - الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net\/audio\/index.php?page=rewaya",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "عن الإسلام",
-      "nameEn": "AboutIslam",
-      "url": "https:\/\/aboutislam.net",
-      "desc": "مقالات وفتاوى وأخبار للمسلمين حول العالم",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "البث الإسلامي المباشر",
+      "nameEn": "",
+      "url": "https:\/\/www.liveislam.info\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "لماذا الإسلام؟",
-      "nameEn": "WhyIslam",
-      "url": "https:\/\/whyislam.org",
-      "desc": "التعريف بالإسلام لغير المسلمين والرد على أسئلتهم",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "نداء الإسلام",
+      "nameEn": "",
+      "url": "https:\/\/islam-call.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "مدينة الإسلام",
-      "nameEn": "IslamCity",
-      "url": "https:\/\/islamicity.com",
-      "desc": "مقالات وموارد إسلامية متنوعة منذ سنوات طويلة",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "قسم القرآن - الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.islamweb.net",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "الإسلام.أورغ",
-      "nameEn": "Al-Islam.org",
-      "url": "https:\/\/al-islam.org",
-      "desc": "مكتبة كتب إسلامية بالعربية والإنجليزية",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "تلاوات الحرمين",
+      "nameEn": "",
+      "url": "https:\/\/tilawatalharamain.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "المسلمون الجدد",
-      "nameEn": "NewMuslims",
-      "url": "https:\/\/newmuslims.com",
-      "desc": "دروس مجانية للمسلمين الجدد مرتبة حسب المستوى",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "رتل القرآن",
+      "nameEn": "",
+      "url": "https:\/\/www.recitequran.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "التراث الإسلامي",
-      "nameEn": "Muslim Heritage",
-      "url": "https:\/\/muslimheritage.com",
-      "desc": "إسهامات الحضارة الإسلامية في العلم والطب والعمارة",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "تي في قرآن",
+      "nameEn": "",
+      "url": "https:\/\/www.tvquran.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "إذاعة القرآن الكريم MP3",
-      "nameEn": "MP3 Quran",
-      "url": "https:\/\/mp3quran.net",
-      "desc": "تلاوات وإذاعات قرآنية لقراء من العالم الإسلامي",
-      "category": "الأذكار والتلاوات",
-      "icon": "🎧"
+      "nameAr": "الذكر الحكيم",
+      "nameEn": "",
+      "url": "https:\/\/www.althkr.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "التلاوات القرآنية",
-      "nameEn": "QuranicAudio",
-      "url": "https:\/\/quranicaudio.com",
-      "desc": "مكتبة صوتية كبيرة لتلاوات القرآن الكريم",
-      "category": "الأذكار والتلاوات",
-      "icon": "🎧"
+      "nameAr": "الباحوث القرآني",
+      "nameEn": "",
+      "url": "https:\/\/bahooth.net",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "حصن المسلم",
-      "nameEn": "Hisn al-Muslim",
-      "url": "https:\/\/hisnmuslim.com",
-      "desc": "أذكار الصباح والمساء وأدعية الكتاب والسنة",
-      "category": "الأذكار والتلاوات",
-      "icon": "🤲"
+      "nameAr": "المكتبة الصوتية للقرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/www.mp3quran.net",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "وزارة الأوقاف المغربية",
-      "nameEn": "Habous Morocco",
-      "url": "https:\/\/habous.gov.ma",
-      "desc": "أوقات الصلاة والشؤون الإسلامية في المغرب",
-      "category": "الصلاة والقبلة",
-      "icon": "🇲🇦"
+      "nameAr": "ياسر الدوسري",
+      "nameEn": "",
+      "url": "https:\/\/yaldosry.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مصحفي",
+      "nameEn": "",
+      "url": "https:\/\/www.moshafy.org",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "استمع للقرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/alquranaudio.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "صوتيات بلغات العالم",
+      "nameEn": "",
+      "url": "https:\/\/islamhouse.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "المصحف الشريف - فلاش",
+      "nameEn": "",
+      "url": "https:\/\/app.quranflash.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "موقع القارىء",
+      "nameEn": "",
+      "url": "https:\/\/qari.app\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "عبدالباسط عبدالصمد",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net\/audio\/index.php?page=allsoura&qid=462",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الموسوعة القرآنية الشاملة",
+      "nameEn": "",
+      "url": "https:\/\/quranpedia.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "التفسير التفاعلي",
+      "nameEn": "",
+      "url": "https:\/\/read.tafsir.one\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "إمام الحرم علي جابر",
+      "nameEn": "",
+      "url": "http:\/\/www.alijaber.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الموسوعة القرآنية",
+      "nameEn": "",
+      "url": "http:\/\/mosshaf.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الحفظ الميسر",
+      "nameEn": "",
+      "url": "https:\/\/hefzmoyaser.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الشيخ ماهر المعيقلي",
+      "nameEn": "",
+      "url": "https:\/\/maheralmuaiqly.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "تعليم التجويد",
+      "nameEn": "",
+      "url": "https:\/\/islamhouse.com\/ar\/audios\/174077\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مصحف المتشابهات",
+      "nameEn": "",
+      "url": "https:\/\/7a9ad.com\/category\/%D9%85%D8%B5%D8%AD%D9%81-%D8%A7%D9%84%D9%85%D8%AA%D8%B4%D8%A7%D8%A8%D9%87%D8%A7%D8%AA\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مشاري العفاسي",
+      "nameEn": "",
+      "url": "https:\/\/alafasyinshad.blogspot.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "موسوعة تراجم وتفاسير القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/www.quranenc.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "ن للقرآن الكريم وعلومه والقراءات",
+      "nameEn": "",
+      "url": "https:\/\/www.nquran.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مزامير آل داود",
+      "nameEn": "",
+      "url": "https:\/\/www.mazameer.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
       "nameAr": "ملتقى أهل التفسير",
-      "nameEn": "Mtafsir",
-      "url": "https:\/\/mtafsir.net",
-      "desc": "مجتمع علمي متخصص في تفسير القرآن وعلومه",
-      "category": "التفسير",
-      "icon": "🔍"
+      "nameEn": "",
+      "url": "https:\/\/mtafsir.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "مركز تفسير للدراسات القرآنية",
-      "nameEn": "Tafsir Center",
-      "url": "https:\/\/tafsir.net",
-      "desc": "أبحاث ومقالات ومشاريع في الدراسات القرآنية",
-      "category": "التفسير",
-      "icon": "🔍"
+      "nameAr": "القراءات العشر",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net\/audio\/index.php?page=rewayat",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
     },
     {
-      "nameAr": "المكتبة الشاملة",
-      "nameEn": "Shamela",
-      "url": "https:\/\/shamela.ws",
-      "desc": "أضخم مكتبة إسلامية رقمية للكتب التراثية",
-      "category": "المكتبة والكتب",
+      "nameAr": "اتلوها صح",
+      "nameEn": "",
+      "url": "http:\/\/www.quran.sa.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الدليل إلى القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/guidetoquran.com\/ar",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "تدارس القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/tadars.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "أحمد العجمي",
+      "nameEn": "",
+      "url": "https:\/\/www.facebook.com\/AHMAD.ALAJMY",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "ترجمات معاني القرآن",
+      "nameEn": "",
+      "url": "https:\/\/islamhouse.com\/ar\/category\/24767\/showall\/showall\/1\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "موسوعة القرآن الكريم",
+      "nameEn": "",
+      "url": "http:\/\/www.iid-quran.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "قراء البحرين",
+      "nameEn": "",
+      "url": "https:\/\/www.youtube.com\/@qurraBH",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "جامع التفاسير والترجمات",
+      "nameEn": "",
+      "url": "https:\/\/www.alquranweb.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "بودكاست القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/quranpodcast.wordpress.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "القارىء محمد جبريل",
+      "nameEn": "",
+      "url": "http:\/\/www.jebril.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مقرأة الحرمين الشريفين",
+      "nameEn": "",
+      "url": "https:\/\/maqraa.prh.gov.sa\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "المصحف المحفظ - بالكتابة",
+      "nameEn": "",
+      "url": "https:\/\/muhaffidh.app\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "موقع قرآء القرآن الكريم",
+      "nameEn": "",
+      "url": "http:\/\/www.qquran.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مصحف مكة",
+      "nameEn": "",
+      "url": "https:\/\/mushafmakkah.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مصحف مكة - موقع الويب",
+      "nameEn": "",
+      "url": "https:\/\/web.mushafmakkah.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "المصحف المحفظ بالقراءات العشر",
+      "nameEn": "",
+      "url": "https:\/\/www.nquran.com\/ar\/quranplayer\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "المكتبة القرآنية - تلجرام",
+      "nameEn": "",
+      "url": "https:\/\/t.me\/Mishref_Quran",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "موقع إعجاز القرآن والسنة",
+      "nameEn": "",
+      "url": "http:\/\/www.quran-m.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "حصاد التدبر",
+      "nameEn": "",
+      "url": "https:\/\/7a9ad.com\/category\/hsdtdbr\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "قنوات التلجرام النقية",
+      "nameEn": "",
+      "url": "https:\/\/aljawal.ws\/channels",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "فهرس قناة جامع الدروس العلمية",
+      "nameEn": "",
+      "url": "https:\/\/t.me\/mishrtz",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "القرآن تدبر وعمل",
+      "nameEn": "",
+      "url": "https:\/\/altadabbur.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "تكوين الراسخين - متون علمية",
+      "nameEn": "",
+      "url": "https:\/\/takw.in\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مقرىء المتون",
+      "nameEn": "",
+      "url": "https:\/\/mutoon.one\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "متشابها مثاني",
+      "nameEn": "",
+      "url": "https:\/\/7a9ad.com\/category\/mathani\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الهيئة العالمية لتدبر القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/www.facebook.com\/tadabornet",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "النبأ العظيم",
+      "nameEn": "",
+      "url": "https:\/\/alnaba.ws\/lang\/ar\/index.html",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "جامع مقاصد السور",
+      "nameEn": "",
+      "url": "https:\/\/7a9ad.com\/category\/jame3\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "عبدالدائم الكحيل للإعجاز العلمي",
+      "nameEn": "",
+      "url": "https:\/\/www.kaheel7.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "صوتيات مفرغة",
+      "nameEn": "",
+      "url": "http:\/\/audio.islamweb.net\/audio\/index.php?page=Lectures&read=1",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "كلمة - اختبر معلوماتك في غريب القرآن",
+      "nameEn": "",
+      "url": "https:\/\/kalimah.app\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الهيئة العالمية لعلماء الإعجاز",
+      "nameEn": "",
+      "url": "https:\/\/ijazscholarsbourbab.org\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "شرح كلمات القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/quranwords.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الدليل للسنة النبوية",
+      "nameEn": "",
+      "url": "https:\/\/www.guidetosunnah.com\/ar",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "تفسير السعدي باللغات",
+      "nameEn": "",
+      "url": "https:\/\/saadi.islamenc.com\/ar\/browse\/tafsir\/saadi\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "سورة قرآن",
+      "nameEn": "",
+      "url": "https:\/\/surahquran.com\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "دليل تطبيقات القرآن الكريم",
+      "nameEn": "",
+      "url": "https:\/\/quran-apps.itqan.dev\/ar",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الباحث القرآني",
+      "nameEn": "",
+      "url": "https:\/\/tafsir.app\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "التيسير للقراءات القرآنية والمتون العلمية",
+      "nameEn": "",
+      "url": "http:\/\/www.taiser.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "المفسر الصغير",
+      "nameEn": "",
+      "url": "https:\/\/kids.tafsir.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "عربية القرآن",
+      "nameEn": "",
+      "url": "https:\/\/learn.quranicarabic.net\/",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الفانوس - بحث قرآني بالذكاء الصناعي",
+      "nameEn": "",
+      "url": "https:\/\/www.alfanous.org",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الراجحى لتعليم القرآن الكريم وتجويده",
+      "nameEn": "",
+      "url": "https:\/\/alrajhiacademy.com",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "مقرأة القرآن الكريم بالذكاء الاصطناعي",
+      "nameEn": "",
+      "url": "https:\/\/ilearnquran.org",
+      "desc": "",
+      "category": "القرآن الكريم والصوتيات الإسلامية",
+      "icon": "📖"
+    },
+    {
+      "nameAr": "الشيخ علوي السقاف - الدرر السنية",
+      "nameEn": "",
+      "url": "https:\/\/www.dorar.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ العثيمين",
+      "nameEn": "",
+      "url": "https:\/\/binothaimeen.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ ابن باز",
+      "nameEn": "",
+      "url": "https:\/\/binbaz.org.sa",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ أبي إسحاق الحويني",
+      "nameEn": "",
+      "url": "https:\/\/www.alhuwayni.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "شيخ الإسلام ابن تيمية",
+      "nameEn": "",
+      "url": "https:\/\/ebntaymiah.midad.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ ابن جبرين",
+      "nameEn": "",
+      "url": "https:\/\/www.ibn-jebreen.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالمحسن القاسم",
+      "nameEn": "",
+      "url": "https:\/\/a-alqasim.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الدكتور هيثم طلعت",
+      "nameEn": "",
+      "url": "https:\/\/haithamt.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ صالح الفوزان",
+      "nameEn": "",
+      "url": "https:\/\/alfawzan.live\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ مصطفى العدوي",
+      "nameEn": "",
+      "url": "http:\/\/www.mostafaaladwy.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ هيثم سرحان",
+      "nameEn": "",
+      "url": "https:\/\/www.alsarhaan.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد المختار الشنقيطي",
+      "nameEn": "",
+      "url": "http:\/\/www.shankeety.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "دروس الشيخ الشنقيطي",
+      "nameEn": "",
+      "url": "http:\/\/ar.islamway.net\/lessons\/scholar\/63",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد حسين يعقوب",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net\/audio\/index.php?page=lecview&sid=453",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالرحمن السعدي",
+      "nameEn": "",
+      "url": "https:\/\/ibn-saadi.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالكريم الخضير",
+      "nameEn": "",
+      "url": "https:\/\/shkhudheir.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عدنان عرعور",
+      "nameEn": "",
+      "url": "http:\/\/www.islamwasat.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ خالد المصلح",
+      "nameEn": "",
+      "url": "http:\/\/www.almosleh.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ خالد السبت",
+      "nameEn": "",
+      "url": "http:\/\/www.khaledalsabt.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد المغراوي",
+      "nameEn": "",
+      "url": "https:\/\/www.facebook.com\/pg\/lmaghrawii",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الدكتور عبدالكريم بكار",
+      "nameEn": "",
+      "url": "https:\/\/www.alukah.net\/web\/bakkar",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالعزيز الراجحي",
+      "nameEn": "",
+      "url": "http:\/\/www.shrajhi.com.sa\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد علي فركوس الجزائري",
+      "nameEn": "",
+      "url": "http:\/\/www.ferkous.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالرحمن السديس",
+      "nameEn": "",
+      "url": "https:\/\/www.facebook.com\/Alsudis\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالرزاق البدر",
+      "nameEn": "",
+      "url": "http:\/\/www.al-badr.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "علماء الإسكندرية",
+      "nameEn": "",
+      "url": "http:\/\/www.anasalafy.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عثمان الخميس",
+      "nameEn": "",
+      "url": "https:\/\/othmanalkamees.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالرحمن البراك",
+      "nameEn": "",
+      "url": "https:\/\/sh-albarrak.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ مازن الفريح - ناصح",
+      "nameEn": "",
+      "url": "http:\/\/www.naseh.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ سعد الخثلان",
+      "nameEn": "",
+      "url": "https:\/\/saadalkhathlan.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ أحمد حطيبة",
+      "nameEn": "",
+      "url": "http:\/\/www.hotaybah.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الدكتور جعفر شيخ إدريس",
+      "nameEn": "",
+      "url": "http:\/\/www.jaafaridris.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ صالح العصيمي",
+      "nameEn": "",
+      "url": "https:\/\/j-eman.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ أحمد بن حسن المعلِّم",
+      "nameEn": "",
+      "url": "https:\/\/www.mualm.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ سليمان المزيني",
+      "nameEn": "",
+      "url": "http:\/\/www.ateyyah.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالعزيز السدحان",
+      "nameEn": "",
+      "url": "https:\/\/d-alsadhan.org\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالله الطيار",
+      "nameEn": "",
+      "url": "https:\/\/draltayyar.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عبدالله الأهدل",
+      "nameEn": "",
+      "url": "http:\/\/www.al-rawdah.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ سليمان الماجد",
+      "nameEn": "",
+      "url": "http:\/\/www.salmajed.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ مقبل الوادعي",
+      "nameEn": "",
+      "url": "http:\/\/www.muqbel.net\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عادل السيد",
+      "nameEn": "",
+      "url": "http:\/\/www.adelelsayd.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد العصيمي",
+      "nameEn": "",
+      "url": "http:\/\/qa.halal2.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الدكتور زغلول النجار",
+      "nameEn": "",
+      "url": "https:\/\/www.znaggar.com\/",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ مشهور حسن سلمان",
+      "nameEn": "",
+      "url": "https:\/\/www.mashhoor.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ راشد الزهراني",
+      "nameEn": "",
+      "url": "https:\/\/x.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "صوتيات الشيخ عبدالحميد كشك",
+      "nameEn": "",
+      "url": "https:\/\/ar.islamway.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ عائض القرني",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ راغب السرجاني",
+      "nameEn": "",
+      "url": "https:\/\/www.youtube.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "مناشط السعودية الدعوية",
+      "nameEn": "",
+      "url": "https:\/\/manashet.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ ماهر القحطاني - معرفة السنن والآثار",
+      "nameEn": "",
+      "url": "https:\/\/al-sunan.org",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "موقع الشيخ المنجد",
+      "nameEn": "",
+      "url": "https:\/\/www.almunajjid.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "بودكاست إنصات",
+      "nameEn": "",
+      "url": "https:\/\/islamicaudio.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ سعد الحميد",
+      "nameEn": "",
+      "url": "https:\/\/www.alukah.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "دروس وخطب من إذاعة طريق الإسلام",
+      "nameEn": "",
+      "url": "https:\/\/ar.islamway.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "ملتقى العلماء وطلبة العلم",
+      "nameEn": "",
+      "url": "https:\/\/www.saaid.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد بن إبراهيم السبر",
+      "nameEn": "",
+      "url": "https:\/\/www.malsaber.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "دروس الإمارات - كنوز العلم",
+      "nameEn": "",
+      "url": "https:\/\/drosuae.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الشيخ محمد الحمود النجدي",
+      "nameEn": "",
+      "url": "https:\/\/www.al-athary.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "استشارات الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.islamweb.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "أرقام دعاة الجاليات بالسعودية",
+      "nameEn": "",
+      "url": "https:\/\/dawa.center",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "صفحة العلماء والدعاة بموقع مداد",
+      "nameEn": "",
+      "url": "https:\/\/midad.com",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "مواقع لعلماء ودعاة باللغة الانجليزية",
+      "nameEn": "",
+      "url": "https:\/\/www.sultan.org",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "استشارات الألوكة",
+      "nameEn": "",
+      "url": "https:\/\/www.alukah.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "دروس ومحاضرات الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/audio.islamweb.net",
+      "desc": "",
+      "category": "مشايخ وعلماء ودعاة",
+      "icon": "🎓"
+    },
+    {
+      "nameAr": "الوصول السريع للفتاوى",
+      "nameEn": "",
+      "url": "https:\/\/www.sultan.org",
+      "desc": "",
+      "category": "مواقع علمية",
       "icon": "📚"
     },
     {
-      "nameAr": "المكتبة الوقفية",
-      "nameEn": "Waqfeya",
-      "url": "https:\/\/waqfeya.net",
-      "desc": "كتب إسلامية مصورة للقراءة والتحميل",
-      "category": "المكتبة والكتب",
+      "nameAr": "صفحة البواحث",
+      "nameEn": "",
+      "url": "https:\/\/www.sultan.org",
+      "desc": "",
+      "category": "مواقع علمية",
       "icon": "📚"
     },
     {
-      "nameAr": "المشكاة الإسلامية",
-      "nameEn": "Almeshkat",
-      "url": "https:\/\/almeshkat.net",
-      "desc": "مكتبة كتب إسلامية في العقيدة والفقه والتفسير",
-      "category": "المكتبة والكتب",
+      "nameAr": "الموسوعة الحديثية - الدرر السنية",
+      "nameEn": "",
+      "url": "https:\/\/www.dorar.net",
+      "desc": "",
+      "category": "مواقع علمية",
       "icon": "📚"
     },
     {
-      "nameAr": "الألوكة",
-      "nameEn": "Alukah",
-      "url": "https:\/\/alukah.net",
-      "desc": "مقالات وكتب ودراسات شرعية وثقافية واسعة",
-      "category": "العلم والتعليم",
-      "icon": "🖋️"
+      "nameAr": "السيرة النبوية",
+      "nameEn": "",
+      "url": "https:\/\/www.islamweb.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الإسلام سؤال وجواب",
+      "nameEn": "",
+      "url": "https:\/\/islamqa.info",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "موسوعة الأحاديث النبوية المترجمة باللغات",
+      "nameEn": "",
+      "url": "https:\/\/hadeethenc.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الرئاسة العامة للإفتاء",
+      "nameEn": "",
+      "url": "https:\/\/www.alifta.gov.sa",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "جامع الحديث",
+      "nameEn": "",
+      "url": "https:\/\/www.sonnaonline.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الموسوعة التاريخية",
+      "nameEn": "",
+      "url": "https:\/\/dorar.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الحديث الشريف - الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.islamweb.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مجموع فتاوى ابن تيمية",
+      "nameEn": "",
+      "url": "https:\/\/ebntaymiah.midad.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "شبكة السنة",
+      "nameEn": "",
+      "url": "https:\/\/www.alssunnah.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
       "nameAr": "صيد الفوائد",
-      "nameEn": "Saaid",
-      "url": "https:\/\/saaid.net",
-      "desc": "مقالات وكتب ومحاضرات دعوية وعلمية",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameEn": "",
+      "url": "https:\/\/www.saaid.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "موقع المسلم",
-      "nameEn": "Almoslim",
-      "url": "https:\/\/almoslim.net",
-      "desc": "مقالات وفتاوى وأخبار بإشراف الشيخ ناصر العمر",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "تراث - بديلة الشاملة السريعة",
+      "nameEn": "",
+      "url": "https:\/\/app.turath.io",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "كلام الله",
-      "nameEn": "Kalamullah",
-      "url": "https:\/\/kalamullah.com",
-      "desc": "محاضرات وكتب إسلامية باللغة الإنجليزية",
-      "category": "العلم والتعليم",
-      "icon": "🎓"
+      "nameAr": "جامع السنة وشروحها",
+      "nameEn": "",
+      "url": "https:\/\/hadithportal.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "أوقات الصلاة العالمية",
-      "nameEn": "Aladhan",
-      "url": "https:\/\/aladhan.com",
-      "desc": "مواقيت الصلاة والتقويم الهجري حول العالم",
-      "category": "الصلاة والقبلة",
-      "icon": "🕋"
+      "nameAr": "العقيدة والحياة",
+      "nameEn": "",
+      "url": "https:\/\/www.al-aqidah.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "مسلم برو",
-      "nameEn": "Muslim Pro",
-      "url": "https:\/\/muslimpro.com",
-      "desc": "أوقات الصلاة والقرآن والأذكار واتجاه القبلة",
-      "category": "الصلاة والقبلة",
-      "icon": "🕌"
+      "nameAr": "موسوعة صحيح البخاري",
+      "nameEn": "",
+      "url": "https:\/\/bukhari-pedia.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "دين الإسلام",
-      "nameEn": "IslamReligion",
-      "url": "https:\/\/islamreligion.com",
-      "desc": "التعريف بالإسلام بلغات كثيرة للمهتمين والمسلمين الجدد",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "الموسوعة العقدية",
+      "nameEn": "",
+      "url": "https:\/\/dorar.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "دليل الإسلام المختصر",
-      "nameEn": "Islam Guide",
-      "url": "https:\/\/islam-guide.com",
-      "desc": "مدخل موجز وواضح للتعريف بالإسلام",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "فتاوى نور على الدرب الصوتية",
+      "nameEn": "",
+      "url": "https:\/\/alandals.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "نصرة رسول الله",
-      "nameEn": "Rasoulallah",
-      "url": "https:\/\/rasoulallah.net",
-      "desc": "سيرة النبي محمد ﷺ والتعريف به بلغات متعددة",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌙"
+      "nameAr": "الباحث الحديثي",
+      "nameEn": "",
+      "url": "https:\/\/sunnah.one",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
     },
     {
-      "nameAr": "رابطة العالم الإسلامي",
-      "nameEn": "Muslim World League",
+      "nameAr": "معرفة الله - 12 لغة",
+      "nameEn": "",
+      "url": "https:\/\/knowingallah.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الموسوعة الفقهية الكويتية",
+      "nameEn": "",
+      "url": "https:\/\/islamhouse.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الموسوعة الفقهية الكويتية - تراث",
+      "nameEn": "",
+      "url": "https:\/\/app.turath.io\/book\/11430",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "ملتقى الخطباء",
+      "nameEn": "",
+      "url": "https:\/\/khutabaa.com\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مركز أبحاث فقه المعاملات",
+      "nameEn": "",
+      "url": "https:\/\/kantakji.com\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مكنز الإمام البخاري",
+      "nameEn": "",
+      "url": "https:\/\/bukhari.dralhoshan.com\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المختار الإسلامي",
+      "nameEn": "",
+      "url": "http:\/\/www.islamselect.net\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الدليل الفقهي",
+      "nameEn": "",
+      "url": "https:\/\/www.fikhguide.com\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "جامع خادم الحرمين الشريفين للسنة",
+      "nameEn": "",
+      "url": "https:\/\/hadith-web-production.up.railway.app\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الدليل إلى العربية",
+      "nameEn": "",
+      "url": "https:\/\/guidetoarabic.net\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "موسوعة الفتاوى",
+      "nameEn": "",
+      "url": "https:\/\/fatawapedia.com\/",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "قاموس المعاني متعدد اللغات",
+      "nameEn": "",
+      "url": "https:\/\/www.almaany.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الفتاوى المصرية - دار الإفتاء المصرية",
+      "nameEn": "",
+      "url": "https:\/\/www.dar-alifta.org",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مُعجَم السنة النبوية",
+      "nameEn": "",
+      "url": "https:\/\/islamic-content.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مصورات عبدالرحمن النجدي",
+      "nameEn": "",
+      "url": "https:\/\/www.moswarat.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "كلية الحديث الشريف الرقمية",
+      "nameEn": "",
+      "url": "https:\/\/hadithcollege.org",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مركز ودود للمخطوطات",
+      "nameEn": "",
+      "url": "https:\/\/wadod.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "البناء العلمي - مدارج",
+      "nameEn": "",
+      "url": "https:\/\/madareg.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الموسوعة الشاملة",
+      "nameEn": "",
+      "url": "https:\/\/www.islamport.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المختصر المفيد للمسلم الجديد - 25 لغة",
+      "nameEn": "",
+      "url": "https:\/\/newmuslimguideline.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "أكاديمية زاد",
+      "nameEn": "",
+      "url": "https:\/\/www.zad-academy.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الجمهرة - موسوعة مفردات المحتوى الإسلامي",
+      "nameEn": "",
+      "url": "https:\/\/islamic-content.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "دليل المسلم الميسر - 19 لغة",
+      "nameEn": "",
+      "url": "https:\/\/imuslimguide.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "جامع الكتب الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/ketabonline.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "دليل المسلم الجديد - 28 لغة",
+      "nameEn": "",
+      "url": "https:\/\/newmuslimguide.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "جمعية هداة لتعليم العلوم الشرعية",
+      "nameEn": "",
+      "url": "https:\/\/hdat.sa",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الموسوعة الشاملة الرسمي",
+      "nameEn": "",
+      "url": "https:\/\/www.shamela.ws",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "منصة تاء - تعلم العلم الواجب",
+      "nameEn": "",
+      "url": "https:\/\/learningislam.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مكتبة الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/islamweb.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الفقه في الدين",
+      "nameEn": "",
+      "url": "https:\/\/alfiqh.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "منصة سؤال",
+      "nameEn": "",
+      "url": "https:\/\/quizzer.one",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الكتاب الإسلامي - لغات",
+      "nameEn": "",
+      "url": "https:\/\/www.islamicbook.ws",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "موسوعة المصطلحات الإسلامية المترجمة",
+      "nameEn": "",
+      "url": "https:\/\/terminologyenc.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "موسوعة المحتوى الإسلامي",
+      "nameEn": "",
+      "url": "https:\/\/islamenc.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الكتب الميسرة",
+      "nameEn": "",
+      "url": "https:\/\/t.me",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "كنوز - دليل المشاريع الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/kunuz.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المكتبة الوقفية المصورة",
+      "nameEn": "",
+      "url": "https:\/\/waqfeya.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "قصاصات الحديث باللغات",
+      "nameEn": "",
+      "url": "https:\/\/www.hadithcards.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "معهد السنة للدورات الشرعية",
+      "nameEn": "",
+      "url": "https:\/\/mahadsunnah.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المعلقات العشر",
+      "nameEn": "",
+      "url": "https:\/\/ten-poems.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "اسأل البيضاء - فتاوى عن الباطنية الحديثة",
+      "nameEn": "",
+      "url": "https:\/\/t.me",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "منصة ملكات",
+      "nameEn": "",
+      "url": "https:\/\/malakat.io",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الطريق إلى السعادة",
+      "nameEn": "",
+      "url": "https:\/\/www.path-2-happiness.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المعاجم العربية",
+      "nameEn": "",
+      "url": "https:\/\/arabiclexicon.hawramani.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "ذكالي مساعد الباحثين",
+      "nameEn": "",
+      "url": "https:\/\/thakaly.dralhoshan.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الوراق",
+      "nameEn": "",
+      "url": "https:\/\/alwaraq.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "السبيل",
+      "nameEn": "",
+      "url": "https:\/\/al-sabeel.net",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "باحث دلائل - البحث الاحترافي في الكتب",
+      "nameEn": "",
+      "url": "https:\/\/chat.dalail.ai",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "أنساب السيرة النبوية",
+      "nameEn": "",
+      "url": "https:\/\/ansabsira.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "الباحث الذكي - بحث في التراث بمصادر موثّقة",
+      "nameEn": "",
+      "url": "https:\/\/bahith.site",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المكتبة الالكترونية الشاملة - لغات",
+      "nameEn": "",
+      "url": "https:\/\/www.muslim-library.com",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "المصادر الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/mcp.waqf.dev",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "حراس العقيدة",
+      "nameEn": "",
+      "url": "https:\/\/www.hurras.org",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "معجم الدوحة التاريخي للغة العربية",
+      "nameEn": "",
+      "url": "https:\/\/www.dohadictionary.org",
+      "desc": "",
+      "category": "مواقع علمية",
+      "icon": "📚"
+    },
+    {
+      "nameAr": "مجلة المجتمع",
+      "nameEn": "",
+      "url": "https:\/\/mugtama.com",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة البيان",
+      "nameEn": "",
+      "url": "https:\/\/www.albayan-magazine.com",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة التوحيد",
+      "nameEn": "",
+      "url": "https:\/\/www.altawhedmag.com",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "صحيفة الصحوة اليمنية",
+      "nameEn": "",
+      "url": "https:\/\/alsahwa-yemen.net",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة المعرفة",
+      "nameEn": "",
+      "url": "https:\/\/almarefh.net",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة الأمان",
+      "nameEn": "",
+      "url": "https:\/\/al-aman.com",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة الفرقان",
+      "nameEn": "",
+      "url": "https:\/\/al-forqan.net",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة الشريعة والدراسات الإسلامية -أم القرى",
+      "nameEn": "",
+      "url": "https:\/\/uqu.edu.sa\/jill",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة الجامعة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/journals.iu.edu.sa\/ILS",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة الإعجاز العلمي",
+      "nameEn": "",
+      "url": "https:\/\/www.eajaz.org",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة البحوث الفقهية المعاصرة",
+      "nameEn": "",
+      "url": "https:\/\/alfiqhia.com\/",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة رابطة العالم الإسلامي",
+      "nameEn": "",
       "url": "https:\/\/themwl.org",
-      "desc": "الموقع الرسمي لرابطة العالم الإسلامي",
-      "category": "الدعوة والتعريف بالإسلام",
-      "icon": "🌍"
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
     },
     {
-      "nameAr": "بوابة الإسلام",
-      "nameEn": "islamstory.com",
-      "url": "https:\/\/islamstory.com",
-      "desc": "موقع إسلامي",
-      "category": "الدعوة والتعريف بالإسلام",
+      "nameAr": "مجلة الرائد",
+      "nameEn": "",
+      "url": "https:\/\/alraid.in",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "مجلة العالمية",
+      "nameEn": "",
+      "url": "https:\/\/www.iico.org\/ar\/alalmeyamagazen\/",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "كتاب الأمة",
+      "nameEn": "",
+      "url": "https:\/\/www.islam.gov.qa",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة طيبة الفضائية",
+      "nameEn": "",
+      "url": "https:\/\/tayba.tv",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة المجد",
+      "nameEn": "",
+      "url": "https:\/\/almajdtv.com",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة الرحمة الفضائية",
+      "nameEn": "",
+      "url": "https:\/\/alrahma.tv",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة هدى",
+      "nameEn": "",
+      "url": "https:\/\/huda.tv",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة الأمة الفضائية",
+      "nameEn": "",
+      "url": "https:\/\/alomma.tv",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة صفا",
+      "nameEn": "",
+      "url": "https:\/\/safa-tv.org",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة السلام",
+      "nameEn": "",
+      "url": "https:\/\/www.peacetv.tv",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "قناة إفريقيا الفضائية",
+      "nameEn": "",
+      "url": "https:\/\/africamedia.net",
+      "desc": "",
+      "category": "الإعلام الإسلامي",
+      "icon": "📰"
+    },
+    {
+      "nameAr": "ركن الأخوات - طريق الإسلام",
+      "nameEn": "",
+      "url": "https:\/\/akhawat.islamway.net\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "بيت حواء",
+      "nameEn": "",
+      "url": "https:\/\/hawahome.com\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "عالم حواء",
+      "nameEn": "",
+      "url": "https:\/\/www.hawaaworld.com",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "لكِ",
+      "nameEn": "",
+      "url": "http:\/\/www.lakii.com",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "للنساء فقط",
+      "nameEn": "",
+      "url": "https:\/\/saaid.net\/female\/index.htm",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "الفتاوى الجامعة للمرأة المسلمة",
+      "nameEn": "",
+      "url": "https:\/\/ftawa.hawahome.com",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "عيادة طب الأطفال",
+      "nameEn": "",
+      "url": "https:\/\/childclinic.net",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "ملتقى طالبات العلم",
+      "nameEn": "",
+      "url": "https:\/\/www.t-elm.net\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "عيادة الطب النفسي والإرشادي للأطفال",
+      "nameEn": "",
+      "url": "http:\/\/www.childguidanceclinic.com\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "منتديات مسلمة",
+      "nameEn": "",
+      "url": "http:\/\/www.muslmah.net\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "بنين وبنات",
+      "nameEn": "",
+      "url": "https:\/\/kids.islamweb.net",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "مطبخ حواء",
+      "nameEn": "",
+      "url": "https:\/\/hawacook.com\/",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "أطفال الخليج ذوي الاحتياجات الخاصة",
+      "nameEn": "",
+      "url": "https:\/\/www.gulfkids.com",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "منتدى أنا مسلمة",
+      "nameEn": "",
+      "url": "http:\/\/www.muslmh.com\/vb",
+      "desc": "",
+      "category": "مواقع للمرأة المسلمة والأسرة",
+      "icon": "🌸"
+    },
+    {
+      "nameAr": "الإسلام اليوم",
+      "nameEn": "",
+      "url": "https:\/\/www.islamtoday.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
       "icon": "🌐"
+    },
+    {
+      "nameAr": "صيد الفوائد",
+      "nameEn": "",
+      "url": "https:\/\/www.saaid.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الشبكة الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.islamweb.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "المفكرة الدعوية",
+      "nameEn": "",
+      "url": "https:\/\/www.dawahmemo.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "دار الإسلام",
+      "nameEn": "",
+      "url": "https:\/\/islamhouse.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "إسلام أون لاين",
+      "nameEn": "",
+      "url": "https:\/\/islamonline.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "قصص الأنبياء",
+      "nameEn": "",
+      "url": "https:\/\/www.prophetstory.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "موقع الإسلام",
+      "nameEn": "",
+      "url": "https:\/\/al-islam.com\/ar",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الألوكة",
+      "nameEn": "",
+      "url": "https:\/\/www.alukah.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "رياض المتقين",
+      "nameEn": "",
+      "url": "https:\/\/almotaqeen.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "أعمال القلوب والسلوك والأخلاق",
+      "nameEn": "",
+      "url": "https:\/\/www.heartsactions.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "موقع مكنون",
+      "nameEn": "",
+      "url": "https:\/\/www.maknoon.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "صوت السلف",
+      "nameEn": "",
+      "url": "https:\/\/salafvoice.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الروائع الدعوية",
+      "nameEn": "",
+      "url": "https:\/\/rowea.blogspot.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "كلمات - مطويات إسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.kalemat.org\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الطريق إلى الله",
+      "nameEn": "",
+      "url": "https:\/\/way2allah.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "إيمان القلوب",
+      "nameEn": "",
+      "url": "https:\/\/imanhearts.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "جوال زاد",
+      "nameEn": "",
+      "url": "https:\/\/www.jawalzad.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "آيفون إسلام",
+      "nameEn": "",
+      "url": "https:\/\/iphoneislam.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "محمد رسول الله",
+      "nameEn": "",
+      "url": "https:\/\/www.rasoulallah.net\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "إحياء السنة",
+      "nameEn": "",
+      "url": "https:\/\/www.ehiaaelsonna.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "ركاز لتعزيز الأخلاق",
+      "nameEn": "",
+      "url": "http:\/\/www.rekaaz.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "وقفنا",
+      "nameEn": "",
+      "url": "https:\/\/www.waqfuna.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "نداء الإيمان",
+      "nameEn": "",
+      "url": "https:\/\/www.al-eman.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "منابر الدعوة",
+      "nameEn": "",
+      "url": "https:\/\/dawah.ws\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "موقع رمضانيات",
+      "nameEn": "",
+      "url": "https:\/\/www.ramadaniat.ws\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "موقع مداد",
+      "nameEn": "",
+      "url": "https:\/\/midad.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الباحث الإسلامي",
+      "nameEn": "",
+      "url": "https:\/\/www.islamicfinder.org\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "راية الإصلاح",
+      "nameEn": "",
+      "url": "https:\/\/www.rayatalislah.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "الفكر العقدي الوافد",
+      "nameEn": "",
+      "url": "https:\/\/alfowz.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "شبكة الشفاء الإسلامية",
+      "nameEn": "",
+      "url": "https:\/\/www.ashefaa.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "أنصار السنة المحمدية",
+      "nameEn": "",
+      "url": "https:\/\/www.ansaralsonna.com\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "إمام المسجد",
+      "nameEn": "",
+      "url": "https:\/\/alimam.ws\/",
+      "desc": "",
+      "category": "مواقع متفرقة",
+      "icon": "🌐"
+    },
+    {
+      "nameAr": "جريدة البصائر العراقية",
+      "nameEn": "",
+      "url": "https:\/\/albasairnewspaper.com\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "وكالة الأنباء الإسلامية الدولية",
+      "nameEn": "",
+      "url": "https:\/\/una-oic.org\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "اللجنة العالمية لنصرة خاتم الأنبياء",
+      "nameEn": "",
+      "url": "https:\/\/whymuhammad.org\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "الصومال اليوم",
+      "nameEn": "",
+      "url": "https:\/\/somaliatoday.net\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "مركز القوقاز",
+      "nameEn": "",
+      "url": "https:\/\/kavkazcenter.com\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "العون المباشر- أفريقيا",
+      "nameEn": "",
+      "url": "https:\/\/direct-aid.org\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "أهل السنة في إيران",
+      "nameEn": "",
+      "url": "https:\/\/sunnionline.us\/arabic\/",
+      "desc": "",
+      "category": "أخبار وأحوال المسلمين",
+      "icon": "🗞️"
+    },
+    {
+      "nameAr": "الطريق إلى الله",
+      "nameEn": "",
+      "url": "https:\/\/way2allah.net\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "حقيقة الوهابية",
+      "nameEn": "",
+      "url": "https:\/\/saaid.org\/monawein\/index.htm",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "مكتبة المهتدين لمقارنة الأديان",
+      "nameEn": "",
+      "url": "https:\/\/al-maktabeh.com\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "منتدى التوحيد",
+      "nameEn": "",
+      "url": "http:\/\/www.eltwhed.com\/vb\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "المسيحية في الميزان",
+      "nameEn": "",
+      "url": "https:\/\/noor.kalemasawaa.com\/alhakekah\/index-h.htm",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "الموسوعة الميسرة في الأديان والمذاهب المعاصرة",
+      "nameEn": "",
+      "url": "https:\/\/www.almusannif.com\/books\/الموسوعه-الميسره-في-الاديان-والمذاهب-والاحزاب-المعاصره\/read",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "المسيح الحق",
+      "nameEn": "",
+      "url": "https:\/\/ebnmaryam.com\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "المرصد الإسلامي لمقاومة التنصير",
+      "nameEn": "",
+      "url": "https:\/\/tanseerel.shuounislamiya.org\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "منتدى لجنة التعريف بالإسلام",
+      "nameEn": "",
+      "url": "https:\/\/ipc.org.kw\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "الشيخ أحمد ديدات",
+      "nameEn": "",
+      "url": "https:\/\/ahmed-deedat.net\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "منتديات الجامع",
+      "nameEn": "",
+      "url": "https:\/\/aljame3.net\/vb\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "شبكة برسوميات لكشف النصرانية",
+      "nameEn": "",
+      "url": "https:\/\/barsoomyat.com\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "من هم الأباضية",
+      "nameEn": "",
+      "url": "https:\/\/alabadyah.com\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "شبكة الأحمدية في الميزان",
+      "nameEn": "",
+      "url": "https:\/\/anti-ahmadiyya.org\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "البهائية في الميزان",
+      "nameEn": "",
+      "url": "https:\/\/anti-bahai.com\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
+    },
+    {
+      "nameAr": "شبكة ضد الأحمدية القاديانية",
+      "nameEn": "",
+      "url": "https:\/\/antiahmadiyya.org\/",
+      "desc": "",
+      "category": "أديان وفرق ومذاهب معاصرة",
+      "icon": "⚖️"
     }
   ],
   "categories": [
-    "القرآن الكريم",
-    "الحديث والسنة",
-    "الفتاوى",
-    "التفسير",
-    "المكتبة والكتب",
-    "الأذكار والتلاوات",
-    "الصلاة والقبلة",
-    "العلم والتعليم",
-    "الدعوة والتعريف بالإسلام"
+    "القرآن الكريم والصوتيات الإسلامية",
+    "مشايخ وعلماء ودعاة",
+    "مواقع علمية",
+    "الإعلام الإسلامي",
+    "مواقع للمرأة المسلمة والأسرة",
+    "مواقع متفرقة",
+    "أخبار وأحوال المسلمين",
+    "أديان وفرق ومذاهب معاصرة"
   ],
+  "sultanSites": true,
   "channels": [
     {
       "name": "د. هيثم طلعت",
@@ -515,11 +2747,7 @@
     "قرآن": "🗂️",
     "قصص": "🗂️"
   },
-  "siteGroupIcons": {
-    "القرآن الكريم": "📖",
-    "الحديث والسنة": "📜",
-    "الفتاوى": "🕌"
-  },
+  "siteGroupIcons": {},
   "serviceGroups": [
     "عام",
     "قصص الأنبياء"
@@ -27835,9 +30063,9 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 338,
-    "versionName": "13.86",
-    "url": "https:\/\/github.com\/lokmaine\/noor-royal\/releases\/latest\/download\/kunoz.apk",
+    "versionCode": 346,
+    "versionName": "13.94",
+    "url": "https:\/\/github.com\/lokmaine\/kunoz\/releases\/latest\/download\/kunoz.apk",
     "enabled": false,
     "forced": false
   },
