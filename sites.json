@@ -1,5 +1,5 @@
 {
-  "version": 1797780776053,
+  "version": 1797784829946,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30063,8 +30063,8 @@
   },
   "defaultFont": "system",
   "appUpdate": {
-    "versionCode": 351,
-    "versionName": "13.99",
+    "versionCode": 354,
+    "versionName": "14.2",
     "url": "https:\/\/github.com\/lokmaine\/kunoz\/releases\/latest\/download\/kunoz.apk",
     "enabled": true,
     "forced": false
@@ -30074,6 +30074,9 @@
   },
   "languages": {
     "enabled": true
+  },
+  "seerahGame": {
+    "enabled": false
   },
   "announcement": {
     "id": "1797608859410",
