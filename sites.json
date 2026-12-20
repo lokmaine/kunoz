@@ -1,5 +1,5 @@
 {
-  "version": 1797724565230,
+  "version": 1797724812397,
   "sites": [
     {
       "nameAr": "القرآن الكريم",
@@ -577,6 +577,11 @@
     {
       "name": "مسك الختـام",
       "id": "UCWuYtTivDaaoSRLyty3WaJw",
+      "group": "دعاة"
+    },
+    {
+      "name": "محمد إلهامي",
+      "id": "UCP-PfkMcOKriSxFMH7pTxfA",
       "group": "دعاة"
     }
   ],
