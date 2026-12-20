@@ -1,5 +1,5 @@
 {
-  "version": 1797796232169,
+  "version": 1797800727373,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2688,6 +2688,11 @@
     {
       "name": "الوحيين ",
       "id": "UCOhA3seiYNjFGYECGOyuE4w",
+      "group": "دعاة"
+    },
+    {
+      "name": "ياسين العمري",
+      "id": "UCFQWoC4qoKjr3Dm7Ead969w",
       "group": "دعاة"
     }
   ],
@@ -30086,6 +30091,9 @@
   },
   "civilization": {
     "enabled": true
+  },
+  "kidsAcademy": {
+    "enabled": false
   },
   "announcement": {
     "id": "1797608859410",
