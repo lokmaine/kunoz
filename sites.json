@@ -1,5 +1,5 @@
 {
-  "version": 1797800727373,
+  "version": 1797801231867,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30094,6 +30094,9 @@
   },
   "kidsAcademy": {
     "enabled": false
+  },
+  "hajjJourney": {
+    "enabled": true
   },
   "announcement": {
     "id": "1797608859410",
