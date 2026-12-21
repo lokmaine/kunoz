@@ -1,5 +1,5 @@
 {
-  "version": 1797874266361,
+  "version": 1797874287296,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2712,18 +2712,16 @@
     }
   ],
   "scholarsGroupDeleted": true,
-  "channelGeneralGroupDeleted": false,
+  "channelGeneralGroupDeleted": true,
   "kidsGeneralGroupDeleted": true,
   "deletedSeededGroups": [
     "yt:علماء"
   ],
   "channelGroups": [
-    "مرئيات",
     "شبهات",
     "دعاة"
   ],
   "channelGroupIcons": {
-    "مرئيات": "🗂️",
     "شبهات": "img:shield",
     "دعاة": "🗂️"
   },
