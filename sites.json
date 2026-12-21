@@ -1,5 +1,5 @@
 {
-  "version": 1797873604416,
+  "version": 1797873704678,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2727,7 +2727,7 @@
   },
   "kidsChannels": [
     {
-      "name": "Adnan Quran",
+      "name": "آدم",
       "id": "UC_x9Ji3SYOGGcx9Ezky002A",
       "group": "قرآن"
     },
@@ -2755,6 +2755,11 @@
       "name": "القصص الإسلامي",
       "id": "UCVz2Ux6EqkYerN2l8O076Nw",
       "group": "قصص"
+    },
+    {
+      "name": "ريحانة",
+      "id": "UCEzDlTbKkx5rqDZJp01qHcQ",
+      "group": "قرآن"
     }
   ],
   "kidsGroups": [
