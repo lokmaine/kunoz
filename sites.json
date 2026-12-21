@@ -1,5 +1,5 @@
 {
-  "version": 1797878539662,
+  "version": 1797881932717,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2513,22 +2513,22 @@
     {
       "name": "د. هيثم طلعت",
       "id": "UCLj8UFOcdFrvlh24Lw7jrgA",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "محمود نصار",
       "id": "UCKkUyJzPZ_auhTcAqHCDfqg",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "زين خير الله",
       "id": "UCQKqsmz6fY_4l5ilNpJ5iSw",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "أبو عمر الباحث",
       "id": "UCw0b2Jm2GbVryD38zvMu7eQ",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "الشيخ مصطفى العدوي",
@@ -2558,32 +2558,32 @@
     {
       "name": "قرار إزالة",
       "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "د.إياد قنيبي",
       "id": "UCahYlNszeMy_PHffYvgAOHg",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "قناة البينة",
       "id": "UCh4tVr9X09Cq2o1u3JimzJQ",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "د.منقذ السقار",
       "id": "UCF9Hx3hIbZoTT0Sf7Cw1XZQ",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "د.فاضل سليمان",
       "id": "UCOqeY2l6xGePZjkUoOIx31w",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "أحمد ديدات",
       "id": "PLoKeDAwNNsicq1E16HTHMj7L7Hm4l1vy0",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "عمر عبد الكافي",
@@ -2603,7 +2603,7 @@
     {
       "name": "ذاكر نايك",
       "id": "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "خالد الراشد",
@@ -2658,7 +2658,7 @@
     {
       "name": "عمرو نور الدين",
       "id": "UCRDR9tvXz1Ig6NfGBIr57vw",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "د. أحمد العربي",
@@ -2703,17 +2703,17 @@
     {
       "name": "وليد إسماعيل",
       "id": "UC_UgKbgJ0eyMHkewdRvXVXA",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": " عدنان العرعور",
       "id": "UCLg9AjalIAydPJjWkEv3lcg",
-      "group": "مرئيات"
+      "group": "شبهات"
     },
     {
       "name": "البحبحاني",
       "id": "UCPh5Xmy1jrnGKf7ZLIkP3tw",
-      "group": "مرئيات"
+      "group": "شبهات"
     }
   ],
   "scholarsGroupDeleted": true,
@@ -2799,7 +2799,7 @@
   ],
   "kidsGroups": [],
   "kidsGroupIcons": {},
-  "defaultChannelGroup": "مرئيات",
+  "defaultChannelGroup": "شبهات",
   "defaultKidsGroup": "أطفال",
   "siteGroupIcons": {},
   "sectionIcons": {},
@@ -30156,6 +30156,11 @@
   "forum": {
     "enabled": false
   },
+  "photoGallery": {
+    "enabled": false,
+    "categories": []
+  },
+  "defaultGroups": {},
   "announcement": {
     "id": "1797608859410",
     "title": "",
