@@ -1,5 +1,5 @@
 {
-  "version": 1797878275503,
+  "version": 1797878371307,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2784,6 +2784,11 @@
     {
       "name": "سعود و سارة",
       "id": "UCW3hTvAWJrKZi2F7d3Wq6KQ",
+      "group": "أطفال"
+    },
+    {
+      "name": "تعلم مع زكريا",
+      "id": "UCtlcIZVBdFPSAtCoNZsTusg",
       "group": "أطفال"
     }
   ],
