@@ -1,5 +1,5 @@
 {
-  "version": 1797802165857,
+  "version": 1797818906063,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30104,6 +30104,9 @@
   },
   "hajjJourney": {
     "enabled": true
+  },
+  "baytHikma": {
+    "enabled": false
   },
   "announcement": {
     "id": "1797608859410",
