@@ -1,5 +1,5 @@
 {
-  "version": 1797873704678,
+  "version": 1797873837335,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2712,6 +2712,8 @@
     }
   ],
   "scholarsGroupDeleted": true,
+  "channelGeneralGroupDeleted": false,
+  "kidsGeneralGroupDeleted": true,
   "deletedSeededGroups": [
     "yt:علماء"
   ],
@@ -2729,7 +2731,7 @@
     {
       "name": "آدم",
       "id": "UC_x9Ji3SYOGGcx9Ezky002A",
-      "group": "قرآن"
+      "group": "أطفال"
     },
     {
       "name": "هادي والهدهد",
@@ -2759,16 +2761,14 @@
     {
       "name": "ريحانة",
       "id": "UCEzDlTbKkx5rqDZJp01qHcQ",
-      "group": "قرآن"
+      "group": "أطفال"
     }
   ],
   "kidsGroups": [
-    "عام",
     "قرآن",
     "قصص"
   ],
   "kidsGroupIcons": {
-    "عام": "🗂️",
     "قرآن": "🗂️",
     "قصص": "🗂️"
   },
