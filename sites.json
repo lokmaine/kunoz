@@ -1,5 +1,5 @@
 {
-  "version": 1797876616764,
+  "version": 1797878070616,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2769,6 +2769,16 @@
     {
       "name": "عمر و هناء",
       "id": "UCr3XqrfFHRy25Dcrm7RVD0w",
+      "group": "أطفال"
+    },
+    {
+      "name": "داوود للأطفال",
+      "id": "UClzEuix0DYhYTAgb1_kONpQ",
+      "group": "أطفال"
+    },
+    {
+      "name": "سراج",
+      "id": "UCfEOy302XpjN00cQ2GW4aZA",
       "group": "أطفال"
     }
   ],
