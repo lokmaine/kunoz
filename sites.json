@@ -1,5 +1,5 @@
 {
-  "version": 1797875862690,
+  "version": 1797876616764,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2709,6 +2709,11 @@
       "name": " عدنان العرعور",
       "id": "UCLg9AjalIAydPJjWkEv3lcg",
       "group": "مرئيات"
+    },
+    {
+      "name": "البحبحاني",
+      "id": "UCPh5Xmy1jrnGKf7ZLIkP3tw",
+      "group": "مرئيات"
     }
   ],
   "scholarsGroupDeleted": true,
@@ -2767,13 +2772,12 @@
       "group": "أطفال"
     }
   ],
-  "kidsGroups": [
-    "قصص"
-  ],
-  "kidsGroupIcons": {
-    "قصص": "🗂️"
-  },
+  "kidsGroups": [],
+  "kidsGroupIcons": {},
+  "defaultChannelGroup": "مرئيات",
+  "defaultKidsGroup": "أطفال",
   "siteGroupIcons": {},
+  "sectionIcons": {},
   "serviceGroups": [
     "عام",
     "قصص الأنبياء"
