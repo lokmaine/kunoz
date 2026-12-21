@@ -1,5 +1,5 @@
 {
-  "version": 1797874620879,
+  "version": 1797875208988,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2523,12 +2523,12 @@
     {
       "name": "زين خير الله",
       "id": "UCQKqsmz6fY_4l5ilNpJ5iSw",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "أبو عمر الباحث",
       "id": "UCw0b2Jm2GbVryD38zvMu7eQ",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "الشيخ مصطفى العدوي",
@@ -2558,32 +2558,32 @@
     {
       "name": "قرار إزالة",
       "id": "UCuAsYA8YKcLaQa3KTrwd-vQ",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "د.إياد قنيبي",
       "id": "UCahYlNszeMy_PHffYvgAOHg",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "قناة البينة",
       "id": "UCh4tVr9X09Cq2o1u3JimzJQ",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "د.منقذ السقار",
       "id": "UCF9Hx3hIbZoTT0Sf7Cw1XZQ",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "د.فاضل سليمان",
       "id": "UCOqeY2l6xGePZjkUoOIx31w",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "أحمد ديدات",
       "id": "PLoKeDAwNNsicq1E16HTHMj7L7Hm4l1vy0",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "عمر عبد الكافي",
@@ -2603,7 +2603,7 @@
     {
       "name": "ذاكر نايك",
       "id": "PLsvwjM5sspEwT4L94wbK8jObMiHteLWir",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "خالد الراشد",
@@ -2658,7 +2658,7 @@
     {
       "name": "عمرو نور الدين",
       "id": "UCRDR9tvXz1Ig6NfGBIr57vw",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": "د. أحمد العربي",
@@ -2703,12 +2703,12 @@
     {
       "name": "وليد إسماعيل",
       "id": "UC_UgKbgJ0eyMHkewdRvXVXA",
-      "group": "شبهات"
+      "group": "مرئيات"
     },
     {
       "name": " عدنان العرعور",
       "id": "UCLg9AjalIAydPJjWkEv3lcg",
-      "group": "شبهات"
+      "group": "مرئيات"
     }
   ],
   "scholarsGroupDeleted": true,
