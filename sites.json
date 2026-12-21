@@ -1,5 +1,5 @@
 {
-  "version": 1797868496440,
+  "version": 1797868747187,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2703,6 +2703,11 @@
     {
       "name": "وليد إسماعيل",
       "id": "UC_UgKbgJ0eyMHkewdRvXVXA",
+      "group": "شبهات"
+    },
+    {
+      "name": " عدنان العرعور",
+      "id": "UCLg9AjalIAydPJjWkEv3lcg",
       "group": "شبهات"
     }
   ],
