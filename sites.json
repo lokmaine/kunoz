@@ -1,5 +1,5 @@
 {
-  "version": 1797818948426,
+  "version": 1797868496440,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2699,6 +2699,11 @@
       "name": "مصطفى بنحمزة",
       "id": "UCE5E6AZht4k8Wj49QQKwy-g",
       "group": "دعاة"
+    },
+    {
+      "name": "وليد إسماعيل",
+      "id": "UC_UgKbgJ0eyMHkewdRvXVXA",
+      "group": "شبهات"
     }
   ],
   "scholarsGroupDeleted": true,
@@ -30106,6 +30111,9 @@
     "enabled": true
   },
   "baytHikma": {
+    "enabled": false
+  },
+  "forum": {
     "enabled": false
   },
   "announcement": {
