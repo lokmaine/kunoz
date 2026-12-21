@@ -1,5 +1,5 @@
 {
-  "version": 1797875208988,
+  "version": 1797875827432,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -2759,6 +2759,11 @@
     {
       "name": "ريحانة",
       "id": "UCEzDlTbKkx5rqDZJp01qHcQ",
+      "group": "أطفال"
+    },
+    {
+      "name": "عمر و هناء",
+      "id": "UCr3XqrfFHRy25Dcrm7RVD0w",
       "group": "أطفال"
     }
   ],
