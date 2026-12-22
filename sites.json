@@ -1,5 +1,5 @@
 {
-  "version": 1797927020648,
+  "version": 1797935945909,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -8448,7 +8448,7 @@
   "placements": {
     "svcgroup:قصص الأنبياء": "الرئيسية",
     "anshoda": "الرئيسية",
-    "media": "أطفال"
+    "media": "الرئيسية"
   },
   "hadithSearchDisabled": [],
   "latestVideos": {
