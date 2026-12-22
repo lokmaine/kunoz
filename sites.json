@@ -1,5 +1,5 @@
 {
-  "version": 1797963141891,
+  "version": 1797963209066,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30153,7 +30153,7 @@
     "enabled": true
   },
   "baytHikma": {
-    "enabled": false
+    "enabled": true
   },
   "forum": {
     "enabled": false
