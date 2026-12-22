@@ -1,5 +1,5 @@
 {
-  "version": 1797962658807,
+  "version": 1797963141891,
   "sites": [
     {
       "nameAr": "استمع واحفظ وتعلم القرآن الكريم",
@@ -30159,7 +30159,7 @@
     "enabled": false
   },
   "photoGallery": {
-    "enabled": false,
+    "enabled": true,
     "categories": []
   },
   "defaultGroups": {},
